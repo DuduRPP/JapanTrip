@@ -2556,9 +2556,9 @@
       "accent": "#325878",
       "symbol": "bowl",
       "description": {
-        "pt": "Cinco noites em Hakata dão tempo para Beppu, Nagasaki e uma manhã em Dazaifu. Na cidade, caminhe pelos templos de Hakata e pelo lago Ōhori antes de escolher um yatai em Tenjin.",
-        "ja": "博多に5泊。別府と長崎へ日帰りして、太宰府には半日ほど。福岡市内では博多のお寺や大濠公園を歩いて、夜は天神の屋台へ。",
-        "en": "Five nights in Hakata leave time for Beppu, Nagasaki and a morning in Dazaifu. In Fukuoka, explore Hakata’s temples and Ōhori Park, then pick a yatai in Tenjin."
+        "pt": "Cinco noites em Hakata para ver o Kumamon, fazer os bate-voltas de Beppu e Nagasaki e juntar Dazaifu com o Gundam gigante. Entre as visitas, escolha uma caminhada pelo lago Ōhori ou uma pausa em Tenjin.",
+        "ja": "博多に5泊。くまモンに会って、別府と長崎にも日帰り。太宰府と実物大νガンダムは同じ日に。合間に大濠公園を歩いたり、天神で休憩したり。",
+        "en": "Five nights in Hakata for Kumamon, day trips to Beppu and Nagasaki, and a day pairing Dazaifu with the life-sized Gundam. Pick a stroll around Ōhori Pond or a break in Tenjin between visits."
       },
       "photo": "fukuoka",
       "stays": [
@@ -2869,6 +2869,87 @@
           },
           "addressJa": "福岡県福岡市博多区博多駅中央街9-1 博多マルイ2F",
           "url": "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-fukuoka/"
+        },
+        {
+          "id": "gundam-side-f",
+          "name": {
+            "pt": "Gundam Side-F",
+            "ja": "GUNDAM SIDE-F",
+            "en": "Gundam Side-F"
+          },
+          "description": {
+            "pt": "A loja de Gunpla fica no 4º andar do mesmo shopping. Passe antes ou depois da projeção e confira eventuais regras de entrada.",
+            "ja": "同じ施設の4階にガンプラのショップがあるよ。映像の前後に立ち寄って、入店案内を確認しよう。",
+            "en": "The Gunpla shop is on the mall’s fourth floor. Drop in before or after the projection and check entry rules."
+          },
+          "addressJa": "福岡県福岡市博多区那珂6丁目23-1 ららぽーと福岡4階",
+          "url": "https://www.gundam-side-f.net/about/"
+        }
+      ]
+    },
+    {
+      "id": "kumamoto",
+      "name": {
+        "pt": "Kumamoto",
+        "ja": "熊本",
+        "en": "Kumamoto"
+      },
+      "accent": "#8b312c",
+      "symbol": "castle",
+      "photo": "kumamoto-castle",
+      "description": {
+        "pt": "Bate-volta de Hakata para ver o Kumamon no palco. Depois, dá para almoçar e visitar o castelo a pé. Prove um ikinari dango quente antes de voltar.",
+        "ja": "博多から日帰りで、くまモンのステージへ。お昼を食べたら歩いて熊本城へ。帰る前に温かいいきなり団子もどうぞ。",
+        "en": "A day trip from Hakata to see Kumamon on stage. Have lunch and walk to the castle afterward, then try a warm ikinari dango before heading back."
+      },
+      "stays": [],
+      "foods": [
+        {
+          "id": "kumamoto-ramen",
+          "kind": "savory",
+          "name": {
+            "pt": "Lámen de Kumamoto",
+            "ja": "熊本ラーメン",
+            "en": "Kumamoto ramen"
+          },
+          "description": {
+            "pt": "Caldo de porco com alho tostado. Boa pedida para almoçar no centro depois do Kumamon.",
+            "ja": "香ばしい焦がしにんにくがきいた豚骨ラーメン。くまモンを見たあと、街なかでお昼に。",
+            "en": "Pork-bone ramen with roasted garlic. Try a bowl downtown after the Kumamon show."
+          },
+          "done": false
+        },
+        {
+          "id": "ikinari-dango",
+          "kind": "sweet",
+          "name": {
+            "pt": "Ikinari dango",
+            "ja": "いきなり団子",
+            "en": "Ikinari dango"
+          },
+          "description": {
+            "pt": "Bolinho cozido no vapor com batata-doce e pasta de azuki. Procure um quentinho nas lojas de Jōsaien.",
+            "ja": "さつまいもとあんを生地で包んで蒸したおやつ。城彩苑で温かいものを探そう。",
+            "en": "A steamed dumpling filled with sweet potato and red bean paste. Look for a warm one at Jōsaien."
+          },
+          "done": false
+        }
+      ],
+      "shops": [
+        {
+          "id": "kumamon-square-goods",
+          "name": {
+            "pt": "Loja do Kumamon Square",
+            "ja": "くまモンスクエア グッズショップ",
+            "en": "Kumamon Square shop"
+          },
+          "description": {
+            "pt": "Veja os produtos do Kumamon na mesma visita ao palco.",
+            "ja": "ステージのついでにくまモングッズも見ていこう。",
+            "en": "Browse Kumamon goods while visiting the stage."
+          },
+          "addressJa": "熊本県熊本市中央区手取本町8-2 テトリアくまもと1階",
+          "url": "https://kumamon-land.jp/square/index/2027-01"
         }
       ]
     },
@@ -7020,9 +7101,9 @@
           "minutes": 50,
           "mapQuery": "JR博多駅 博多口",
           "description": {
-            "pt": "Deixe a mala perto da saída Hakata. Confira ida, volta e retirada de bilhetes de Beppu e Nagasaki para evitar filas de manhã.",
-            "ja": "博多口側の宿に荷物を預け、別府と長崎の往復・発券を確認。朝の列を避けよう。",
-            "en": "Drop bags near the Hakata exit. Check Beppu and Nagasaki trains and ticket collection to avoid morning queues."
+            "pt": "Deixe a mala perto da saída Hakata. Se usar o passe da JR, organize os trens dos três bate-voltas de 30/1 a 1/2 e deixe pronta a ida cedo a Kumamoto.",
+            "ja": "博多口の近くで荷物を預けよう。JRのパスを使うなら1月30日〜2月1日の日帰り列車を確認し、熊本行きの朝の新幹線も決めておこう。",
+            "en": "Drop off your luggage near the Hakata Exit. If using the JR pass, line up the three day trips from January 30 to February 1, including the morning train to Kumamoto."
           },
           "source": "https://www.jrkyushu.co.jp/yoyaku/"
         },
@@ -7104,9 +7185,9 @@
           "minutes": 50,
           "mapQuery": "博多一幸舎 総本店",
           "description": {
-            "pt": "Volte para a região da estação e escolha tonkotsu lámen ou motsunabe. Confira a volta dos bate-voltas e descanse para Beppu.",
-            "ja": "駅のほうへ戻り、豚骨ラーメンかもつ鍋。日帰りの帰りの電車を確認して休もう。",
-            "en": "Return toward the station for tonkotsu ramen or motsunabe. Check the day-trip return trains and rest before Beppu."
+            "pt": "Escolha tonkotsu lámen ou motsunabe perto da estação. Depois, volte ao hotel para descansar antes do trem da manhã a Kumamoto.",
+            "ja": "駅の近くで豚骨ラーメンかもつ鍋を。翌朝の熊本行きに備えて、食べたら宿へ戻ろう。",
+            "en": "Get tonkotsu ramen or motsunabe near the station. Head back to the hotel afterward to rest before the morning train to Kumamoto."
           },
           "travelFrom": {
             "stopId": "canal-city",
@@ -7150,12 +7231,156 @@
       "photo": "nakasu-noite"
     },
     {
+      "id": "kumamoto-kumamon",
+      "type": "day",
+      "city": "kumamoto",
+      "base": "fukuoka",
+      "number": 23,
+      "date": "2027-01-30",
+      "title": {
+        "pt": "Kumamon e o Castelo de Kumamoto",
+        "ja": "くまモンと熊本城",
+        "en": "Kumamon and Kumamoto Castle"
+      },
+      "photo": "kumamoto-castle",
+      "stops": [
+        {
+          "id": "kumamoto-station",
+          "name": {
+            "pt": "JR Kumamoto · chegada de Hakata",
+            "ja": "JR熊本駅 博多から到着",
+            "en": "JR Kumamoto Station from Hakata"
+          },
+          "done": false,
+          "minutes": 15,
+          "mapQuery": "熊本駅 白川口",
+          "description": {
+            "pt": "Pegue um Shinkansen direto de Hakata. Conte cerca de 35–55 min no trem e mire chegar à JR Kumamoto até 10h para ir com folga ao palco.",
+            "ja": "博多から直通の九州新幹線で約35〜55分。ステージに余裕をもって着けるよう、10時までに熊本駅へ。",
+            "en": "Take a direct Kyushu Shinkansen from Hakata, about 35–55 minutes on the train. Aim to arrive at JR Kumamoto by 10 a.m. for time to get to the stage."
+          },
+          "source": "https://www.jrkyushu.co.jp/railway/netyoyaku/route/kumamoto/"
+        },
+        {
+          "id": "kumamon-square",
+          "name": {
+            "pt": "Kumamon Square · apresentação das 11h30",
+            "ja": "くまモンスクエア 11時半のステージ",
+            "en": "Kumamon Square · 11:30 a.m. show"
+          },
+          "done": false,
+          "minutes": 90,
+          "addressJa": "熊本県熊本市中央区手取本町8-2 テトリアくまもと1階",
+          "mapQuery": "くまモンスクエア テトリアくまもと",
+          "description": {
+            "pt": "Mire chegar entre 10h30 e 10h45 para conferir a entrada com a equipe. A sessão das 11h30 vai até 12h. Se lotar, visite Jōsaien e o castelo primeiro e volte para a sessão das 16h30. Confirme o calendário e as instruções de entrada perto da data.",
+            "ja": "10時半〜10時45分を目安に着いて、入場案内をスタッフに確認。11時半の回は12時まで。満員なら先に城彩苑と熊本城へ行き、16時半の回に戻ろう。直前に公式の予定と入場方法を確認してね。",
+            "en": "Aim to arrive between 10:30 and 10:45 a.m. and ask staff about admission. The 11:30 show runs until noon. If it fills up, visit Jōsaien and the castle first and return for the 4:30 p.m. show. Recheck the calendar and admission instructions close to the date."
+          },
+          "travelFrom": {
+            "stopId": "kumamoto-station",
+            "mode": "other",
+            "minutes": 30,
+            "line": {
+              "pt": "Bonde A até Tōrichōsuji",
+              "ja": "市電A系統で通町筋へ",
+              "en": "Tram A to Tōrichōsuji"
+            }
+          },
+          "source": "https://kumamon-land.jp/square/index/2027-01"
+        },
+        {
+          "id": "kumamoto-josaien",
+          "name": {
+            "pt": "Almoço no centro e Jōsaien",
+            "ja": "街なかで昼ご飯、城彩苑へ",
+            "en": "Lunch downtown and Jōsaien"
+          },
+          "done": false,
+          "minutes": 95,
+          "mapQuery": "桜の馬場 城彩苑",
+          "description": {
+            "pt": "Almoce um lámen de Kumamoto pelo centro e siga para Jōsaien, aos pés do castelo. Dá para encurtar a parada e só provar um ikinari dango.",
+            "ja": "街なかで熊本ラーメンのお昼を食べたら、熊本城のふもとの城彩苑へ。時間を短くするなら、いきなり団子だけでも。",
+            "en": "Have Kumamoto ramen downtown and head to Jōsaien at the foot of the castle. For a shorter stop, just grab an ikinari dango."
+          },
+          "travelFrom": {
+            "stopId": "kumamon-square",
+            "mode": "walk",
+            "minutes": 18
+          },
+          "source": "https://kumamoto-guide.jp/en/spots/detail/214"
+        },
+        {
+          "id": "kumamoto-castle",
+          "name": {
+            "pt": "Castelo de Kumamoto",
+            "ja": "熊本城",
+            "en": "Kumamoto Castle"
+          },
+          "done": false,
+          "minutes": 105,
+          "mapQuery": "熊本城 特別見学通路",
+          "description": {
+            "pt": "Siga a passagem de visitação até a torre e observe as muralhas em restauração. O ingresso adulto publicado custa ¥800. Se for à sessão das 16h30 do Kumamon, deixe a torre para logo depois do almoço.",
+            "ja": "特別見学通路から天守へ。復旧中の石垣にも注目。大人の入園料は800円。16時半のくまモンの回に行くなら、昼食後すぐに天守へ。",
+            "en": "Follow the visitor walkway to the keep and look for the stone walls under restoration. Posted adult admission is ¥800. If you’re going to the 4:30 p.m. Kumamon show, visit the keep right after lunch."
+          },
+          "travelFrom": {
+            "stopId": "kumamoto-josaien",
+            "mode": "walk",
+            "minutes": 12
+          },
+          "source": "https://castle.kumamoto-guide.jp/en/info/"
+        },
+        {
+          "id": "kumamoto-hakata",
+          "name": {
+            "pt": "Volta a Hakata",
+            "ja": "博多に戻る",
+            "en": "Return to Hakata"
+          },
+          "done": false,
+          "minutes": 15,
+          "mapQuery": "博多駅",
+          "description": {
+            "pt": "Volte de bonde à JR Kumamoto e siga de Shinkansen a Hakata. Escolha a volta depois das 18h se quiser margem para a segunda apresentação.",
+            "ja": "市電で熊本駅に戻り、新幹線で博多へ。くまモンの午後の回にも間に合うようにするなら、帰りは18時以降の新幹線に。",
+            "en": "Take the tram back to JR Kumamoto and a Shinkansen to Hakata. Choose a train after 6 p.m. if you want time for the second show."
+          },
+          "travelFrom": {
+            "stopId": "kumamoto-castle",
+            "mode": "train",
+            "minutes": 95,
+            "line": {
+              "pt": "Bonde A + Kyushu Shinkansen",
+              "ja": "市電A系統＋九州新幹線",
+              "en": "Tram A + Kyushu Shinkansen"
+            },
+            "note": {
+              "pt": "Embarque no bonde em Kumamotojō/Shiyakusho-mae ou em Tōrichōsuji se estiver saindo do Kumamon Square.",
+              "ja": "お城からは熊本城・市役所前、くまモンスクエアからは通町筋から市電に乗ろう。",
+              "en": "Board the tram at Kumamotojo/Shiyakusho-mae from the castle or Tōrichōsuji from Kumamon Square."
+            }
+          },
+          "source": "https://www.jrkyushu.co.jp/railway/netyoyaku/route/kumamoto/"
+        }
+      ],
+      "foodIds": [
+        "kumamoto-ramen",
+        "ikinari-dango"
+      ],
+      "shopIds": [
+        "kumamon-square-goods"
+      ]
+    },
+    {
       "id": "beppu-kannawa",
       "type": "day",
       "city": "beppu",
       "base": "fukuoka",
-      "number": 23,
-      "date": "2027-01-30",
+      "number": 24,
+      "date": "2027-01-31",
       "title": {
         "pt": "Kannawa e onsen em Beppu",
         "ja": "別府・鉄輪と温泉",
@@ -7223,9 +7448,9 @@
           "minutes": 85,
           "mapQuery": "地獄蒸し工房 鉄輪",
           "description": {
-            "pt": "Desça a pé ao centro de Kannawa. Escolha poucos ingredientes e some a taxa da panela. Sábado pode ter fila; troque de lugar se a espera comprometer o banho.",
-            "ja": "坂を下って鉄輪の中心へ。食材は少量、釜代も足して考えよう。土曜の待ち時間が長ければ別のお店へ。",
-            "en": "Walk downhill into central Kannawa. Pick a few ingredients and add the steamer fee. If Saturday queues threaten bath time, eat elsewhere."
+            "pt": "Desça a pé ao centro de Kannawa. Escolha poucos ingredientes e some a taxa da panela. No domingo pode ter fila; troque de lugar se a espera comprometer o banho.",
+            "ja": "坂を下って鉄輪の中心へ。食材は少量、釜代も足して考えよう。日曜の待ち時間が長ければ別のお店へ。",
+            "en": "Walk downhill into central Kannawa. Pick a few ingredients and add the steamer fee. If Sunday queues threaten bath time, eat elsewhere."
           },
           "travelFrom": {
             "stopId": "two-hells",
@@ -7261,115 +7486,6 @@
       "foodIds": [
         "onsen-purin",
         "jigokumushi"
-      ]
-    },
-    {
-      "id": "fukuoka-ohori-tenjin",
-      "type": "day",
-      "city": "fukuoka",
-      "number": 24,
-      "date": "2027-01-31",
-      "title": {
-        "pt": "Parques de Fukuoka e Tenjin",
-        "ja": "福岡の公園と天神",
-        "en": "Fukuoka parks and Tenjin"
-      },
-      "photo": "fukuoka",
-      "stops": [
-        {
-          "id": "ohori",
-          "name": {
-            "pt": "Parque Ōhori e café",
-            "ja": "大濠公園とカフェ",
-            "en": "Ōhori Park and coffee"
-          },
-          "done": false,
-          "minutes": 95,
-          "mapQuery": "大濠公園 北入口 大濠公園駅",
-          "description": {
-            "pt": "Faça uma volta pelo lago de Ōhori. Caminhe até os pavilhões e pare no café se estiver frio; use a parte norte para um circuito menor.",
-            "ja": "大濠池を歩いて浮見堂へ。寒ければカフェで休憩。短めなら池の北側だけでも。",
-            "en": "Walk by Ōhori Pond to the pavilions. Warm up at a café if cold, or keep it to the northern side."
-          },
-          "source": "https://www.ohorikouen.jp/"
-        },
-        {
-          "id": "maizuru",
-          "name": {
-            "pt": "Parque Maizuru e ruínas do Castelo de Fukuoka",
-            "ja": "舞鶴公園と福岡城跡",
-            "en": "Maizuru Park and Fukuoka Castle ruins"
-          },
-          "done": false,
-          "minutes": 75,
-          "mapQuery": "福岡城跡 天守台 舞鶴公園",
-          "description": {
-            "pt": "Faça o trecho das muralhas e suba à base da antiga torre se o acesso estiver aberto. É uma extensão a pé do parque Ōhori.",
-            "ja": "石垣を見て、入れれば天守台へ。大濠公園からそのまま歩いて行ける。",
-            "en": "See the stone walls and climb the former keep platform if access is open. It is a walkable extension of Ōhori Park."
-          },
-          "travelFrom": {
-            "stopId": "ohori",
-            "mode": "walk",
-            "minutes": 16
-          },
-          "source": "https://yokanavi.com/spots/26898/"
-        },
-        {
-          "id": "tenjin-books",
-          "name": {
-            "pt": "Tenjin: almoço e pausa coberta",
-            "ja": "天神で昼ご飯とひと休み",
-            "en": "Lunch and an indoor break in Tenjin"
-          },
-          "done": false,
-          "minutes": 100,
-          "mapQuery": "ジュンク堂書店 福岡店 天神ビジネスセンターⅡ",
-          "description": {
-            "pt": "Almoce udon em Tenjin e caminhe pela galeria subterrânea se quiser evitar o frio. Volte ao hotel para uma pausa antes de decidir o jantar.",
-            "ja": "天神でうどんを食べて、寒ければ地下街を少し歩こう。夕食前に宿で休憩しても。",
-            "en": "Have udon in Tenjin and use the underground arcade to escape the cold. Take a hotel break before deciding on dinner."
-          },
-          "travelFrom": {
-            "stopId": "maizuru",
-            "mode": "metro",
-            "minutes": 29,
-            "line": {
-              "pt": "Linha Kūkō via Akasaka ou caminhada",
-              "ja": "赤坂から空港線、または徒歩",
-              "en": "Kūkō Line via Akasaka or walk"
-            }
-          },
-          "source": "https://corp.maruzenjunkudo.co.jp/blogs/info/20260226-01"
-        },
-        {
-          "id": "tenjin-yatai",
-          "name": {
-            "pt": "Jantar em Tenjin ou Hakata",
-            "ja": "天神か博多で晩ご飯",
-            "en": "Dinner in Tenjin or Hakata"
-          },
-          "done": false,
-          "minutes": 75,
-          "mapQuery": "天神屋台 ぞのちゃん",
-          "description": {
-            "pt": "Se o yatai estiver aberto e o tempo ajudar, prove oden em Tenjin. A alternativa em lugar coberto é um motsunabe perto de Hakata.",
-            "ja": "屋台が開いて天気がよければ天神でおでん。屋内なら博多駅近くでもつ鍋。",
-            "en": "If a yatai is open and weather allows, try oden in Tenjin. For an indoor alternative, get motsunabe by Hakata."
-          },
-          "travelFrom": {
-            "stopId": "tenjin-books",
-            "mode": "walk",
-            "minutes": 12
-          },
-          "source": "https://yokanavi.com/spots/267999"
-        }
-      ],
-      "foodIds": [
-        "goboten-udon",
-        "fuk-pudding",
-        "yatai-oden",
-        "motsunabe"
       ]
     },
     {
@@ -7498,9 +7614,9 @@
       "number": 26,
       "date": "2027-02-02",
       "title": {
-        "pt": "Uma manhã em Dazaifu e tarde livre em Hakata",
-        "ja": "太宰府へお参り、午後は博多でのんびり",
-        "en": "A morning in Dazaifu and a free afternoon in Hakata"
+        "pt": "Dazaifu de manhã e Gundam gigante à noite",
+        "ja": "朝は太宰府、夜は実物大νガンダム",
+        "en": "Dazaifu in the morning and the life-sized Gundam at night"
       },
       "photo": "dazaifu-shinji",
       "stops": [
@@ -7578,17 +7694,17 @@
         {
           "id": "hakata-antes-do-voo",
           "name": {
-            "pt": "Tarde livre em Hakata",
-            "ja": "午後は博多でひと休み",
-            "en": "An easy afternoon in Hakata"
+            "pt": "Almoço e tarde livre em Hakata",
+            "ja": "博多で昼ご飯と自由時間",
+            "en": "Lunch and free time in Hakata"
           },
           "done": false,
           "minutes": 75,
           "mapQuery": "博多駅 博多口",
           "description": {
-            "pt": "Almoce perto da estação e deixe a tarde livre. À noite, dá para jantar motsunabe no KITTE Hakata e voltar a pé para arrumar a mala.",
-            "ja": "駅の近くでお昼を食べたら、午後は自由時間。夜はKITTE博多のもつ鍋に寄って、歩いて宿に戻って荷造りしよう。",
-            "en": "Have lunch by the station and keep the afternoon free. For dinner, try motsunabe at KITTE Hakata, then walk back to pack."
+            "pt": "Almoce perto da estação ou siga para Tenjin. Dá para fazer um passeio curto, descansar ou adiantar a mala antes do Gundam. De Hakata, deixe cerca de meia hora para chegar ao shopping.",
+            "ja": "駅の近くで昼ご飯。天神で食べてもOK。ガンダムの前は散歩や休憩、荷造りに。博多からららぽーとまでは30分ほど見ておこう。",
+            "en": "Have lunch near the station or head to Tenjin. The afternoon is free for a short outing, a rest or packing before Gundam. Allow about half an hour from Hakata to the mall."
           },
           "travelFrom": {
             "stopId": "dazaifu-sando",
@@ -7606,15 +7722,192 @@
             }
           },
           "source": "https://nishitetsu.jp/bus/rosen/dazaihu_liner/"
+        },
+        {
+          "id": "gundam-lalaport",
+          "name": {
+            "pt": "Gundam gigante RX-93ff ν · LaLaport Fukuoka",
+            "ja": "ららぽーと福岡 実物大νガンダム立像",
+            "en": "Life-sized RX-93ff ν Gundam at LaLaport Fukuoka"
+          },
+          "done": false,
+          "minutes": 75,
+          "addressJa": "福岡県福岡市博多区那珂6丁目23-1",
+          "mapQuery": "ららぽーと福岡 フォレストパーク 実物大νガンダム立像",
+          "description": {
+            "pt": "Veja a estátua no Forest Park, na área externa do térreo. Mire o show gratuito com projeção das 19h. Se preferir voltar cedo, há uma apresentação curta a cada hora até as 18h. Consulte o programa e os avisos de manutenção no dia.",
+            "ja": "1階屋外のフォレストパークで実物大の立像へ。19時の無料の壁面映像を目安に。早めに帰るなら、18時まで毎正時に短い演出があるよ。当日は公式の演出予定とメンテナンス情報を確認。",
+            "en": "See the statue outdoors at the 1F Forest Park. Aim for the free 7 p.m. projection show. For an earlier return, a shorter show runs on the hour through 6 p.m. Check the programme and maintenance notices on the day."
+          },
+          "travelFrom": {
+            "stopId": "hakata-antes-do-voo",
+            "mode": "train",
+            "minutes": 30,
+            "line": {
+              "pt": "JR Kagoshima até Takeshita",
+              "ja": "JR鹿児島本線で竹下へ",
+              "en": "JR Kagoshima Line to Takeshita"
+            },
+            "note": {
+              "pt": "Vá de trem local a Takeshita e caminhe cerca de 9 min até o LaLaport.",
+              "ja": "普通列車で竹下駅へ。ららぽーと福岡まで徒歩約9分。",
+              "en": "Take a local train to Takeshita, then walk about nine minutes to LaLaport."
+            }
+          },
+          "source": "https://rx93ff-gundam-statue.jp/en/"
+        },
+        {
+          "id": "ohori",
+          "name": {
+            "pt": "Parque Ōhori e café",
+            "ja": "大濠公園とカフェ",
+            "en": "Ōhori Park and coffee"
+          },
+          "done": false,
+          "minutes": 50,
+          "mapQuery": "大濠公園 北入口 大濠公園駅",
+          "description": {
+            "pt": "Faça uma volta pelo lago de Ōhori. Caminhe até os pavilhões e pare no café se estiver frio; use a parte norte para um circuito menor.",
+            "ja": "大濠池を歩いて浮見堂へ。寒ければカフェで休憩。短めなら池の北側だけでも。",
+            "en": "Walk by Ōhori Pond to the pavilions. Warm up at a café if cold, or keep it to the northern side."
+          },
+          "source": "https://www.ohorikouen.jp/",
+          "travelFrom": {
+            "stopId": "hakata-antes-do-voo",
+            "mode": "metro",
+            "minutes": 22,
+            "line": {
+              "pt": "Linha Kūkō até Ōhorikōen",
+              "ja": "空港線で大濠公園へ",
+              "en": "Kūkō Line to Ōhorikōen"
+            }
+          },
+          "optional": true
+        },
+        {
+          "id": "maizuru",
+          "name": {
+            "pt": "Parque Maizuru e ruínas do Castelo de Fukuoka",
+            "ja": "舞鶴公園と福岡城跡",
+            "en": "Maizuru Park and Fukuoka Castle ruins"
+          },
+          "done": false,
+          "minutes": 40,
+          "mapQuery": "福岡城跡 天守台 舞鶴公園",
+          "description": {
+            "pt": "Faça o trecho das muralhas e suba à base da antiga torre se o acesso estiver aberto. É uma extensão a pé do parque Ōhori.",
+            "ja": "石垣を見て、入れれば天守台へ。大濠公園からそのまま歩いて行ける。",
+            "en": "See the stone walls and climb the former keep platform if access is open. It is a walkable extension of Ōhori Park."
+          },
+          "travelFrom": {
+            "stopId": "ohori",
+            "mode": "walk",
+            "minutes": 16
+          },
+          "source": "https://yokanavi.com/spots/26898/",
+          "optional": true
+        },
+        {
+          "id": "tenjin-books",
+          "name": {
+            "pt": "Tenjin: almoço e pausa coberta",
+            "ja": "天神で昼ご飯とひと休み",
+            "en": "Lunch and an indoor break in Tenjin"
+          },
+          "done": false,
+          "minutes": 55,
+          "mapQuery": "ジュンク堂書店 福岡店 天神ビジネスセンターⅡ",
+          "description": {
+            "pt": "Use o tempo livre para udon, livraria ou galeria subterrânea. Dá para vir direto de Hakata ou combinar com uma volta curta pelos parques.",
+            "ja": "うどんや本屋、地下街を自由に楽しもう。博多から直接来ても、ちょっと公園を歩いてからでも。",
+            "en": "Use the free time for udon, a bookshop or the underground arcade. Come straight from Hakata or pair it with a short park walk."
+          },
+          "travelFrom": {
+            "stopId": "hakata-antes-do-voo",
+            "mode": "metro",
+            "minutes": 16,
+            "line": {
+              "pt": "Linha Kūkō até Tenjin",
+              "ja": "空港線で天神へ",
+              "en": "Kūkō Line to Tenjin"
+            }
+          },
+          "source": "https://corp.maruzenjunkudo.co.jp/blogs/info/20260226-01",
+          "optional": true
+        },
+        {
+          "id": "gundam-side-f",
+          "name": {
+            "pt": "Gundam Side-F · kits e exposição",
+            "ja": "GUNDAM SIDE-Fでガンプラを見る",
+            "en": "Gundam Side-F kits and displays"
+          },
+          "done": false,
+          "minutes": 40,
+          "mapQuery": "GUNDAM SIDE-F ららぽーと福岡4階",
+          "description": {
+            "pt": "A loja de Gunpla fica no 4º andar do mesmo shopping. Passe antes ou depois da projeção e confira eventuais regras de entrada.",
+            "ja": "同じ施設の4階にガンプラのショップがあるよ。映像の前後に立ち寄って、入店案内を確認しよう。",
+            "en": "The Gunpla shop is on the mall’s fourth floor. Drop in before or after the projection and check entry rules."
+          },
+          "travelFrom": {
+            "stopId": "gundam-lalaport",
+            "mode": "walk",
+            "minutes": 9
+          },
+          "source": "https://www.gundam-side-f.net/about/",
+          "optional": true
+        },
+        {
+          "id": "tenjin-yatai",
+          "name": {
+            "pt": "Jantar em Tenjin ou Hakata",
+            "ja": "天神か博多で晩ご飯",
+            "en": "Dinner in Tenjin or Hakata"
+          },
+          "done": false,
+          "minutes": 75,
+          "mapQuery": "天神屋台 ぞのちゃん",
+          "description": {
+            "pt": "Depois do Gundam, você pode jantar no shopping, voltar a Hakata para um motsunabe ou estender até um yatai em Tenjin se estiver aberto.",
+            "ja": "ガンダムのあと、館内で食べても、博多に戻ってもつ鍋でも。まだ余裕があれば、開いている天神の屋台へ。",
+            "en": "After Gundam, dine at the mall, head back for motsunabe in Hakata or continue to an open yatai in Tenjin if you feel like it."
+          },
+          "travelFrom": {
+            "stopId": "gundam-lalaport",
+            "mode": "train",
+            "minutes": 50,
+            "line": {
+              "pt": "JR de Takeshita a Hakata + metrô até Tenjin",
+              "ja": "竹下からJRで博多、地下鉄で天神へ",
+              "en": "JR from Takeshita to Hakata, then subway to Tenjin"
+            },
+            "note": {
+              "pt": "Para jantar só em Hakata, desça no fim do trecho de JR.",
+              "ja": "博多で食べるなら、JRを降りたところで。",
+              "en": "For dinner in Hakata, just get off at the end of the JR leg."
+            }
+          },
+          "source": "https://yokanavi.com/spots/267999",
+          "optional": true
         }
       ],
       "foodIds": [
         "umegae-mochi",
         "goboten-udon",
-        "motsunabe"
+        "motsunabe",
+        "fuk-pudding",
+        "yatai-oden"
       ],
       "shopIds": [
-        "pokemon-fukuoka"
+        "pokemon-fukuoka",
+        "gundam-side-f"
+      ],
+      "aliases": [
+        "fukuoka-ohori-tenjin"
+      ],
+      "extraPhotos": [
+        "fukuoka"
       ]
     },
     {

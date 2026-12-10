@@ -766,5 +766,17 @@
       "ja": "2009年の若草山焼き。平城宮跡から見た花火と燃え上がる山肌",
       "en": "Fireworks and the burning hillside at the 2009 Wakakusa Yamayaki, seen from the Heijō Palace site in Nara"
     }
+  },
+  "kumamoto-castle": {
+    "url": "photos/kumamoto-castle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_Keep_Tower_20240314-1.jpg",
+    "author": "ノボホショコロトソ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": {
+      "pt": "Torre principal do Castelo de Kumamoto acima da muralha de pedra, em 2024",
+      "ja": "石垣の上にそびえる熊本城の大天守、2024年撮影",
+      "en": "The main keep of Kumamoto Castle above the stone walls in 2024"
+    }
   }
 }
