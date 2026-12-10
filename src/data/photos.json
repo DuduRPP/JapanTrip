@@ -778,5 +778,29 @@
       "ja": "石垣の上にそびえる熊本城の大天守、2024年撮影",
       "en": "The main keep of Kumamoto Castle above the stone walls in 2024"
     }
+  },
+  "josaien": {
+    "url": "photos/josaien.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sakuranobaba-Josaien_Museum_near_Kumamoto_Castle.JPG",
+    "author": "そらみみ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": {
+      "pt": "Prédios de Jōsaien aos pés do Castelo de Kumamoto",
+      "ja": "熊本城のふもとにある桜の馬場 城彩苑",
+      "en": "Buildings at Jōsaien below Kumamoto Castle"
+    }
+  },
+  "kumamoto-tram": {
+    "url": "photos/kumamoto-tram.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumamoto-castle_Type9701.jpg",
+    "author": "MaedaAkihiko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": {
+      "pt": "Bonde de Kumamoto na rua, com a torre do castelo ao fundo",
+      "ja": "熊本城の天守を背景に走る熊本市電",
+      "en": "Kumamoto city tram with the castle keep in the distance"
+    }
   }
 }

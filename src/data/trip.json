@@ -2556,9 +2556,9 @@
       "accent": "#325878",
       "symbol": "bowl",
       "description": {
-        "pt": "Cinco noites em Hakata para ver o Kumamon, fazer os bate-voltas de Beppu e Nagasaki e juntar Dazaifu com o Gundam gigante. Entre as visitas, escolha uma caminhada pelo lago Ōhori ou uma pausa em Tenjin.",
-        "ja": "博多に5泊。くまモンに会って、別府と長崎にも日帰り。太宰府と実物大νガンダムは同じ日に。合間に大濠公園を歩いたり、天神で休憩したり。",
-        "en": "Five nights in Hakata for Kumamon, day trips to Beppu and Nagasaki, and a day pairing Dazaifu with the life-sized Gundam. Pick a stroll around Ōhori Pond or a break in Tenjin between visits."
+        "pt": "Cinco noites em Hakata para explorar o porto das estátuas do Kumamon, Kumamoto, Beppu e Nagasaki e juntar Dazaifu com o Gundam gigante. Na cidade, escolha uma caminhada pelo lago Ōhori ou uma pausa em Tenjin.",
+        "ja": "博多に5泊。八代港のくまモン像や熊本城、別府と長崎へ日帰り。太宰府と実物大νガンダムは同じ日に。市内では大濠公園や天神でひと休み。",
+        "en": "Five nights in Hakata for the Kumamon statue park, Kumamoto, Beppu and Nagasaki, plus a day pairing Dazaifu with the life-sized Gundam. In town, pick a walk around Ōhori Pond or a break in Tenjin."
       },
       "photo": "fukuoka",
       "stays": [
@@ -2898,9 +2898,9 @@
       "symbol": "castle",
       "photo": "kumamoto-castle",
       "description": {
-        "pt": "Bate-volta de Hakata para ver o Kumamon no palco. Depois, dá para almoçar e visitar o castelo a pé. Prove um ikinari dango quente antes de voltar.",
-        "ja": "博多から日帰りで、くまモンのステージへ。お昼を食べたら歩いて熊本城へ。帰る前に温かいいきなり団子もどうぞ。",
-        "en": "A day trip from Hakata to see Kumamon on stage. Have lunch and walk to the castle afterward, then try a warm ikinari dango before heading back."
+        "pt": "Comece pelas estátuas do Kumamon no porto de Yatsushiro, ao sul da cidade de Kumamoto. À tarde, almoce no centro e caminhe por Jōsaien até o castelo. Se quiser mais lembranças do mascote, passe na Kumamon Village.",
+        "ja": "熊本市の南、八代港でくまモン像めぐり。午後は熊本市内でお昼を食べ、城彩苑から熊本城へ。おみやげを探すならくまモンビレッジも。",
+        "en": "Start with the Kumamon statues at Yatsushiro Port, south of Kumamoto City. In the afternoon, have lunch downtown and walk through Jōsaien to the castle. For more mascot souvenirs, drop by Kumamon Village."
       },
       "stays": [],
       "foods": [
@@ -2913,9 +2913,9 @@
             "en": "Kumamoto ramen"
           },
           "description": {
-            "pt": "Caldo de porco com alho tostado. Boa pedida para almoçar no centro depois do Kumamon.",
-            "ja": "香ばしい焦がしにんにくがきいた豚骨ラーメン。くまモンを見たあと、街なかでお昼に。",
-            "en": "Pork-bone ramen with roasted garlic. Try a bowl downtown after the Kumamon show."
+            "pt": "Caldo de porco com alho tostado. Boa pedida para almoçar no centro de Kumamoto depois do porto.",
+            "ja": "香ばしい焦がしにんにくがきいた豚骨ラーメン。港を見たあと、熊本市内でお昼に。",
+            "en": "Pork-bone ramen with roasted garlic. Try a bowl in downtown Kumamoto after the port."
           },
           "done": false
         },
@@ -2937,19 +2937,19 @@
       ],
       "shops": [
         {
-          "id": "kumamon-square-goods",
+          "id": "kumamon-village",
           "name": {
-            "pt": "Loja do Kumamon Square",
-            "ja": "くまモンスクエア グッズショップ",
-            "en": "Kumamon Square shop"
+            "pt": "Kumamon Village",
+            "ja": "くまモンビレッジ",
+            "en": "Kumamon Village"
           },
           "description": {
-            "pt": "Veja os produtos do Kumamon na mesma visita ao palco.",
-            "ja": "ステージのついでにくまモングッズも見ていこう。",
-            "en": "Browse Kumamon goods while visiting the stage."
+            "pt": "Loja com exposição e produtos do Kumamon no segundo andar do Sakura Machi Kumamoto. O terraço do shopping tem vista para o castelo.",
+            "ja": "サクラマチクマモト2階でくまモンの展示やグッズを楽しもう。屋上庭園からは熊本城も見えるよ。",
+            "en": "Kumamon displays and goods on the second floor of Sakura Machi Kumamoto. The mall’s rooftop garden overlooks the castle."
           },
-          "addressJa": "熊本県熊本市中央区手取本町8-2 テトリアくまもと1階",
-          "url": "https://kumamon-land.jp/square/index/2027-01"
+          "addressJa": "熊本県熊本市中央区桜町3-10 サクラマチクマモト2階",
+          "url": "https://sakuramachi-kumamoto.jp/shop/kumamon_village"
         }
       ]
     },
@@ -7101,9 +7101,9 @@
           "minutes": 50,
           "mapQuery": "JR博多駅 博多口",
           "description": {
-            "pt": "Deixe a mala perto da saída Hakata. Se usar o passe da JR, organize os trens dos três bate-voltas de 30/1 a 1/2 e deixe pronta a ida cedo a Kumamoto.",
-            "ja": "博多口の近くで荷物を預けよう。JRのパスを使うなら1月30日〜2月1日の日帰り列車を確認し、熊本行きの朝の新幹線も決めておこう。",
-            "en": "Drop off your luggage near the Hakata Exit. If using the JR pass, line up the three day trips from January 30 to February 1, including the morning train to Kumamoto."
+            "pt": "Deixe a mala perto da saída Hakata. Organize os trens dos três bate-voltas de 30/1 a 1/2 e confira os bilhetes do trecho de Kumamoto a Shin-Yatsushiro se for usar o passe regional.",
+            "ja": "博多口の近くで荷物を預けよう。1月30日〜2月1日の日帰り列車を確認。レールパスを使うなら熊本〜新八代のきっぷも手配しよう。",
+            "en": "Drop off your luggage near the Hakata Exit. Line up the three day trips from January 30 to February 1 and check the tickets for Kumamoto to Shin-Yatsushiro if using the regional pass."
           },
           "source": "https://www.jrkyushu.co.jp/yoyaku/"
         },
@@ -7185,9 +7185,9 @@
           "minutes": 50,
           "mapQuery": "博多一幸舎 総本店",
           "description": {
-            "pt": "Escolha tonkotsu lámen ou motsunabe perto da estação. Depois, volte ao hotel para descansar antes do trem da manhã a Kumamoto.",
-            "ja": "駅の近くで豚骨ラーメンかもつ鍋を。翌朝の熊本行きに備えて、食べたら宿へ戻ろう。",
-            "en": "Get tonkotsu ramen or motsunabe near the station. Head back to the hotel afterward to rest before the morning train to Kumamoto."
+            "pt": "Escolha tonkotsu lámen ou motsunabe perto da estação. Depois, descanse no hotel para sair cedo rumo a Yatsushiro.",
+            "ja": "駅の近くで豚骨ラーメンかもつ鍋を。翌朝の八代行きに備えて、食べたら宿へ戻ろう。",
+            "en": "Get tonkotsu ramen or motsunabe near the station, then rest at the hotel ahead of the early train to Yatsushiro."
           },
           "travelFrom": {
             "stopId": "canal-city",
@@ -7238,56 +7238,56 @@
       "number": 23,
       "date": "2027-01-30",
       "title": {
-        "pt": "Kumamon e o Castelo de Kumamoto",
-        "ja": "くまモンと熊本城",
-        "en": "Kumamon and Kumamoto Castle"
+        "pt": "Estátuas do Kumamon em Yatsushiro e Castelo de Kumamoto",
+        "ja": "八代のくまモン像と熊本城",
+        "en": "Kumamon statues in Yatsushiro and Kumamoto Castle"
       },
       "photo": "kumamoto-castle",
       "stops": [
         {
           "id": "kumamoto-station",
           "name": {
-            "pt": "JR Kumamoto · chegada de Hakata",
-            "ja": "JR熊本駅 博多から到着",
-            "en": "JR Kumamoto Station from Hakata"
+            "pt": "Shin-Yatsushiro · chegada de Hakata",
+            "ja": "博多から新八代駅へ",
+            "en": "Shin-Yatsushiro Station from Hakata"
           },
           "done": false,
           "minutes": 15,
-          "mapQuery": "熊本駅 白川口",
+          "mapQuery": "JR 新八代駅",
           "description": {
-            "pt": "Pegue um Shinkansen direto de Hakata. Conte cerca de 35–55 min no trem e mire chegar à JR Kumamoto até 10h para ir com folga ao palco.",
-            "ja": "博多から直通の九州新幹線で約35〜55分。ステージに余裕をもって着けるよう、10時までに熊本駅へ。",
-            "en": "Take a direct Kyushu Shinkansen from Hakata, about 35–55 minutes on the train. Aim to arrive at JR Kumamoto by 10 a.m. for time to get to the stage."
+            "pt": "Saia cedo de Hakata e escolha um Shinkansen que pare em Shin-Yatsushiro. O passe Northern Kyushu cobre até Kumamoto. Com o passe, providencie à parte os bilhetes de ida e volta entre Kumamoto e Shin-Yatsushiro.",
+            "ja": "博多を早めに出て、新八代に停まる新幹線を選ぼう。北部九州レールパスは熊本まで。パス利用なら熊本〜新八代の往復分を別に手配しよう。",
+            "en": "Leave Hakata early and choose a Shinkansen that stops at Shin-Yatsushiro. The Northern Kyushu pass covers travel as far as Kumamoto. With the pass, arrange separate tickets each way between Kumamoto and Shin-Yatsushiro."
           },
-          "source": "https://www.jrkyushu.co.jp/railway/netyoyaku/route/kumamoto/"
+          "source": "https://www.jrkyushu.co.jp/english/train/"
         },
         {
-          "id": "kumamon-square",
+          "id": "kumamon-port-yatsushiro",
           "name": {
-            "pt": "Kumamon Square · apresentação das 11h30",
-            "ja": "くまモンスクエア 11時半のステージ",
-            "en": "Kumamon Square · 11:30 a.m. show"
+            "pt": "Kumamon Port Yatsushiro · estátuas à beira-mar",
+            "ja": "くまモンポート八代 海辺のくまモン像",
+            "en": "Kumamon Port Yatsushiro · waterfront statues"
           },
           "done": false,
-          "minutes": 90,
-          "addressJa": "熊本県熊本市中央区手取本町8-2 テトリアくまもと1階",
-          "mapQuery": "くまモンスクエア テトリアくまもと",
+          "minutes": 85,
+          "addressJa": "熊本県八代市新港町1丁目25",
+          "mapQuery": "くまモンポート八代",
           "description": {
-            "pt": "Mire chegar entre 10h30 e 10h45 para conferir a entrada com a equipe. A sessão das 11h30 vai até 12h. Se lotar, visite Jōsaien e o castelo primeiro e volte para a sessão das 16h30. Confirme o calendário e as instruções de entrada perto da data.",
-            "ja": "10時半〜10時45分を目安に着いて、入場案内をスタッフに確認。11時半の回は12時まで。満員なら先に城彩苑と熊本城へ行き、16時半の回に戻ろう。直前に公式の予定と入場方法を確認してね。",
-            "en": "Aim to arrive between 10:30 and 10:45 a.m. and ask staff about admission. The 11:30 show runs until noon. If it fills up, visit Jōsaien and the castle first and return for the 4:30 p.m. show. Recheck the calendar and admission instructions close to the date."
+            "pt": "Passeie pelo parque gratuito para fotografar o Kumamon gigante de cerca de 6 m e as estátuas do zodíaco. O porto reabriu parcialmente e o acesso à área do coral de estátuas segue restrito no aviso publicado. Confira os avisos perto da data. O link oficial tem fotos das esculturas.",
+            "ja": "入園無料。約6mのビッグくまモンと十二支くまモンを探して写真を撮ろう。一部利用再開のお知らせでは、合唱隊のエリアは立入制限中。直前に最新のお知らせを確認。公式ページに像の写真もあるよ。",
+            "en": "Walk around the free park to photograph the roughly six-metre Big Kumamon and the zodiac statues. The latest reopening notice still restricts entry to the choir statue area. Recheck the notices close to your visit. The official page has photos of the sculptures."
           },
           "travelFrom": {
             "stopId": "kumamoto-station",
-            "mode": "other",
-            "minutes": 30,
-            "line": {
-              "pt": "Bonde A até Tōrichōsuji",
-              "ja": "市電A系統で通町筋へ",
-              "en": "Tram A to Tōrichōsuji"
+            "mode": "taxi",
+            "minutes": 35,
+            "note": {
+              "pt": "A estimativa municipal é de ¥4.000–4.500 por táxi, por trecho. Combine a retirada na volta antes de descer.",
+              "ja": "市の目安はタクシー1台片道4,000〜4,500円。降りる前に帰りのお迎えも相談しよう。",
+              "en": "The city estimates ¥4,000–4,500 per taxi each way. Arrange the return pickup before getting out."
             }
           },
-          "source": "https://kumamon-land.jp/square/index/2027-01"
+          "source": "https://kumamonport8246.com/aboutindex/"
         },
         {
           "id": "kumamoto-josaien",
@@ -7300,14 +7300,24 @@
           "minutes": 95,
           "mapQuery": "桜の馬場 城彩苑",
           "description": {
-            "pt": "Almoce um lámen de Kumamoto pelo centro e siga para Jōsaien, aos pés do castelo. Dá para encurtar a parada e só provar um ikinari dango.",
-            "ja": "街なかで熊本ラーメンのお昼を食べたら、熊本城のふもとの城彩苑へ。時間を短くするなら、いきなり団子だけでも。",
-            "en": "Have Kumamoto ramen downtown and head to Jōsaien at the foot of the castle. For a shorter stop, just grab an ikinari dango."
+            "pt": "Volte do porto para Kumamoto na hora do almoço. Prove um lámen com alho tostado pelo centro e siga para Jōsaien, aos pés do castelo. Se chegar mais tarde, encurte o almoço e coma um ikinari dango no caminho.",
+            "ja": "お昼ごろ港を出て熊本市内へ。焦がしにんにくがきいた熊本ラーメンを食べたら、城彩苑へ。到着が遅くなったら昼食は短めにして、いきなり団子をつまもう。",
+            "en": "Leave the port around lunchtime for downtown Kumamoto. Try roasted-garlic ramen, then visit Jōsaien at the foot of the castle. If running late, keep lunch short and grab an ikinari dango on the way."
           },
           "travelFrom": {
-            "stopId": "kumamon-square",
-            "mode": "walk",
-            "minutes": 18
+            "stopId": "kumamon-port-yatsushiro",
+            "mode": "train",
+            "minutes": 105,
+            "line": {
+              "pt": "Táxi, Shinkansen e bonde A",
+              "ja": "タクシー・新幹線・市電A系統",
+              "en": "Taxi, Shinkansen and Tram A"
+            },
+            "note": {
+              "pt": "Volte de táxi a Shin-Yatsushiro, pegue um Shinkansen até Kumamoto e siga de bonde A até Kumamotojō/Shiyakusho-mae. Conte também a espera dos dois embarques.",
+              "ja": "タクシーで新八代駅へ戻り、新幹線で熊本へ。市電A系統で熊本城・市役所前へ。乗り継ぎの待ち時間も見ておこう。",
+              "en": "Take the taxi back to Shin-Yatsushiro, then a Shinkansen to Kumamoto and Tram A to Kumamotojo/Shiyakusho-mae. Allow time to wait for both connections."
+            }
           },
           "source": "https://kumamoto-guide.jp/en/spots/detail/214"
         },
@@ -7322,9 +7332,9 @@
           "minutes": 105,
           "mapQuery": "熊本城 特別見学通路",
           "description": {
-            "pt": "Siga a passagem de visitação até a torre e observe as muralhas em restauração. O ingresso adulto publicado custa ¥800. Se for à sessão das 16h30 do Kumamon, deixe a torre para logo depois do almoço.",
-            "ja": "特別見学通路から天守へ。復旧中の石垣にも注目。大人の入園料は800円。16時半のくまモンの回に行くなら、昼食後すぐに天守へ。",
-            "en": "Follow the visitor walkway to the keep and look for the stone walls under restoration. Posted adult admission is ¥800. If you’re going to the 4:30 p.m. Kumamon show, visit the keep right after lunch."
+            "pt": "Siga a passagem de visitação até a torre e observe as muralhas em restauração. O ingresso adulto publicado custa ¥800, com última entrada na área paga às 16h. Se o porto fechar por mau tempo, faça o castelo e a Kumamon Village com mais calma.",
+            "ja": "特別見学通路から天守へ。復旧中の石垣にも注目。大人800円、最終入園は16時。天候で港が閉まったら、熊本城とくまモンビレッジをゆっくり回ろう。",
+            "en": "Use the visitor walkway to the keep and see the stone walls under restoration. Posted adult admission is ¥800, with last entry to the paid area at 4 p.m. If poor weather closes the port, spend more time at the castle and Kumamon Village."
           },
           "travelFrom": {
             "stopId": "kumamoto-josaien",
@@ -7344,9 +7354,9 @@
           "minutes": 15,
           "mapQuery": "博多駅",
           "description": {
-            "pt": "Volte de bonde à JR Kumamoto e siga de Shinkansen a Hakata. Escolha a volta depois das 18h se quiser margem para a segunda apresentação.",
-            "ja": "市電で熊本駅に戻り、新幹線で博多へ。くまモンの午後の回にも間に合うようにするなら、帰りは18時以降の新幹線に。",
-            "en": "Take the tram back to JR Kumamoto and a Shinkansen to Hakata. Choose a train after 6 p.m. if you want time for the second show."
+            "pt": "Volte de bonde à JR Kumamoto e pegue um Shinkansen para Hakata no fim da tarde ou depois do jantar.",
+            "ja": "市電で熊本駅へ戻り、夕方か晩ご飯のあとに新幹線で博多へ。",
+            "en": "Take the tram back to JR Kumamoto and catch a Shinkansen to Hakata in the late afternoon or after dinner."
           },
           "travelFrom": {
             "stopId": "kumamoto-castle",
@@ -7358,12 +7368,36 @@
               "en": "Tram A + Kyushu Shinkansen"
             },
             "note": {
-              "pt": "Embarque no bonde em Kumamotojō/Shiyakusho-mae ou em Tōrichōsuji se estiver saindo do Kumamon Square.",
-              "ja": "お城からは熊本城・市役所前、くまモンスクエアからは通町筋から市電に乗ろう。",
-              "en": "Board the tram at Kumamotojo/Shiyakusho-mae from the castle or Tōrichōsuji from Kumamon Square."
+              "pt": "Embarque no bonde em Kumamotojō/Shiyakusho-mae ou em Karashimachō se estiver no Sakura Machi.",
+              "ja": "お城からは熊本城・市役所前、サクラマチからは辛島町から市電に乗ろう。",
+              "en": "Board the tram at Kumamotojo/Shiyakusho-mae from the castle or Karashimachō from Sakura Machi."
             }
           },
           "source": "https://www.jrkyushu.co.jp/railway/netyoyaku/route/kumamoto/"
+        },
+        {
+          "id": "kumamon-village",
+          "name": {
+            "pt": "Kumamon Village",
+            "ja": "くまモンビレッジ",
+            "en": "Kumamon Village"
+          },
+          "description": {
+            "pt": "Loja com exposição e produtos do Kumamon no segundo andar do Sakura Machi Kumamoto. O terraço do shopping tem vista para o castelo.",
+            "ja": "サクラマチクマモト2階でくまモンの展示やグッズを楽しもう。屋上庭園からは熊本城も見えるよ。",
+            "en": "Kumamon displays and goods on the second floor of Sakura Machi Kumamoto. The mall’s rooftop garden overlooks the castle."
+          },
+          "addressJa": "熊本県熊本市中央区桜町3-10 サクラマチクマモト2階",
+          "mapQuery": "くまモンビレッジ サクラマチクマモト",
+          "done": false,
+          "minutes": 40,
+          "travelFrom": {
+            "stopId": "kumamoto-josaien",
+            "mode": "walk",
+            "minutes": 10
+          },
+          "optional": true,
+          "source": "https://sakuramachi-kumamoto.jp/shop/kumamon_village"
         }
       ],
       "foodIds": [
@@ -7371,7 +7405,11 @@
         "ikinari-dango"
       ],
       "shopIds": [
-        "kumamon-square-goods"
+        "kumamon-village"
+      ],
+      "extraPhotos": [
+        "josaien",
+        "kumamoto-tram"
       ]
     },
     {
