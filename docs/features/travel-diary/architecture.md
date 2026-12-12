@@ -16,7 +16,7 @@ flowchart LR
 | Entrada | Comportamento proposto |
 | --- | --- |
 | Capa durante a viagem | Oferecer o dia da data local do aparelho. Fora das datas, abrir o índice da viagem. Um link direto abre sempre o destino solicitado. |
-| Dia | Destacar a próxima parada principal pendente, em ordem de roteiro. Mostrar duração e acesso ao mapa. As paradas opcionais ficam em uma seção própria. Quando todas as principais estiverem concluídas, oferecer o próximo dia ou o índice no último dia. |
+| Dia | Destacar a próxima parada principal pendente, em ordem de roteiro. Mostrar duração e acesso ao mapa. Exibir o texto integral de `description` de cada parada em `src/data/trip.json` no idioma atual. Manter a descrição visível após a visita. As paradas opcionais ficam em uma seção própria. Quando todas as principais estiverem concluídas, oferecer o próximo dia ou o índice no último dia. |
 | Roteiro | Agrupar dias e bate-voltas pela base de hospedagem. Intercalar os deslocamentos e as visitas sem pernoite. O painel móvel e o índice largo seguem a mesma ordem. |
 | Cidade | Ligar visão geral, hotéis, comidas e compras ao mesmo lugar. Cada indicação do dia abre o prato ou a loja correspondente com texto e referências em contexto. |
 | Idioma e histórico | Conservar aliases, fragmentos e parâmetros de item dos links V1. Voltar e avançar restauram destino e idioma. |
@@ -30,7 +30,7 @@ O mantenedor escolheu selos de cidade com visitas pessoais opcionais. Agrupar as
 
 ## Revisão das telas
 
-A capa antes da viagem dá acesso ao roteiro, às cidades e às comidas. Durante a viagem, Hoje ganha destaque. O painel ilustra cada base com uma foto e agrupa nela as cidades dos bate-voltas. O dia reúne as paradas principais, opcionais e os pratos de `foodIds` com fotos e créditos disponíveis. As bandeiras coloridas acompanham os nomes dos três idiomas e a troca conserva a rota. [Telas no Paper](../../design/screens/README.md)
+A capa, o dia e as páginas de comida mantêm as fotos. A capa antes da viagem dá acesso ao roteiro, às cidades e às comidas. Durante a viagem, Hoje ganha destaque. No painel e no índice, cada base e cada destino de bate-volta aparecem com nome e carimbo SVG próprio, sem miniatura fotográfica. O ID da cidade determina o desenho em todas as estadias. O dia reúne as paradas principais, opcionais e os pratos de `foodIds` com fotos e créditos disponíveis. As bandeiras coloridas acompanham os nomes dos três idiomas e a troca conserva a rota. [Telas no Paper](../../design/screens/README.md)
 
 ## Sequência de implementação
 

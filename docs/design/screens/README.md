@@ -1,6 +1,20 @@
 # Revisão das telas · JapanTrip
 
-## Segunda rodada · aguardando aprovação das telas
+## Terceira rodada · aguardando aprovação das telas
+
+O roteiro identifica cada cidade pelo nome e por um carimbo SVG próprio. A segunda estadia em Tóquio mostra como os carimbos menores e o recuo situam os bate-voltas a Kamakura e Nikkō dentro da base. Uma nova visita à mesma cidade repete seu desenho. [Folha dos 18 carimbos](r3-carimbos.svg)
+
+No dia de Ueno e Asakusa, cada parada exibe a descrição completa do roteiro em português. Os dois quadros incluem os textos das cinco visitas principais e das duas opcionais, inclusive a descrição do Parque de Ueno depois de carimbado. O mapa da próxima parada continua acessível no início da página.
+
+| Tela | Paper | Prévia |
+| --- | --- | --- |
+| Roteiro com carimbos | [Bases e bate-voltas](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aX7) | [Celular](r3-roteiro-mobile.jpg) |
+| Dia com descrições | [Ueno e Asakusa no celular](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aS0) | [Celular](r3-hoje-mobile.jpg) |
+| Dia em tela larga | [Ueno e Asakusa no desktop](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aUQ) | [Desktop](r3-dia-desktop.jpg) |
+
+As capas e o seletor de idiomas estão na segunda rodada abaixo. A [arquitetura](../../features/travel-diary/architecture.md) e os [cenários de verificação](../../features/travel-diary/test-spec.md) registram os critérios para implementar essas telas nos três idiomas.
+
+## Segunda rodada
 
 O mantenedor escolheu selos de cidade com visitas pessoais opcionais, salvas no aparelho. Pediu mais fotos, uma hierarquia visível entre a base e os bate-voltas, mais destaque para as ações da capa, as próximas paradas e as comidas do dia, além de bandeiras coloridas no seletor de idiomas.
 
