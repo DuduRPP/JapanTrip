@@ -1,6 +1,8 @@
 # Revisão das telas · JapanTrip
 
-## Terceira rodada · aguardando aprovação das telas
+## Terceira rodada · aprovada para implementação
+
+O mantenedor aprovou em conversa os quadros da terceira rodada e autorizou a implementação com a arquitetura e os cenários de verificação apresentados na revisão d12ea465c8cbe6afd47990fa6ea5c9fc7d40afe6. A revisão técnica e a decisão de merge seguem no [PR #2](https://github.com/DuduRPP/JapanTrip/pull/2).
 
 O roteiro identifica cada cidade pelo nome e por um carimbo SVG próprio. A segunda estadia em Tóquio mostra como os carimbos menores e o recuo situam os bate-voltas a Kamakura e Nikkō dentro da base. Uma nova visita à mesma cidade repete seu desenho. [Folha dos 18 carimbos](r3-carimbos.svg)
 
