@@ -1,0 +1,38 @@
+# Revisão das telas · JapanTrip
+
+## Segunda rodada · aguardando aprovação das telas
+
+O mantenedor escolheu selos de cidade com visitas pessoais opcionais, salvas no aparelho. Pediu mais fotos, uma hierarquia visível entre a base e os bate-voltas, mais destaque para as ações da capa, as próximas paradas e as comidas do dia, além de bandeiras coloridas no seletor de idiomas.
+
+| Abrir no Paper | O que conferir | Prévia local |
+| --- | --- | --- |
+| [Capa antes da viagem](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aDJ) | Postal de Miyajima, acesso ao roteiro, primeiro dia, cidades, comidas, PDF e instalação | [Desktop](capa-postal-desktop.jpg) |
+| [Capa durante a viagem](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aF0) | O dia de hoje e a próxima parada em destaque | [Celular](capa-hoje-mobile.jpg) |
+| [Roteiro por base](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aNG) | Fotos das cidades e segunda estadia em Tóquio expandida. Kamakura e Nikkō aparecem dentro da base, com datas e retorno a Tóquio | [Celular](r2-roteiro-mobile.jpg) |
+| [Hoje](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aIN) | Mapa do Sensō-ji, carimbo pessoal, sequência das próximas visitas, pratos, opcionais e visita concluída | [Celular](r2-hoje-mobile.jpg) |
+| [Dia em tela larga](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aL5) | Paradas e comidas lado a lado, com fotografias creditadas e locais para comer | [Desktop](r2-dia-desktop.jpg) |
+| [Escolha de idioma](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aG2) | 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English com indicação da seleção atual | [Celular](idioma-capa-mobile.jpg) |
+
+Os quadros são propostas editáveis. Os fluxos e critérios para implementação estão na [arquitetura](../../features/travel-diary/architecture.md) e na [especificação de testes](../../features/travel-diary/test-spec.md).
+
+## Primeira rodada · histórico
+
+Em 9 de janeiro de 2027, o viajante abre **Hoje** no celular, vê a próxima parada e pode abrir o mapa. Para comparar as telas, a amostra considera uma visita já concluída ao Parque de Ueno. A próxima parada é o Sensō-ji. A fotografia do Kaminarimon vem do catálogo do projeto. O estado de visita é ilustrativo.
+
+| Tela | Quadro editável | Prévia |
+| --- | --- | --- |
+| Antes da viagem | [Capa, datas e acesso ao roteiro](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a7W) | [Celular](capa-mobile.jpg) |
+| Dia da viagem | [Próxima parada e mapa](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a47) | [Celular](hoje-mobile.jpg) |
+| Dia em tela larga | [Foto, duração e sequência de paradas](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a5J) | [Desktop](dia-desktop.jpg) |
+| Escolher outro dia | [Painel com dias e deslocamentos](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a8Q) | [Celular](roteiro-mobile.jpg) |
+| Guia da cidade | [Tóquio, comidas, compras e hotéis](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aB5) | [Celular](guia-toquio.jpg) |
+| Mudança de base | [Ônibus noturno de Tóquio a Osaka](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aAB) | [Prévia](troca-de-base.jpg) |
+| Impressão | [Página com as três primeiras paradas do dia](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/aCK) | [Prévia](previa-impressao.jpg) |
+| Escolha de carimbos | [Identidade da cidade e visitas pessoais](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a5K) | [Comparação](selos-e-visitas.jpg) |
+
+## Opções de carimbo apresentadas na primeira rodada
+
+- **A · Selo do roteiro.** O carimbo identifica o lugar. O estado publicado de cada parada orienta o destaque da próxima visita.
+- **B · Selo e registro pessoal.** O viajante pode ativar os registros neste aparelho. Carimbar uma parada também conta como visita para calcular a próxima parada nesse aparelho. Desfazer o carimbo restaura o estado publicado. Os quadros do dia ilustram essa variante depois da ativação.
+
+A aprovação cobre os fluxos e os cenários de verificação da proposta. O futuro álbum de fotos pessoais será desenhado em outra etapa. [Arquitetura](../../features/travel-diary/architecture.md) · [Verificação](../../features/travel-diary/test-spec.md)

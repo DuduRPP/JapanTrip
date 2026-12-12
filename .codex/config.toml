@@ -1,0 +1,13 @@
+[mcp_servers.shadcn]
+command = "node"
+args = ["node_modules/shadcn/dist/index.js", "mcp"]
+
+[mcp_servers.magicui]
+command = "node"
+args = ["node_modules/@magicuidesign/mcp/dist/server.js"]
+
+[mcp_servers.context7]
+url = "https://mcp.context7.com/mcp"
+
+[mcp_servers.inspo]
+url = "https://inspomcp.dev/api/mcp"
