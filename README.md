@@ -38,7 +38,7 @@ npm run preview
 | Tarefa | Referência |
 | --- | --- |
 | Comparar as direções visuais da V2 | [Estudos de carimbos e paletas](docs/design/exploration/README.md) |
-| Revisar a proposta de navegação | [Direção escolhida](DESIGN.md), [fluxos](docs/features/travel-diary/architecture.md) e [verificação](docs/features/travel-diary/test-spec.md) |
+| Revisar a proposta de navegação | [Oito telas do Paper](docs/design/screens/README.md), [direção escolhida](DESIGN.md), [fluxos](docs/features/travel-diary/architecture.md) e [verificação](docs/features/travel-diary/test-spec.md) |
 | Alterar o roteiro e suas traduções | [Dados](src/data/trip.json) e [guia de preenchimento](docs/GUIA-PREENCHIMENTO.md) |
 | Cadastrar uma foto, autoria, licença e texto alternativo | [Catálogo](src/data/photos.json) e [fotos locais](public/photos/) |
 | Consultar as rotas, o PDF, o modo offline e as regras de conteúdo da V1 | [Contexto do produto](CONTEXTO.md) |
