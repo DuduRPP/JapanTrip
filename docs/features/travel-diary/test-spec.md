@@ -8,7 +8,9 @@ Executar os cenários sobre a versão de produção em `/JapanTrip/`. Comparar c
 | Próxima parada | Usar dados de teste com a primeira parada principal concluída. Verificar nome, duração e destino do link da próxima visita. Cobrir todas concluídas, parada opcional e último dia. |
 | Histórico e idioma | Abrir um dia por alias e um prato por link direto. Alternar PT, JA e EN e usar Voltar. Preservar o item e o foco de leitura. |
 | Roteiro e guias | Percorrer uma base, um bate-volta e um deslocamento sem perder a ordem. Abrir hospedagem, comida e compras. Conferir endereços, preços, créditos e fontes. |
-| Carimbos | Na opção de identidade, conferir cidade e nome independentemente da cor. Na opção pessoal, registrar, recarregar, desfazer e testar armazenamento indisponível. Conferir que os dados compartilhados preservam seus valores. Executar a variante escolhida. |
+| Carimbos | Antes da adesão, conferir cidade e nome independentemente da cor. Ativar, registrar, recarregar e desfazer. Verificar próxima parada, isolamento entre dias e falha de armazenamento. Conferir que os dados compartilhados preservam seus valores. |
+| Descoberta visual | Abrir a segunda base em Tóquio e reconhecer pelas fotos Kamakura e Nikkō nos dias 13 e 15 de janeiro. No dia de Asakusa, localizar as demais visitas e o que comer sem perder acesso ao próximo mapa. Verificar as ações da capa antes e durante a viagem. |
+| Bandeiras | Abrir o seletor por toque e teclado. Conferir a bandeira colorida com o nome de cada idioma, a seleção atual e a preservação da rota. |
 | Impressão | Gerar PDF em cada idioma. Verificar início, último dia, deslocamentos, imagens, créditos, marcas e quebras de página. |
 | Offline | Abrir online, aguardar a confirmação, desconectar e reabrir uma rota profunda. Conferir fotos e fontes. Repetir após uma nova versão e com cache interrompido. |
 | Acessibilidade | Testar o fluxo Hoje → parada → mapa em tela estreita e larga. Abrir e fechar o painel por teclado, conferir foco, zoom, alvos de toque e movimento reduzido. |

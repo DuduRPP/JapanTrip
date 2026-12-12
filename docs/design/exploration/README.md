@@ -22,7 +22,7 @@ A lanterna do Kaminarimon já aparece nas fotos do roteiro. Ela dá ao primeiro 
 
 ## Direção escolhida
 
-O mantenedor escolheu o papel creme, o vermelhão e os carimbos do **Caderno de estação** com as fotografias creditadas de **Cartas de Tóquio**. Usar as fotos existentes para reconhecer os lugares. Durante a viagem, priorizar o roteiro de hoje, a próxima parada e o mapa. Comparar o selo como identidade da cidade e como registro pessoal de visita antes de decidir sobre a coleção. O álbum pessoal de fotos fica para uma etapa futura.
+O mantenedor escolheu o papel creme, o vermelhão e os carimbos do **Caderno de estação** com as fotografias creditadas de **Cartas de Tóquio**. Usar as fotos existentes para reconhecer os lugares. Durante a viagem, priorizar o roteiro de hoje, a próxima parada e o mapa. Na revisão seguinte, o mantenedor escolheu selos de cidade com registros pessoais opcionais no aparelho. Consulte as [telas atuais](../screens/README.md). O álbum pessoal de fotos fica para uma etapa futura.
 
 Com a direção aprovada, desenhar no Paper o caminho da capa até o dia, uma parada e seu mapa, e a troca de base no roteiro. Mostrar navegação por teclado e toque, retorno à mesma página ao trocar o idioma, estado offline, guias da cidade e prévia da impressão. Verificar as versões estreita e larga com conteúdo real antes da implementação.
 

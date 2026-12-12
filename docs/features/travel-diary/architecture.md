@@ -26,11 +26,15 @@ flowchart LR
 
 A página raiz do Astro serve em `/JapanTrip/`. O navegador resolve as rotas por fragmento existentes. A camada React em TypeScript apresenta o estado da rota e mantém as interações do painel e do idioma. Os dados, as traduções e os créditos continuam nos arquivos versionados. Reaproveitar os comportamentos de agrupamento, datas e preços registrados na [arquitetura](../../architecture.md).
 
-A variante de carimbo de identidade usa a cidade como chave visual. A alternativa pessoal guarda no aparelho os IDs das visitas escolhidas e permite desfazer. A marcação pessoal tem significado próprio e não edita o itinerário compartilhado. Escolher a variante na revisão das telas. O álbum pessoal fica no backlog.
+O mantenedor escolheu selos de cidade com visitas pessoais opcionais. Agrupar as marcas locais por dia e ID da parada. Após a adesão, a união das paradas já concluídas no roteiro com as marcas pessoais determina a próxima visita. Desfazer remove a marca local. Em falha de armazenamento, informar o problema e manter o roteiro acessível. O álbum pessoal fica no backlog.
+
+## Revisão das telas
+
+A capa antes da viagem dá acesso ao roteiro, às cidades e às comidas. Durante a viagem, Hoje ganha destaque. O painel ilustra cada base com uma foto e agrupa nela as cidades dos bate-voltas. O dia reúne as paradas principais, opcionais e os pratos de `foodIds` com fotos e créditos disponíveis. As bandeiras coloridas acompanham os nomes dos três idiomas e a troca conserva a rota. [Telas no Paper](../../design/screens/README.md)
 
 ## Sequência de implementação
 
 1. Resolver rota, idioma e dia atual. Testar primeiro links da V1 e troca de idioma.
 2. Entregar navegação, próxima parada, cidades e deslocamentos com os dados reais.
-3. Aplicar o comportamento de carimbo aprovado. Reutilizar o conteúdo nas páginas de impressão e validar o ciclo de cache.
+3. Aplicar as visitas pessoais opcionais e testar o armazenamento local. Reutilizar o conteúdo nas páginas de impressão e validar o ciclo de cache.
 4. Revisar o build de produção nas larguras de celular e desktop. Comparar com o Paper e executar os [cenários da entrega](test-spec.md).
