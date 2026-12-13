@@ -11,7 +11,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",
-    "lint": "oxlint --deny-warnings src astro.config.mjs"
+    "lint": "oxlint --deny-warnings src astro.config.mjs",
+    "test": "node --test src/*.test.mjs",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.10",
@@ -26,7 +28,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
     "@magicuidesign/mcp": "2.1.1",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/vite": "^4",
     "@types/react": "^19",
     "@types/react-dom": "^19",
