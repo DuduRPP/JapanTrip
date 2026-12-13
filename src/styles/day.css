@@ -38,3 +38,10 @@
   .day-visited h2 { grid-column: 1 / -1; }
   .day-visited .photo img { aspect-ratio: 1.7; }
 }
+@media (width < 52rem) {
+  .day-feature .photo { order: 1; }
+  .day-feature .day-stop { display: flex; flex-direction: column; }
+  .day-feature .day-stop > p:not(.day-meta) { order: 1; }
+  .day-feature .day-actions { justify-content: center; }
+  .day-feature .day-map { width: 100%; text-align: center; }
+}

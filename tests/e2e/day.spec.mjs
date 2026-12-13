@@ -1,13 +1,19 @@
 import { test, expect } from '@playwright/test';
 import trip from '../../src/data/trip.json' with { type: 'json' };
 
-const day = trip.journey.find(step => step.id === 'asakusa');
+const days = trip.journey.filter(step => step.type === 'day');
+const day = days.find(step => step.id === 'asakusa');
 
 for (const lang of ['pt', 'en', 'ja']) {
   test('all main and optional descriptions remain visible in ' + lang, async ({ page }) => {
-    await page.goto('./#/' + lang + '/dia/asakusa');
-    for (const stop of day.stops) {
-      await expect(page.getByText(stop.description[lang], { exact: true })).toBeVisible();
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const entry of days) {
+      await page.goto('./#/' + lang + '/dia/' + entry.id);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(entry.title[lang]);
+      const descriptions = await page.locator('.day-stop > p:not(.day-meta)').evaluateAll(nodes =>
+        nodes.filter(node => node.clientHeight && node.scrollHeight <= node.clientHeight &&
+          node.scrollWidth <= node.clientWidth).map(node => node.innerText));
+      expect(descriptions.sort(), entry.id).toEqual(entry.stops.map(stop => stop.description[lang]).sort());
     }
   });
 }
@@ -31,4 +37,13 @@ test('stamps survive reload and can be undone without losing the description', a
   await page.goBack();
   await page.getByRole('button', { name: 'Undo stamp · ' + first.name.en }).click();
   await expect(current).toBeVisible();
+});
+
+test('the mobile map is above the photograph and visible without scrolling', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('./#/pt/dia/asakusa');
+  const map = page.getByRole('link', { name: /Abrir mapa.*Parque/ });
+  await expect(map).toBeInViewport();
+  const photo = page.locator('.day-feature img');
+  expect((await map.boundingBox()).y).toBeLessThan((await photo.boundingBox()).y);
 });
