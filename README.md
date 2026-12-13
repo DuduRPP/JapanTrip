@@ -7,14 +7,14 @@
 
 ## Como usar o diário
 
-![Capa do diário em 9 de janeiro, com o portal Kaminarimon, a próxima parada em Ueno e os atalhos para o mapa e o roteiro](docs/screenshots/v2/capa-desktop.jpg)
+![Capa com o torii de Miyajima no inverno, três atalhos e os carimbos das 18 cidades](docs/screenshots/v2/capa-desktop.jpg)
 
-[Ver o dia de Ueno e Asakusa no celular](docs/screenshots/v2/dia-mobile.jpg) · [Ver as bases e os bate-voltas no roteiro](docs/screenshots/v2/roteiro-mobile.jpg)
+[Capa no celular](docs/screenshots/v2/capa-mobile.jpg) · [Hoje](docs/screenshots/v2/hoje-mobile.jpg) · [Ueno e Asakusa](docs/screenshots/v2/dia-mobile.jpg) · [Roteiro](docs/screenshots/v2/roteiro-mobile.jpg) · [Cidades](docs/screenshots/v2/cidades-mobile.jpg) · [Comidas](docs/screenshots/v2/comidas-mobile.jpg)
 
 - **Hoje.** Durante a viagem, abra o dia da data local do aparelho pela capa. A próxima parada reúne mapa, duração e trajeto. As descrições completas acompanham as visitas principais, opcionais e já realizadas.
 - **Roteiro.** Cada cidade tem um carimbo. Abra uma base para percorrer os dias e bate-voltas daquela estadia. Os deslocamentos ligam as bases na ordem da viagem.
 - **Visitas pessoais.** Ative os carimbos no aparelho para registrar ou desfazer uma visita. O diário considera as suas marcas e as visitas já concluídas no roteiro ao escolher a próxima parada.
-- **Guias.** Consulte hotéis, pratos, restaurantes e compras. As fotografias têm créditos e os endereços em japonês ajudam a localizar cada lugar. Troque entre 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English na página aberta.
+- **Cidades e comidas.** Toque em um dos 18 carimbos da capa ou escolha uma cidade pela foto. Em Comidas, escolha um prato para descobrir onde prová-lo. Troque entre 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English na página aberta.
 - **Offline e PDF.** Abra o diário com conexão e aguarde a confirmação de que o conteúdo está disponível offline. Mapas e referências externas precisam de rede. A opção de PDF abre o roteiro completo no idioma selecionado para impressão pelo navegador.
 
 ## Instalação e desenvolvimento
