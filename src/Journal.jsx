@@ -169,7 +169,7 @@ export default function Journal({ route }) {
       } : item) }} coverPhoto={coverPhoto} cities={cities} display={display}
       title={title} dayText={dayText} date={date} back={href(lang)} /> : <>
       {!home && trip.demo && <p className="sample">{t.sample}</p>}
-      {home ? <Cover today={today} lang={lang} stepHref={stepHref} shortDate={shortDate}
+      {home ? <Cover today={today} lang={lang} translate={translate} stepHref={stepHref} shortDate={shortDate}
         openRoute={() => dialog.current.showModal()} />
         : cityPage && city ? <CityHeading city={city} title={heading} />
         : step?.type !== 'day' && <h1>{heading}</h1>}

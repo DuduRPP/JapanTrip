@@ -13,6 +13,7 @@ const copy = {
 
 type Props = {
   lang: keyof typeof copy;
+  translate: (value: { pt: string; ja?: string; en?: string }) => string;
   today?: Step;
   stepHref: (step: Step) => string;
   shortDate: (date: string) => string;
@@ -29,10 +30,9 @@ function InteractiveHoverButton({ title, onClick }: { title: string; onClick: ()
   </button>;
 }
 
-export default function Cover({ lang, today, stepHref, shortDate, openRoute }: Props) {
+export default function Cover({ lang, translate, today, stepHref, shortDate, openRoute }: Props) {
   const visits = useVisits();
   const stop = today?.stops && nextStop<NonNullable<Step["stops"]>[number]>({ id: today.id, stops: today.stops }, visits);
-  const translate = (value: Record<typeof lang, string>) => value[lang];
   const t = labels[lang];
   const c = copy[lang];
   const first = trip.journey[0];
