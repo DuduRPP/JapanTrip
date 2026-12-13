@@ -16,7 +16,7 @@ export function Photo({ id, translate, eager = false, caption = false }) {
   </figure>;
 }
 
-function Status({ done, complete, pending }) {
+export function Status({ done, complete, pending }) {
   return <span className={'status' + (done ? ' status-done' : '')}>
     <span className="status-box" aria-hidden="true">{done && <Icon name="check" />}</span>
     <span className="sr-only">{done ? complete : pending}</span>

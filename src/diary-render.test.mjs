@@ -48,3 +48,29 @@ test('cover falls back to Portuguese for missing guide, stop, title and photo tr
   assert.ok(during.includes(stop.name.pt));
   assert.ok(during.includes(`alt="${photos[day.photo].alt.pt}"`));
 });
+
+test('the day shows published tasting status for illustrated and text-only dishes', t => {
+  const originalIds = day.foodIds;
+  const originalFoods = city.foods;
+  t.after(() => {
+    day.foodIds = originalIds;
+    city.foods = originalFoods;
+  });
+  city.foods = [true, false].flatMap(illustrated =>
+    [true, false].map(done => ({
+      ...originalFoods.find(food => Boolean(food.photo) === illustrated),
+      id: `${illustrated ? 'card' : 'text'}-${done}`,
+      done,
+    }))
+  );
+  day.foodIds = city.foods.map(food => food.id);
+  const html = render({ lang: 'en', kind: 'dia', id: day.id });
+  const [cards, suggestions] = html.split('class="day-more"');
+  for (const food of city.foods) {
+    const layout = food.photo ? cards : suggestions;
+    const link = layout.split(`href="#/en/sabores/tokyo?prato=${food.id}">`)[1]?.split('</a>')[0];
+    assert.ok(link?.includes(food.name.en), food.id);
+    assert.ok(link.includes(`class="sr-only">${food.done ? 'Tasted' : 'To try'}</span>`), food.id);
+    assert.equal(link.includes('status-done'), food.done);
+  }
+});

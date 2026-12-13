@@ -1,6 +1,6 @@
 import trip from './data/trip.json';
 import { labels, languages } from './labels';
-import { Photo } from './TripContent';
+import { Photo, Status } from './TripContent';
 import { localDateKey } from './Timeline';
 import CitySeal from './CitySeal';
 import { nextStop, saveVisits, toggleVisit, useVisits, visited } from './visits';
@@ -32,7 +32,7 @@ type Day = {
   foodIds?: string[];
   shopIds?: string[];
 };
-type Food = { id: string; name: Text; description: Text; photo?: string; venues?: { name: Text }[] };
+type Food = { id: string; name: Text; description: Text; done: boolean; photo?: string; venues?: { name: Text }[] };
 type City = { id: string; name: Text; photo: string; foods: Food[]; shops?: { id: string; name: Text }[] };
 type Props = {
   day: Day;
@@ -89,6 +89,11 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
   const foods = day.foodIds?.map(id => city.foods.find(item => item.id === id)).filter(item => !!item) ?? [];
   const illustrated = foods.filter(food => food.photo);
   const others = foods.filter(food => !food.photo);
+  function foodLink(food: Food) {
+    return <a key={food.id} href={foodHref(food)}>
+      <Status done={food.done} complete={t.tasted} pending={t.untasted} /> {translate(food.name)}
+    </a>;
+  }
   const shops = day.shopIds?.map(id => city.shops?.find(item => item.id === id)).filter(item => !!item) ?? [];
   const nextLink = <a className="day-next" href={nextDayHref}>
     {nextDay?.title ? translate(nextDay.title) : t.route} <span aria-hidden="true">→</span>
@@ -163,13 +168,13 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
         <h2>{copy.food}</h2>
         <div className="day-food-grid">{illustrated.map(food => <div key={food.id}>
           <Photo id={food.photo} translate={translate} />
-          <h3><a href={foodHref(food)}>{translate(food.name)}</a></h3>
+          <h3>{foodLink(food)}</h3>
           {food.venues?.[0] && <strong>{translate(food.venues[0].name)}</strong>}
           <p className="day-meta">{translate(food.description)}</p>
         </div>)}</div>
         {others.length > 0 && <div className="day-more">
           {illustrated.length > 0 && <h3>{copy.more}</h3>}
-          {others.map(food => <a key={food.id} href={foodHref(food)}>{translate(food.name)}</a>)}
+          {others.map(foodLink)}
         </div>}
       </section>}
     </div>}
