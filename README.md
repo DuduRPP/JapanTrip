@@ -7,7 +7,7 @@
 
 ## Como usar o diário
 
-![Capa do diário de viagem no desktop, com o postal de Miyajima e os atalhos para o roteiro](docs/screenshots/v2/capa-desktop.jpg)
+![Capa do diário em 9 de janeiro, com o portal Kaminarimon, a próxima parada em Ueno e os atalhos para o mapa e o roteiro](docs/screenshots/v2/capa-desktop.jpg)
 
 [Ver o dia de Ueno e Asakusa no celular](docs/screenshots/v2/dia-mobile.jpg) · [Ver as bases e os bate-voltas no roteiro](docs/screenshots/v2/roteiro-mobile.jpg)
 
