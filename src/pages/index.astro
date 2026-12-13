@@ -1,14 +1,19 @@
 ---
 import '../styles/global.css'
+import App from '../App'
 ---
 <!doctype html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#faf4e6" />
+    <link rel="manifest" href="/JapanTrip/manifest.webmanifest" />
+    <link rel="icon" href="/JapanTrip/icons/torii.svg" />
+    <link rel="apple-touch-icon" href="/JapanTrip/icons/diario-192.png" />
     <title>JapanTrip</title>
   </head>
   <body>
-    <main><h1>JapanTrip</h1></main>
+    <App client:only="react" />
   </body>
 </html>

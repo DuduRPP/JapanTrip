@@ -2,14 +2,17 @@ import { useState } from 'react';
 import photos from './data/photos.json';
 import { Icon } from './Icons';
 
-export function Photo({ id, translate, eager = false }) {
+export function Photo({ id, translate, eager = false, caption = false }) {
   const photo = photos[id];
   const [failed, setFailed] = useState(false);
   if (!photo || failed) return null;
   return <figure className="photo">
     <img src={photo.url} alt={translate(photo.alt)} loading={eager ? 'eager' : 'lazy'}
       onError={() => setFailed(true)} />
-    <figcaption><a href={photo.source}>{photo.author}</a> · <a href={photo.licenseUrl}>{photo.license}</a></figcaption>
+    <figcaption>
+      {caption && <span>{translate(photo.alt)}</span>}
+      <a href={photo.source}>{photo.author}</a> · <a href={photo.licenseUrl}>{photo.license}</a>
+    </figcaption>
   </figure>;
 }
 

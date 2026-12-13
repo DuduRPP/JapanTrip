@@ -1,15 +1,21 @@
 import { useEffect, useRef, useState } from 'react';
-import { createRoot } from 'react-dom/client';
+import { BookOpen, CalendarDays, Menu } from 'lucide-react';
+import { href, groupJourney } from './routes';
+import DiaryDay from './DiaryDay';
+import Cover from './Cover';
+import { useVisits, visited } from './visits';
+import './styles/diary-fonts.css';
 import trip from './data/trip.json';
 import { cityLabels, labels, languages } from './labels';
 import { Icon } from './Icons';
-import { Timeline, TodayLink, groupJourney, localDateKey } from './Timeline';
-import { CityFood, DayContent, HotelList, Photo, ShoppingList, TransportList } from './TripContent';
+import { Timeline, RouteIndex, localDateKey } from './Timeline';
+import { CityFood, HotelList, Photo, ShoppingList, TransportList } from './TripContent';
 import { LanguagePicker } from './LanguagePicker';
-import { CityHeading, DayHeading } from './CityHeading';
+import { CityHeading } from './CityHeading';
 import { TripPrint } from './TripPrint';
 import { PwaControls } from './pwa';
 import './style.css';
+import './styles/shell.css';
 
 const cities = Object.assign(Object.create(null), Object.fromEntries(trip.cities.map(city => [city.id, city])));
 const timelineGroups = groupJourney(trip.journey);
@@ -20,24 +26,6 @@ const cityPages = [
   { kind: 'sabores', label: 'food', title: 'foodTitle', icon: 'bowl' },
   { kind: 'compras', label: 'shopping', title: 'shoppingTitle', icon: 'bag' },
 ];
-const entryQueryKeys = new Map([['sabores', 'prato'], ['compras', 'loja']]);
-
-function readRoute() {
-  const [path, query] = window.location.hash.slice(1).split('?');
-  const parts = path.split('/').filter(Boolean);
-  const hasLanguage = Object.hasOwn(languages, parts[0]);
-  const [kind = 'inicio', id] = hasLanguage ? parts.slice(1) : parts;
-  const entryKey = entryQueryKeys.get(kind);
-  const entryId = entryKey ? new URLSearchParams(query).get(entryKey) : null;
-  return { lang: hasLanguage ? parts[0] : 'pt', kind, id, entryId };
-}
-
-function href(lang, kind = 'inicio', id, entryId) {
-  const path = '#/' + [lang, kind, id].filter(Boolean).join('/');
-  const entryKey = entryQueryKeys.get(kind);
-  return entryKey && entryId ? path + '?' + new URLSearchParams({ [entryKey]: entryId }) : path;
-}
-
 function BackToTop({ header, label }) {
   const [visible, setVisible] = useState(false);
 
@@ -60,8 +48,9 @@ function BackToTop({ header, label }) {
   </button>;
 }
 
-function App() {
-  const [route, setRoute] = useState(readRoute);
+export default function Journal({ route }) {
+  const visits = useVisits();
+  const dialog = useRef(null);
   const [todayKey, setTodayKey] = useState(() => localDateKey());
   const main = useRef(null);
   const header = useRef(null);
@@ -92,30 +81,26 @@ function App() {
     (kind === 'dia' && step.type === 'day') || (kind === 'trajeto' && step.type === 'transfer')
   ));
   const step = trip.journey[stepIndex];
+  const nextDay = trip.journey.slice(stepIndex + 1).find(item => item.type === 'day');
   const cityPage = cityPages.find(page => page.kind === kind);
   const city = cityPage ? cities[id] : cities[step?.city];
   const home = kind === 'inicio' && !id;
+  const index = kind === 'roteiro' && !id;
+  const directory = kind === 'cidades' || (kind === 'sabores' && !id);
   const printable = kind === 'pdf' && !id;
   const display = { t: cityLabels(lang, city), lang, translate, duration, yen };
   const today = trip.journey.find(item => item.type === 'day' && item.date === todayKey);
   const cityDays = city ? trip.journey.filter(item => item.type === 'day' && item.city === city.id) : [];
   let heading = t.missing;
   if (home) heading = t.title;
+  else if (index) heading = t.completeTrip;
+  else if (directory) heading = kind === 'sabores' ? t.food : t.cities;
   else if (printable) heading = t.completeTrip;
   else if (step) heading = title(step);
   else if (city) {
     const name = translate(city.name);
     heading = cityPage.title ? display.t[cityPage.title](name) : name;
   }
-
-  useEffect(() => {
-    function onHashChange() {
-      hasNavigated.current = true;
-      setRoute(readRoute());
-    }
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
-  }, []);
 
   useEffect(() => {
     const refresh = () => setTodayKey(localDateKey());
@@ -130,6 +115,9 @@ function App() {
   }, []);
 
   useEffect(() => {
+    const navigating = hasNavigated.current;
+    hasNavigated.current = true;
+    document.title = heading + ' · JapanTrip';
     document.documentElement.lang = locale;
     const entry = main.current?.querySelector('.linked-entry');
     if (entry) {
@@ -137,59 +125,62 @@ function App() {
       entry.focus({ preventScroll: true });
       return;
     }
-    if (hasNavigated.current) {
+    if (navigating) {
       window.scrollTo(0, 0);
       main.current?.focus({ preventScroll: true });
     }
   }, [locale, kind, id, entryId]);
 
+  const timeline = {
+    indexHref: href(lang, 'roteiro'), groups: timelineGroups, cities, t, translate, title, dayText, shortDate, stepHref, cityHref,
+    selected: step, today, cityId: city?.id, cityPage: cityPage?.kind, cityPages,
+  };
+
+  const sections = [
+    { label: t.today, url: today ? stepHref(today) : href(lang), icon: CalendarDays, active: home || (today && step === today) },
+    { label: t.route, url: timeline.indexHref, icon: Menu, active: index || (step && step !== today) },
+    { label: t.guides, url: href(lang, 'cidades'), icon: BookOpen, active: directory || (cityPage && city) },
+  ];
+
   return <div className="site" style={{ '--accent': city?.accent }}>
     <a className="skip" href="#content" onClick={event => { event.preventDefault(); main.current?.focus(); }}>{t.skip}</a>
     <header className="site-header" ref={header} tabIndex={-1}>
-      <Timeline groups={timelineGroups} cities={cities} t={t} translate={translate}
-        title={title} dayText={dayText} shortDate={shortDate} stepHref={stepHref} cityHref={cityHref}
-        selected={step} today={today} cityId={city?.id} cityPage={cityPage?.kind} cityPages={cityPages} />
-      <a className="brand" href={href(lang)} aria-current={home ? 'page' : undefined}>{t.title}</a>
+      <a className="brand" href={href(lang)} aria-current={home ? 'page' : undefined}>
+        <BookOpen aria-hidden="true" /> JapanTrip
+      </a>
+      <nav className="primary-nav" aria-label={t.title}>
+        {sections.map(({ label, url, icon: Symbol, active }) =>
+          <a key={url} href={url} aria-current={active ? 'location' : undefined}>
+            <Symbol aria-hidden="true" />{label}
+          </a>)}
+      </nav>
       <div className="header-actions">
+        <Timeline dialog={dialog} {...timeline} />
         {!printable && <a className="icon-link header-pdf" href={href(lang, 'pdf')} aria-label={t.pdf} title={t.pdf}>
-          <Icon name="print" />
+          <Icon name="print" /><span>{t.pdf}</span>
         </a>}
         <LanguagePicker lang={lang} label={t.language} languageHref={code => href(code, kind, id, entryId)} />
       </div>
     </header>
     <div className={'wrap ' + (home || printable ? 'cover-shell' : 'journal-shell')}>
     <main id="content" className={'page' + (home ? ' cover' : printable ? ' printable' : '')} tabIndex={-1} ref={main}>
-    {printable ? <TripPrint trip={trip} coverPhoto={coverPhoto} cities={cities} display={display}
+    {printable ? <TripPrint trip={{ ...trip, journey: trip.journey.map(item => item.stops ? {
+        ...item, stops: item.stops.map(stop => ({ ...stop, done: visited(item.id, stop, visits) })),
+      } : item) }} coverPhoto={coverPhoto} cities={cities} display={display}
       title={title} dayText={dayText} date={date} back={href(lang)} /> : <>
       {!home && trip.demo && <p className="sample">{t.sample}</p>}
-      {step?.type === 'day' ? <DayHeading city={city} cityName={translate(city.name)}
-        cityHref={cityHref('cidade', city.id)} title={heading} day={dayText(step.number)}
-        date={step.date} formattedDate={date(step.date)} />
-        : city ? <CityHeading city={city} title={heading} /> : <h1>{heading}</h1>}
-      {home && <>
-        <div className="cover-actions">
-          {trip.journey[0] && <a className="start-trip" href={stepHref(trip.journey[0])}>
-            {t.startTrip} <Icon name="next" />
-          </a>}
-          <TodayLink step={today} stepHref={stepHref} label={t.goToday} />
-        </div>
-        <div className="cover-photo"><Photo id={coverPhoto} translate={translate} eager /></div>
-        <section className="cover-destinations" aria-labelledby="cover-cities-title">
-          <h2 id="cover-cities-title">{t.cities}</h2>
-          <ul className="plain cover-cities">
-            {trip.cities.map(item => <li key={item.id} style={{ '--accent': item.accent }}>
-              <a href={cityHref('cidade', item.id)}>
-                <span className="stamp"><Icon name={item.symbol} /></span>
-                <span className="cover-city-name">{translate(item.name)}
-                  {lang !== 'ja' && <small lang="ja">{item.name.ja}</small>}
-                </span>
-                <Icon name="chevron" />
-              </a>
-            </li>)}
-          </ul>
-        </section>
-        {trip.demo && <p className="sample">{t.sample}</p>}
-      </>}
+      {home ? <Cover today={today} lang={lang} stepHref={stepHref} shortDate={shortDate}
+        openRoute={() => dialog.current.showModal()} />
+        : cityPage && city ? <CityHeading city={city} title={heading} />
+        : step?.type !== 'day' && <h1>{heading}</h1>}
+      {index && <RouteIndex {...timeline} />}
+      {directory && <div className="postcards grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {trip.cities.map(place => <article key={place.id}>
+          <Photo id={place.photo} translate={translate} />
+          <h2><a href={cityHref(kind === 'sabores' ? 'sabores' : 'cidade', place.id)}>{translate(place.name)} ↗</a></h2>
+          {kind === 'sabores' && <p>{place.foods.map(food => translate(food.name)).join(' · ')}</p>}
+        </article>)}
+      </div>}
       {kind === 'cidade' && city && <div className="spread spread-side city-overview">
         <Photo key={city.id} id={city.photo ?? cityDays.find(item => item.photo)?.photo} translate={translate} eager />
         <section className="copy">
@@ -203,13 +194,19 @@ function App() {
         </section>
       </div>}
       {kind === 'hoteis' && city && <HotelList city={city} display={display} />}
-      {step?.type === 'day' && <DayContent day={step} city={city} display={display}
+      {step?.type === 'day' && <DiaryDay cityHref={cityHref('cidade', city.id)}
+        lastDay={!nextDay} nextDayHref={nextDay ? stepHref(nextDay) : href(lang, 'roteiro')} day={step} city={city} display={display}
         foodHref={food => href(lang, 'sabores', city.id, food.id)}
         shopHref={shop => href(lang, 'compras', city.id, shop.id)} />}
       {step?.type === 'transfer' && <section>
         <p className="chapter"><Icon name="train" /> {t.transfer}</p>
         <h2>{t.transport}</h2>
-        <TransportList step={step} display={display} />
+        <div className="grid gap-8 md:grid-cols-2">
+          <TransportList step={step} display={display} />
+          <aside><Photo id={cities[step.to].photo} translate={translate} eager />
+            <a className="destination" href={cityHref('cidade', step.to)}>{cityName(step.to)} ↗</a>
+          </aside>
+        </div>
       </section>}
       {kind === 'sabores' && city && <CityFood city={city} display={display} selectedId={entryId} />}
       {kind === 'compras' && city && <ShoppingList city={city} display={display} selectedId={entryId} />}
@@ -229,13 +226,11 @@ function App() {
           <Icon name={page.icon} /> {t[page.label]}
         </a>)}
       </nav>}
-      {!home && !step && !city && <a href={href(lang)}>{t.title}</a>}
+      {!home && !index && !directory && !step && !city && <a href={href(lang)}>{t.title}</a>}
     </>}
     </main>
     </div>
     <BackToTop header={header} label={t.backToTop} />
-    <footer className="site-footer wrap"><PwaControls t={t} /></footer>
+    <footer className="site-footer wrap">{!printable && <a href={href(lang, 'pdf')}>{t.pdf}</a>}<PwaControls t={t} /></footer>
   </div>;
 }
-
-createRoot(document.getElementById('root')).render(<App />);
