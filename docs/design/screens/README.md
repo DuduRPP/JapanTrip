@@ -1,5 +1,13 @@
 # Revisão das telas · JapanTrip
 
+## Quarta rodada · capa e navegação
+
+O mantenedor aprovou os [planos de implementação e testes](https://github.com/DuduRPP/JapanTrip/issues/1#issuecomment-7677248583) com um ajuste final. No cabeçalho, o botão à esquerda abre o roteiro apenas pelo ícone. O PDF também tem um ícone próprio. Os dois controles mantêm nomes acessíveis nos três idiomas.
+
+Na [capa do desktop](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a149) e na [capa do celular](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a19A), três cartões levam ao primeiro dia, às cidades e às comidas. Cada um dos 18 carimbos abre a respectiva cidade. [Durante a viagem](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1J6), a próxima parada e o mapa têm prioridade. A aba [Cidades](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1EA) usa fotos dos lugares. [Comidas](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1GB) destaca um prato por destino.
+
+A [ilustração de inverno](../../../public/photos/miyajima-winter.webp) foi criada com IA a partir da [foto do torii de Itsukushima por Jakub Hałun](https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset,_Miyajima,_Japan,_20240816_1839_4180.jpg), sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A cena ganhou neve, textura de xilogravura e enquadramento panorâmico.
+
 ## Terceira rodada · aprovada para implementação
 
 O mantenedor aprovou em conversa os quadros da terceira rodada e autorizou a implementação com a arquitetura e os cenários de verificação apresentados na revisão d12ea465c8cbe6afd47990fa6ea5c9fc7d40afe6. A revisão técnica e a decisão de merge seguem no [PR #2](https://github.com/DuduRPP/JapanTrip/pull/2).
