@@ -1,0 +1,51 @@
+import { expect, test } from '@playwright/test'
+import trip from '../../src/data/trip.json' with { type: 'json' }
+import { labels } from '../../src/labels.js'
+
+test.use({ serviceWorkers: 'allow' })
+
+test('the complete journal prints in every language after an offline reload', async ({ page, context }, testInfo) => {
+  test.setTimeout(240000)
+  const worker = await page.request.get('sw.js')
+  expect(worker.status()).toBe(200)
+  await page.goto('./')
+  await expect(page.locator('link[rel="manifest"]')).toHaveAttribute('href', /manifest\.webmanifest$/)
+  await expect(page.locator('.offline-status')).toBeVisible({ timeout: 20000 })
+  await context.setOffline(true)
+  for (const language of ['pt', 'en', 'ja']) {
+    await page.goto('./#/' + language + '/pdf')
+    const response = await page.reload()
+    expect(response.fromServiceWorker()).toBe(true)
+    await expect(page.locator('.print-book h1')).toHaveText(labels[language].title)
+    await expect(page.locator('.print-itinerary .print-city-entry')).toHaveCount(33)
+    await expect(page.locator('.print-itinerary .print-entry')).toHaveCount(trip.journey.length)
+    await expect(page.locator('.print-city-guide .print-entry')).toHaveCount(trip.cities.length)
+    await page.locator('.print-book img').evaluateAll(images => Promise.all(images.map(image => image.decode())))
+    const pdf = await page.pdf({ preferCSSPageSize: true, path: testInfo.outputPath(language + '.pdf') })
+    expect(pdf.subarray(0, 5).toString()).toBe('%PDF-')
+  }
+})
+
+test('activation replaces only this diary cache and reports incomplete storage', async ({ page, baseURL }) => {
+  const prior = 'japantrip-' + baseURL + '-v1'
+  await page.goto('manifest.webmanifest')
+  await page.evaluate(async key => {
+    await caches.open('unrelated')
+    const previous = await caches.open(key)
+    await previous.add('index.html')
+  }, prior)
+  await page.goto('./')
+  await expect(page.locator('.offline-status')).toBeVisible({ timeout: 20000 })
+  const keys = await page.evaluate(() => caches.keys())
+  expect(keys).toContain('unrelated')
+  expect(keys).not.toContain(prior)
+  const current = keys.find(key => key.startsWith('japantrip-' + baseURL))
+  const lost = await page.evaluate(async key => {
+    const cache = await caches.open(key)
+    return cache.delete('icons/diario-512.png')
+  }, current)
+  expect(lost).toBe(true)
+  await page.reload()
+  await expect(page.locator('.pwa-controls')).toBeVisible()
+  await expect(page.locator('.offline-status')).toHaveCount(0)
+})

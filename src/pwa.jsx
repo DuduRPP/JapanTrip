@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Icon } from './Icons';
+import './styles/pwa.css';
 
 export function PwaControls({ t }) {
   const [prompt, setPrompt] = useState(null);
@@ -30,14 +31,22 @@ export function PwaControls({ t }) {
   useEffect(() => {
     if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
     const worker = navigator.serviceWorker;
-    const refresh = () => setOffline(Boolean(worker.controller));
+    function refresh() {
+      setOffline(false);
+      worker.controller?.postMessage('check-offline');
+    }
+    function onMessage(event) {
+      if (event.source === worker.controller && event.data === 'offline-ready') setOffline(true);
+    }
+    worker.addEventListener('message', onMessage);
     worker.addEventListener('controllerchange', refresh);
     refresh();
-    worker.register(new URL('sw.js', document.baseURI))
-      .then(() => worker.ready)
-      .then(refresh)
+    worker.register(new URL('sw.js', document.baseURI), { updateViaCache: 'none' })
       .catch(error => console.warn('Service worker:', error));
-    return () => worker.removeEventListener('controllerchange', refresh);
+    return () => {
+      worker.removeEventListener('message', onMessage);
+      worker.removeEventListener('controllerchange', refresh);
+    };
   }, []);
 
   async function install() {
