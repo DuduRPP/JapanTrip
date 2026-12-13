@@ -12,6 +12,8 @@ test('the complete journal prints in every language after an offline reload', as
   await expect(page.locator('link[rel="manifest"]')).toHaveAttribute('href', /manifest\.webmanifest$/)
   await expect(page.locator('.offline-status')).toBeVisible({ timeout: 20000 })
   await context.setOffline(true)
+  await page.reload()
+  await page.locator('main img[src$="miyajima-winter.webp"]').evaluate(image => image.decode())
   for (const language of ['pt', 'en', 'ja']) {
     await page.goto('./#/' + language + '/pdf')
     const response = await page.reload()

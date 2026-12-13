@@ -27,11 +27,11 @@ function render(route) {
   }
 }
 
-test('cover falls back to Portuguese for missing guide, stop, title and photo translations', t => {
+test('cover and directory fall back to Portuguese for missing city, stop, title and photo translations', t => {
   t.mock.timers.enable({ apis: ['Date'], now: new Date(2027, 0, 1) });
   const first = trip.journey[0];
   const stop = day.stops.find(item => !item.optional && !item.done);
-  for (const value of [first.title, city.name, day.title, stop.name, photos[day.photo].alt, photos[trip.coverPhoto].alt]) {
+  for (const value of [first.title, city.name, day.title, stop.name, photos[city.photo].alt]) {
     const original = value.ja;
     delete value.ja;
     t.after(() => { value.ja = original; });
@@ -40,13 +40,13 @@ test('cover falls back to Portuguese for missing guide, stop, title and photo tr
   const before = render(route);
   assert.ok(before.includes(first.title.pt));
   assert.ok(before.includes(city.name.pt));
-  assert.ok(before.includes(`alt="${photos[trip.coverPhoto].alt.pt}"`));
+  const directory = render({ lang: 'ja', kind: 'cidades' });
+  assert.ok(directory.includes(`alt="${photos[city.photo].alt.pt}"`));
 
   t.mock.timers.setTime(new Date(2027, 0, 9).getTime());
   const during = render(route);
   assert.ok(during.includes(day.title.pt));
   assert.ok(during.includes(stop.name.pt));
-  assert.ok(during.includes(`alt="${photos[day.photo].alt.pt}"`));
 });
 
 test('the day shows published tasting status for illustrated and text-only dishes', t => {

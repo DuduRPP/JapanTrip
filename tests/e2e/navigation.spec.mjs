@@ -5,7 +5,7 @@ for (const date of ['2027-01-07', '2027-02-10']) {
   test('the cover opens the index on ' + date, async ({ page }) => {
     await page.clock.setFixedTime(new Date(date + 'T12:00:00+09:00'))
     await page.goto('./')
-    await page.getByRole('button', { name: 'Abrir roteiro' }).click()
+    await page.getByRole('button', { name: 'Roteiro', exact: true }).click()
     await expect(page.getByRole('dialog')).toBeVisible()
     await expect(page.locator('[data-today]')).toHaveCount(0)
   })
@@ -81,7 +81,7 @@ test('route controls and the map remain reachable at 320 CSS pixels', async ({ p
   await page.goto('./')
   await page.locator('main a[href="#/pt/dia/asakusa"]').tap()
   const links = page.locator('.primary-nav a')
-  await expect(links).toHaveText(['Hoje', 'Roteiro', 'Guias'])
+  await expect(links).toHaveText(['Hoje', 'Roteiro', 'Cidades', 'Comidas'])
   await expect(links.first()).toHaveAttribute('aria-current', 'location')
   const trigger = page.locator('button[aria-controls="timeline-panel"]')
   await trigger.tap()
@@ -100,4 +100,38 @@ test('route controls and the map remain reachable at 320 CSS pixels', async ({ p
     expect(bounds.x + bounds.width).toBeLessThanOrEqual(320)
     expect(Math.min(bounds.width, bounds.height)).toBeGreaterThanOrEqual(44)
   }
+})
+
+test('winter cover, linked seals and destination directories', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-01T09:00:00+09:00'))
+  await page.goto('./')
+  const main = page.getByRole('main')
+  const cards = main.locator('.cover-links a')
+  await expect(cards).toHaveCount(3)
+  await expect(cards.first()).toHaveCSS('background-color', 'rgb(175, 57, 41)')
+  await expect(cards.first()).toHaveAttribute('href', '#/pt/dia/' + trip.journey[0].id)
+  for (const control of [page.locator('.timeline-toggle'), page.locator('.header-pdf')]) {
+    await expect(control).toBeVisible()
+    await expect(control).toHaveText('')
+    await expect(control).toHaveAccessibleName(await control.getAttribute('title'))
+  }
+  const seals = main.locator('a[href*="/cidade/"]')
+  await expect(seals).toHaveCount(18)
+  for (const [i, city] of trip.cities.entries()) {
+    await expect(seals.nth(i)).toHaveAttribute('href', '#/pt/cidade/' + city.id)
+    await expect(seals.nth(i).locator('use')).toHaveAttribute('href', new RegExp('#' + city.id + '$'))
+  }
+  await cards.nth(1).click()
+  await expect(main.locator('img')).toHaveCount(18)
+  await page.goBack()
+  await cards.last().click()
+  for (const city of trip.cities) {
+    const food = city.foods.find(item => item.photo) ?? city.foods[0]
+    const link = main.locator('a[href="#/pt/sabores/' + city.id + '?prato=' + food.id + '"]')
+    await expect(link).toContainText(food.name.pt)
+    await expect(link).toContainText(city.name.pt)
+    await expect(link.locator(food.photo ? 'img' : 'svg')).toHaveCount(1)
+  }
+  await main.locator('a[href*="?prato="]').first().click()
+  await expect(main.locator('.linked-entry')).toBeFocused()
 })

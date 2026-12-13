@@ -48,7 +48,9 @@ export function Timeline({ dialog, ...props }) {
   return <div className="timeline">
     <button type="button" className="timeline-toggle utility-button" aria-haspopup="dialog"
       aria-controls="timeline-panel" aria-label={t.route} title={t.route} onClick={showTimeline}>
-      <Icon name="route" /><span>{t.route}</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+        <path d="M5 16a3 3 0 1 0 .01 0M19 2a3 3 0 1 0 .01 0M8 19h8a3.5 3.5 0 1 0 0-7H8a3.5 3.5 0 1 1 0-7h8" />
+      </svg>
     </button>
     <dialog className="timeline-panel" id="timeline-panel" ref={dialog} aria-labelledby="timeline-title"
       onClick={event => { if (event.target === event.currentTarget) dialog.current.close(); }}>

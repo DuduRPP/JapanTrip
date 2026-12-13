@@ -6,7 +6,7 @@ export const languages = {
 
 export const labels = {
   pt: {
-    title: 'Viagem ao Japão', guides: 'Guias',
+    title: 'Viagem ao Japão', cityIndex: 'Cidades', foodIndex: 'Comidas',
     overview: 'Visão geral', route: 'Roteiro', stays: 'Hotéis', food: 'Comidas',
     staysTitle: city => `Onde dormir em ${city}`,
     foodTitle: city => `À mesa em ${city}`,
@@ -37,7 +37,7 @@ export const labels = {
     skip: 'Pular para o conteúdo', missing: 'Página não encontrada', empty: 'Ainda não há itens nesta seção.',
   },
   ja: {
-    title: '日本の旅日記', guides: 'ガイド',
+    title: '日本の旅日記', cityIndex: '街', foodIndex: 'グルメ',
     overview: '街の概要', route: '旅程', stays: 'ホテル', food: 'ご当地グルメ',
     staysTitle: city => `${city}でひと休み`,
     foodTitle: city => `${city}のおいしいもの巡り`,
@@ -68,7 +68,7 @@ export const labels = {
     skip: '本文へ移動', missing: 'ページが見つかりません', empty: 'まだ項目がありません。',
   },
   en: {
-    title: 'Japan Travel Journal', guides: 'Guides',
+    title: 'Japan Travel Journal', cityIndex: 'Cities', foodIndex: 'Food',
     overview: 'Overview', route: 'Itinerary', stays: 'Hotels', food: 'Local food',
     staysTitle: city => `Where to stay in ${city}`,
     foodTitle: city => `A taste of ${city}`,

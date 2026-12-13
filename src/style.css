@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   font-family: "DM Sans", "Yu Gothic", Meiryo, sans-serif;
   color: #242820;
   background: #faf4e6;
@@ -32,14 +32,8 @@ svg { width: 1.2em; height: 1.2em; vertical-align: -.22em; flex-shrink: 0; }
 .city-nav a:hover { background: #e6ece9; }
 .page { min-width: 0; padding-block: 2rem 4rem; }
 .journal-shell .page { max-width: 64rem; margin-inline: auto; }
-.cover { max-width: 64rem; margin-inline: auto; padding-top: clamp(2rem, 4.5vw, 4.25rem); text-align: center; }
-.cover h1 { margin-bottom: .45rem; }
 .start-trip { display: inline-flex; align-items: center; gap: .8rem; min-height: 48px; border-radius: .3rem; padding: .55rem 1.1rem; color: white; background: #873747; font-weight: 700; text-decoration: none; }
 .start-trip:hover { background: #692937; }
-.cover-photo .photo img { aspect-ratio: 2; object-position: center; }
-.cover-photo figcaption { text-align: end; }
-.cover-photo figcaption span { float: left; text-align: start; margin-right: .6rem; }
-.cover .sample { margin: 1.3rem 0 0; }
 .city-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(.75rem, 3vw, 2rem); padding-bottom: .9rem; margin-bottom: 1.65rem; border-bottom: 2px solid var(--accent); }
 .city-heading :is(h1, h2) { margin: 0; color: var(--accent); text-wrap: pretty; }
 .city-heading .chapter { margin: .45rem 0 0; }
@@ -202,7 +196,6 @@ p { line-height: 1.55; }
 }
 @media (max-width: 34rem) {
   .wrap { width: calc(100% - 2rem); }
-  .cover-photo .photo img { aspect-ratio: 4 / 3; }
   .city-heading h1 { font-size: clamp(2.2rem, 10vw, 2.7rem); overflow-wrap: anywhere; }
   .venue-list .venue-row { grid-template-columns: minmax(0, 1fr); }
 }

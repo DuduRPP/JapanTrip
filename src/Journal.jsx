@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
-import { BookOpen, CalendarDays, Menu } from 'lucide-react';
+import { FileDown } from 'lucide-react';
 import { href, groupJourney } from './routes';
 import DiaryDay from './DiaryDay';
-import Cover from './Cover';
+import Cover, { CoverCredit } from './Cover';
+import Directory from './Directory';
 import { useVisits, visited } from './visits';
 import './styles/diary-fonts.css';
 import trip from './data/trip.json';
@@ -94,7 +95,7 @@ export default function Journal({ route }) {
   let heading = t.missing;
   if (home) heading = t.title;
   else if (index) heading = t.completeTrip;
-  else if (directory) heading = kind === 'sabores' ? t.food : t.cities;
+  else if (directory) heading = kind === 'sabores' ? t.foodIndex : t.cityIndex;
   else if (printable) heading = t.completeTrip;
   else if (step) heading = title(step);
   else if (city) {
@@ -137,32 +138,25 @@ export default function Journal({ route }) {
   };
 
   const sections = [
-    { label: t.today, url: today ? stepHref(today) : href(lang), icon: CalendarDays, active: home || (today && step === today) },
-    { label: t.route, url: timeline.indexHref, icon: Menu, active: index || (step && step !== today) },
-    { label: t.guides, url: href(lang, 'cidades'), icon: BookOpen, active: directory || (cityPage && city) },
+    { label: t.today, url: today ? stepHref(today) : href(lang), active: home || (today && step === today) },
+    { label: t.route, url: timeline.indexHref, active: index || (step && step !== today) },
+    { label: t.cityIndex, url: href(lang, 'cidades'), active: kind === 'cidades' || (cityPage && kind !== 'sabores') },
+    { label: t.foodIndex, url: href(lang, 'sabores'), active: kind === 'sabores' },
   ];
 
   return <div className="site" style={{ '--accent': city?.accent }}>
     <a className="skip" href="#content" onClick={event => { event.preventDefault(); main.current?.focus(); }}>{t.skip}</a>
     <header className="site-header" ref={header} tabIndex={-1}>
-      <a className="brand" href={href(lang)} aria-current={home ? 'page' : undefined}>
-        <BookOpen aria-hidden="true" /> JapanTrip
-      </a>
-      <nav className="primary-nav" aria-label={t.title}>
-        {sections.map(({ label, url, icon: Symbol, active }) =>
-          <a key={url} href={url} aria-current={active ? 'location' : undefined}>
-            <Symbol aria-hidden="true" />{label}
-          </a>)}
-      </nav>
+      <Timeline dialog={dialog} {...timeline} />
+      <a className="brand" href={href(lang)} aria-current={home ? 'page' : undefined}>JapanTrip</a>
       <div className="header-actions">
-        <Timeline dialog={dialog} {...timeline} />
         {!printable && <a className="icon-link header-pdf" href={href(lang, 'pdf')} aria-label={t.pdf} title={t.pdf}>
-          <Icon name="print" /><span>{t.pdf}</span>
+          <FileDown aria-hidden="true" />
         </a>}
         <LanguagePicker lang={lang} label={t.language} languageHref={code => href(code, kind, id, entryId)} />
       </div>
     </header>
-    <div className={'wrap ' + (home || printable ? 'cover-shell' : 'journal-shell')}>
+    <div className={home ? 'cover-shell' : printable ? 'wrap' : 'wrap journal-shell'}>
     <main id="content" className={'page' + (home ? ' cover' : printable ? ' printable' : '')} tabIndex={-1} ref={main}>
     {printable ? <TripPrint trip={{ ...trip, journey: trip.journey.map(item => item.stops ? {
         ...item, stops: item.stops.map(stop => ({ ...stop, done: visited(item.id, stop, visits) })),
@@ -170,17 +164,11 @@ export default function Journal({ route }) {
       title={title} dayText={dayText} date={date} back={href(lang)} /> : <>
       {!home && trip.demo && <p className="sample">{t.sample}</p>}
       {home ? <Cover today={today} lang={lang} translate={translate} stepHref={stepHref} shortDate={shortDate}
-        openRoute={() => dialog.current.showModal()} />
+        duration={duration} />
+        : directory ? <Directory lang={lang} food={kind === 'sabores'} translate={translate} />
         : cityPage && city ? <CityHeading city={city} title={heading} />
         : step?.type !== 'day' && <h1>{heading}</h1>}
       {index && <RouteIndex {...timeline} />}
-      {directory && <div className="postcards grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {trip.cities.map(place => <article key={place.id}>
-          <Photo id={place.photo} translate={translate} />
-          <h2><a href={cityHref(kind === 'sabores' ? 'sabores' : 'cidade', place.id)}>{translate(place.name)} ↗</a></h2>
-          {kind === 'sabores' && <p>{place.foods.map(food => translate(food.name)).join(' · ')}</p>}
-        </article>)}
-      </div>}
       {kind === 'cidade' && city && <div className="spread spread-side city-overview">
         <Photo key={city.id} id={city.photo ?? cityDays.find(item => item.photo)?.photo} translate={translate} eager />
         <section className="copy">
@@ -231,6 +219,13 @@ export default function Journal({ route }) {
     </main>
     </div>
     <BackToTop header={header} label={t.backToTop} />
-    <footer className="site-footer wrap">{!printable && <a href={href(lang, 'pdf')}>{t.pdf}</a>}<PwaControls t={t} /></footer>
+    <footer className="site-footer wrap">
+      <nav className="primary-nav" aria-label={t.title}>
+        {sections.map(({ label, url, active }) =>
+          <a key={url} href={url} aria-current={active ? 'location' : undefined}>{label}</a>)}
+      </nav>
+      {home && <CoverCredit lang={lang} />}
+      <PwaControls t={t} />
+    </footer>
   </div>;
 }
