@@ -1,6 +1,6 @@
 # Verification
 
-From the repository root, run `npm ci`, `npm run check`, `npm run lint` and `npm run build`. Start the built site with `npm run preview` and open its project base path. The [PR checks](../.github/workflows/checks.yml) repeat the build checks and validate local documentation links.
+From the repository root, run `npm ci`, `npm run check`, `npm run lint`, `npm test` and `npm run build`. Install Chromium with `npx playwright install chromium`, then run `npm run test:e2e` against the build. To inspect it manually, start `npm run preview` and open `/JapanTrip/`. The [PR checks](../.github/workflows/checks.yml) run these suites on Linux and validate local documentation links.
 
 ## V1 parity scenarios for the redesign
 

@@ -5,17 +5,21 @@
 
 [![Publicação no GitHub Pages](https://github.com/DuduRPP/JapanTrip/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/DuduRPP/JapanTrip/actions/workflows/pages.yml)
 
-[![Capa da V1 publicada, com o torii de Itsukushima e as cidades do roteiro](docs/screenshots/capa.jpg)](https://dudurpp.github.io/JapanTrip/)
+## Como usar o diário
 
-## O diário publicado
+![Capa do diário de viagem no desktop, com o postal de Miyajima e os atalhos para o roteiro](docs/screenshots/v2/capa-desktop.jpg)
 
-- Siga os dias e deslocamentos na ordem da viagem. Consulte paradas, trajetos, passeios opcionais, fotos e mapas.
-- Abra os guias das cidades para encontrar hotéis, pratos, restaurantes e lojas. Os links de referência e endereços em japonês ajudam durante a visita.
-- Troque de idioma na página aberta, salve o roteiro completo em PDF ou instale o diário para consultar dados e fotos offline.
+[Ver o dia de Ueno e Asakusa no celular](docs/screenshots/v2/dia-mobile.jpg) · [Ver as bases e os bate-voltas no roteiro](docs/screenshots/v2/roteiro-mobile.jpg)
 
-## Desenvolvimento da V2
+- **Hoje.** Durante a viagem, abra o dia da data local do aparelho pela capa. A próxima parada reúne mapa, duração e trajeto. As descrições completas acompanham as visitas principais, opcionais e já realizadas.
+- **Roteiro.** Cada cidade tem um carimbo. Abra uma base para percorrer os dias e bate-voltas daquela estadia. Os deslocamentos ligam as bases na ordem da viagem.
+- **Visitas pessoais.** Ative os carimbos no aparelho para registrar ou desfazer uma visita. O diário considera as suas marcas e as visitas já concluídas no roteiro ao escolher a próxima parada.
+- **Guias.** Consulte hotéis, pratos, restaurantes e compras. As fotografias têm créditos e os endereços em japonês ajudam a localizar cada lugar. Troque entre 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English na página aberta.
+- **Offline e PDF.** Abra o diário com conexão e aguarde a confirmação de que o conteúdo está disponível offline. Mapas e referências externas precisam de rede. A opção de PDF abre o roteiro completo no idioma selecionado para impressão pelo navegador.
 
-Esta branch prepara a V2 em Astro, React, TypeScript e Tailwind CSS. O diário combina os carimbos vermelhos do Caderno de estação com as fotografias de Cartas de Tóquio. A capa acima é da V1. A implementação de referência, com instruções para executar o diário publicado, está na [branch de backup](https://github.com/DuduRPP/JapanTrip/tree/backup/v1).
+## Instalação e desenvolvimento
+
+A V2 usa Astro com React e TypeScript, Tailwind CSS e Oxlint. Os dados do roteiro e as traduções ficam no repositório. O build estático inclui as fontes, as fotografias locais e os recursos de instalação do diário.
 
 Use Node.js 24 ou outra versão compatível com [package.json](package.json). Rode os comandos na raiz do projeto.
 
@@ -33,16 +37,25 @@ npm run build
 npm run preview
 ```
 
+Para testar as rotas, os carimbos e os fluxos no Chromium, rode os testes na raiz do projeto. A suíte de navegador usa a versão de produção em um servidor de prévia local.
+
+```sh
+npm test
+npx playwright install chromium
+npm run build
+npm run test:e2e
+```
+
 ## Onde trabalhar
 
 | Tarefa | Referência |
 | --- | --- |
 | Comparar as direções visuais da V2 | [Estudos de carimbos e paletas](docs/design/exploration/README.md) |
-| Revisar a proposta de navegação | [Oito telas do Paper](docs/design/screens/README.md), [direção escolhida](DESIGN.md), [fluxos](docs/features/travel-diary/architecture.md) e [verificação](docs/features/travel-diary/test-spec.md) |
+| Revisar a proposta de navegação | [Telas aprovadas no Paper](docs/design/screens/README.md), [direção escolhida](DESIGN.md), [fluxos](docs/features/travel-diary/architecture.md) e [verificação](docs/features/travel-diary/test-spec.md) |
 | Alterar o roteiro e suas traduções | [Dados](src/data/trip.json) e [guia de preenchimento](docs/GUIA-PREENCHIMENTO.md) |
 | Cadastrar uma foto, autoria, licença e texto alternativo | [Catálogo](src/data/photos.json) e [fotos locais](public/photos/) |
 | Consultar as rotas, o PDF, o modo offline e as regras de conteúdo da V1 | [Contexto do produto](CONTEXTO.md) |
 | Iniciar uma sessão de Orca, Codex ou Antigravity | [Instruções para agentes](AGENTS.md), [arquitetura](docs/architecture.md) e [workflow de frontend](docs/frontend-workflow.md) |
 | Conferir o comportamento da V2 antes da revisão | [Cenários de paridade](docs/testing.md) |
 
-A V1 está em `main` e em `backup/v1`. Cada mudança da V2 passa por uma branch de trabalho e um PR para `dev`. O mantenedor aprova o sistema visual, depois as telas e a navegação, e decide quando integrar a versão estável em `main`. A publicação usa GitHub Pages.
+A branch [backup/v1](https://github.com/DuduRPP/JapanTrip/tree/backup/v1) guarda o diário original. A V2 passa por revisão em um PR para `dev`. A publicação no GitHub Pages acontece quando o mantenedor promove a versão estável a `main`.

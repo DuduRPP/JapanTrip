@@ -12,8 +12,14 @@ The published diary follows a winter trip from 8 January to 9 February 2027. One
 | [V1 implementation](https://github.com/DuduRPP/JapanTrip/tree/c7b09a062194933e1b82e6eb601c914224c96053/src) | Working React pages, hash routing, timeline grouping, service worker and print layout. |
 | [V2 pages](../src/pages/) | Astro entry points. React and TypeScript support interactive controls. Static output deploys under `/JapanTrip/`. |
 
-## Redesign sequence
+## Follow a trip through the code
 
-The owner wants a modern Japanese stamp-book diary. Use real destination photographs with source credits and use original artwork for the diary's stamps. Check the root `inspirations/` folder for supplied references when choosing a visual direction. Gather the owner's feedback on design systems in Paper before detailing navigation or screens. Record the approved design, then implement and verify it against the [parity scenarios](testing.md).
+The [Astro entry point](../src/pages/index.astro) mounts the diary. [Routes](../src/routes.ts) interpret the language, aliases and destination in each hash. The [journal](../src/Journal.jsx) selects the screen and connects the language picker, itinerary and print view.
+
+The [cover](../src/Cover.tsx) links to today's route during the trip. The [timeline](../src/Timeline.jsx) groups days under overnight bases and links to day trips and transfers. [City seals](../src/CitySeal.tsx) identify places across stays. The [day view](../src/DiaryDay.tsx) uses the trip descriptions and photo catalogue to show the next stop, its map, the remaining visits and food. [Visit rules](../src/visits.ts) combine the shared itinerary status with optional marks stored on the reader's device.
+
+The [print layout](../src/TripPrint.jsx) renders the whole itinerary in the selected language. The [Astro build](../astro.config.mjs) generates a versioned list of local assets for the [service worker](../src/service-worker.js). The [offline controls](../src/pwa.jsx) report readiness to the reader.
+
+Use the [approved Paper screens](design/screens/README.md) for visual decisions, the [feature specification](features/travel-diary/architecture.md) for behavior, and the [testing guide](testing.md) for verification.
 
 The V1 snapshot is available on [backup/v1](https://github.com/DuduRPP/JapanTrip/tree/backup/v1). The older [example branch](https://github.com/DuduRPP/JapanTrip/tree/example) has a separate 12-day demonstration dataset.
