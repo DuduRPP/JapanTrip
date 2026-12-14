@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240">
+  <title>JapanTrip · Carimbos das 18 cidades</title>
+  <symbol id="tokyo" viewBox="0 0 64 64">
+    <title>Tóquio · Tokyo Tower</title>
+    <g fill="none" stroke="#913e50" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M32 10V20M29 20H35L37 31Q39 43 48 51H39Q32 39 25 51H16Q25 43 27 31ZM25 30H39V34H25ZM26 40H38M30 23L35 28M34 23L29 28M13 46V38H17V43M46 39V30H50V42"/>
+      <path d="M42 20a4 4 0 1 0 8 0a4 4 0 1 0-8 0" fill="#913e50" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="osaka" viewBox="0 0 64 64">
+    <title>Osaka · Castelo de Osaka</title>
+    <g fill="none" stroke="#285d8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M17 23Q25 22 32 14Q39 22 47 23ZM22 24V29L14 34H50L42 29V24M20 34V39L14 44H50L44 39V34M19 44L18 49H46L45 44M27 28V29M32 28V29M37 28V29M24 44L32 37L40 44"/>
+      <path d="M22 21H42L46 23H18ZM17 32H47L49 34H15Z" fill="#285d8a" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="kamakura" viewBox="0 0 64 64">
+    <title>Kamakura e Enoshima · Enoshima Sea Candle e ondas</title>
+    <g fill="none" stroke="#386263" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M13 39L20 35L24 36L28 32H41L50 39ZM31 32L30 23H38L37 32M28 23L26 18H42L40 23ZM30 18V15H38V18M34 15V11M14 45Q18 41 23 45T32 45T41 45T50 45M24 51Q28 47 32 51T40 51"/>
+      <path d="M15 26a4 4 0 1 0 8 0a4 4 0 1 0-8 0M21 37L30 32H41L49 39H16Z" fill="#386263" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="nikko" viewBox="0 0 64 64">
+    <title>Nikkō · Ponte Shinkyō e cedros</title>
+    <g fill="none" stroke="#6b513b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M11 39Q32 23 53 39M13 44Q32 29 51 44M13 39V31M51 39V31M21 34V26M43 34V26M32 31V23M11 32Q32 17 53 32M20 41V46M44 41V46M24 49H31M34 45H39M34 52H37"/>
+      <path d="M13 25L20 12L27 24L20 26L13 29ZM36 21L41 12L48 26Z" fill="#6b513b" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="hakone" viewBox="0 0 64 64">
+    <title>Hakone · Monte Fuji e onsen</title>
+    <g fill="none" stroke="#5b4b7e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M11 31L20 25L28 15H36L44 25L53 31M23 22L28 24L32 21L36 24L41 22M18 36C4 43 20 50 32 50S60 43 46 36M20 42Q32 47 44 42M24 39C20 35 27 34 24 30M32 39C28 35 36 33 32 28M40 39C36 35 43 34 40 30"/>
+      <path d="M23 21L28 15H36L41 21L36 24L32 21L28 24Z" fill="#5b4b7e" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="nagoya" viewBox="0 0 64 64">
+    <title>Nagoya · Shachihoko do Castelo de Nagoya</title>
+    <g fill="none" stroke="#895124" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M20 38C10 20 28 13 42 23L47 15L49 27L40 34L40 28C32 23 25 27 31 32L37 34L33 37H40L37 41H23ZM17 29L13 23L18 22L17 17L24 18L25 13L31 17L36 14L39 21M20 27Q24 27 26 31M25 22L29 24M14 46H50M20 50H44"/>
+      <path d="M23 34a2 2 0 1 0 4 0a2 2 0 1 0-4 0M41 23L47 16L49 27L41 33Z" fill="#895124" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="kyoto" viewBox="0 0 64 64">
+    <title>Quioto · Torii de Fushimi Inari</title>
+    <g fill="none" stroke="#376451" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M11 16Q32 21 53 16L50 21H14ZM13 28H51M32 21V28M16 49H23M41 49H48M26 35H38M28 35V44M36 35V44M27 53L30 46M37 53L34 46"/>
+      <path d="M18 21H22V49H18ZM42 21H46V49H42ZM11 16Q32 21 53 16L50 21H14Z" fill="#376451" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="otsu" viewBox="0 0 64 64">
+    <title>Ōtsu e lago Biwa · Veleiro no lago Biwa</title>
+    <g fill="none" stroke="#285b75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M32 12V39M28 17L13 35H28ZM36 21L49 35H36ZM12 40H52L45 46H19ZM20 51Q23 48 28 51T36 51T44 51"/>
+      <path d="M36 21L49 35H36ZM12 40H52L45 46H19Z" fill="#285b75" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="nara" viewBox="0 0 64 64">
+    <title>Nara · Cervo de Nara</title>
+    <g fill="none" stroke="#526331" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M23 29Q32 25 41 29L39 43L34 50H30L25 43ZM23 34Q13 33 12 24Q21 24 23 30M41 34Q51 33 52 24Q43 24 41 30M27 27L20 19V14M37 27L44 19V14M20 19H15M44 19H49M26 25L28 17M38 25L36 17M28 35V36M36 35V36"/>
+      <path d="M29 43H35L32 46Z" fill="#526331" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="himeji-kobe" viewBox="0 0 64 64">
+    <title>Himeji e Kobe · Garça branca de Himeji</title>
+    <g fill="none" stroke="#6d4a46" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M14 43L26 34L12 19L30 26L38 13L36 33L45 22L54 26H46L37 42L30 45ZM26 34L36 33M30 45L36 33M32 45L28 52M36 44L34 52"/>
+      <path d="M14 43L26 34L36 33L30 45Z" fill="#6d4a46" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="hiroshima" viewBox="0 0 64 64">
+    <title>Hiroshima · Cúpula da Bomba Atômica</title>
+    <g fill="none" stroke="#65523a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M12 45V33H22V28H42V33H52V45ZM22 45V33M42 45V33M23 28C23 11 41 11 41 28M29 28Q29 10 32 16Q35 17 35 28M25 21H39M32 15V12M17 37V41M47 37V41M27 33V36M32 33V36M37 33V36M19 50H45"/>
+      <path d="M29 45V42A3 3 0 0 1 35 42V45Z" fill="#65523a" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="miyajima" viewBox="0 0 64 64">
+    <title>Miyajima · Torii de Itsukushima</title>
+    <g fill="none" stroke="#783d56" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M11 18Q32 23 53 18L48 23H16ZM13 29H51M32 23V29M14 43V36H27V43M37 43V36H50V43M15 47Q19 44 23 47T32 47T41 47T49 47M26 52H38"/>
+      <path d="M19 23H23V43H19ZM41 23H45V43H41ZM11 18Q32 23 53 18L48 23H16Z" fill="#783d56" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="fukuoka" viewBox="0 0 64 64">
+    <title>Fukuoka · Lámen de Hakata</title>
+    <g fill="none" stroke="#325878" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M12 32H52Q49 48 32 48Q15 48 12 32ZM25 50H39M25 21L45 12M25 23L50 18M27 23V32M32 22V32M37 21V32M17 28C12 24 20 22 17 19M17 38H47"/>
+      <path d="M17 39H47Q32 57 17 39Z" fill="#325878" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="kumamoto" viewBox="0 0 64 64">
+    <title>Kumamoto · Muralhas do Castelo de Kumamoto</title>
+    <g fill="none" stroke="#8b312c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M14 45Q21 38 21 28H43Q43 38 50 45ZM24 28V21H40V28M17 21L32 13L47 21ZM18 39H46M21 33H43M27 29V33M37 29V33M32 34V39M24 40V45M40 40V45M20 50H44"/>
+      <path d="M17 21L32 13L47 21ZM29 24H35V28H29Z" fill="#8b312c" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="beppu" viewBox="0 0 64 64">
+    <title>Beppu · Vapor de Kannawa</title>
+    <g fill="none" stroke="#8d4f2e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M13 42H51M18 47H46M25 52H39M15 36V27H22V36H28V31H37V36H43V24H49V36M18 22Q12 16 22 15M32 25C23 17 38 17 32 11M45 19Q39 13 46 14"/>
+      <path d="M15 28H22V36H15ZM43 24H49V36H43Z" fill="#8d4f2e" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="nagasaki" viewBox="0 0 64 64">
+    <title>Nagasaki · Leque de Dejima</title>
+    <g fill="none" stroke="#2e6070" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M12 24Q32 6 52 24L32 50ZM18 31Q32 19 46 31M24 18L32 50L40 18M32 16V50M19 45H23M41 45H45"/>
+      <path d="M18 31Q32 19 46 31L32 49Z" fill="#2e6070" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="sapporo" viewBox="0 0 64 64">
+    <title>Sapporo · Cristal de neve</title>
+    <g fill="none" stroke="#324c7c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M32 11V53M14 22L50 42M14 42L50 22M26 15L32 21L38 15M26 49L32 43L38 49M15 29L22 26L21 18M49 29L42 26L43 18M15 35L22 38L21 46M49 35L42 38L43 46M26 29L32 25L38 29V35L32 39L26 35Z"/>
+      <path d="M26 29L32 25L38 29V35L32 39L26 35Z" fill="#324c7c" stroke="none"/>
+    </g>
+  </symbol>
+  <symbol id="otaru" viewBox="0 0 64 64">
+    <title>Otaru · Lampião do canal de Otaru</title>
+    <g fill="none" stroke="#4a5869" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="32" cy="32" r="30"/>
+      <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
+      <path d="M20 21L32 13L44 21ZM22 21L25 34H39L42 21M32 12V10M32 35V46M19 42H25M39 42H45M16 47H48M24 52H38"/>
+      <path d="M29 21H35L34 34H30ZM20 21L32 13L44 21Z" fill="#4a5869" stroke="none"/>
+    </g>
+  </symbol>
+  <use href="#tokyo" x="8" y="8" width="64" height="64"/>
+  <use href="#osaka" x="88" y="8" width="64" height="64"/>
+  <use href="#kamakura" x="168" y="8" width="64" height="64"/>
+  <use href="#nikko" x="248" y="8" width="64" height="64"/>
+  <use href="#hakone" x="328" y="8" width="64" height="64"/>
+  <use href="#nagoya" x="408" y="8" width="64" height="64"/>
+  <use href="#kyoto" x="8" y="88" width="64" height="64"/>
+  <use href="#otsu" x="88" y="88" width="64" height="64"/>
+  <use href="#nara" x="168" y="88" width="64" height="64"/>
+  <use href="#himeji-kobe" x="248" y="88" width="64" height="64"/>
+  <use href="#hiroshima" x="328" y="88" width="64" height="64"/>
+  <use href="#miyajima" x="408" y="88" width="64" height="64"/>
+  <use href="#fukuoka" x="8" y="168" width="64" height="64"/>
+  <use href="#kumamoto" x="88" y="168" width="64" height="64"/>
+  <use href="#beppu" x="168" y="168" width="64" height="64"/>
+  <use href="#nagasaki" x="248" y="168" width="64" height="64"/>
+  <use href="#sapporo" x="328" y="168" width="64" height="64"/>
+  <use href="#otaru" x="408" y="168" width="64" height="64"/>
+</svg>

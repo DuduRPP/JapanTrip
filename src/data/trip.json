@@ -4,6 +4,7 @@
   "cities": [
     {
       "id": "tokyo",
+      "featuredFoodId": "tendon",
       "name": {
         "pt": "Tóquio",
         "ja": "東京",
@@ -119,7 +120,8 @@
               "addressJa": "東京都中央区銀座6-10-1 GINZA SIX 6F",
               "url": "https://ginza-sanada.com/ginzasix"
             }
-          ]
+          ],
+          "photo": "soba-ueno"
         },
         {
           "id": "tendon",
@@ -238,7 +240,8 @@
               "addressJa": "東京都台東区浅草2-7-13",
               "url": "https://www.asakusaomatsuri.com/kagetsudo"
             }
-          ]
+          ],
+          "photo": "print-ice-melonpan"
         },
         {
           "id": "dorayaki",
@@ -324,7 +327,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "bondy-curry"
         },
         {
           "id": "sushi-avulso",
@@ -356,7 +360,8 @@
               "addressJa": "東京都渋谷区道玄坂2-29-11 第6セントラルビル1F",
               "url": "https://page.line.me/lbw7214z"
             }
-          ]
+          ],
+          "photo": "sushi-avulso"
         },
         {
           "id": "shoyu-ramen",
@@ -403,7 +408,8 @@
               "addressJa": "東京都台東区上野6-4-15",
               "url": "https://www.kamotonegi.com/shoprisuto/okachimachi/"
             }
-          ]
+          ],
+          "photo": "shoyu-ramen"
         },
         {
           "id": "unagi",
@@ -489,7 +495,8 @@
               "addressJa": "東京都渋谷区神宮前4-8-5",
               "url": "https://mai-sen.com/restaurant/index.html"
             }
-          ]
+          ],
+          "photo": "tonkatsu"
         },
         {
           "id": "awa-zenzai",
@@ -521,7 +528,8 @@
               "addressJa": "東京都台東区浅草1-31-12",
               "url": "https://www.asakusa-umezono.co.jp/products/"
             }
-          ]
+          ],
+          "photo": "print-awa-zenzai"
         },
         {
           "id": "yokan",
@@ -887,7 +895,8 @@
               "addressJa": "大阪府大阪市中央区道頓堀1-4-15",
               "url": "https://www.mizuno-osaka.com/menu.html"
             }
-          ]
+          ],
+          "photo": "osaka-okonomiyaki"
         },
         {
           "id": "butaman",
@@ -919,7 +928,8 @@
               "addressJa": "大阪府大阪市中央区難波3-6-3",
               "url": "https://www.551horai.co.jp/shop/"
             }
-          ]
+          ],
+          "photo": "butaman"
         },
         {
           "id": "kushikatsu",
@@ -984,7 +994,8 @@
               "addressJa": "大阪府大阪市中央区難波3-2-28",
               "url": "https://www.rikuro.co.jp/shoplist/"
             }
-          ]
+          ],
+          "photo": "rikuro-cheesecake"
         },
         {
           "id": "meoto-zenzai",
@@ -1016,7 +1027,8 @@
               "addressJa": "大阪府大阪市中央区難波1-2-10",
               "url": "https://store.srsholdings.com/detail/0662116455/"
             }
-          ]
+          ],
+          "photo": "meoto-zenzai"
         },
         {
           "id": "kitsune-udon",
@@ -1054,7 +1066,8 @@
                 "estimated": true
               }
             }
-          ]
+          ],
+          "photo": "kitsune-udon"
         }
       ],
       "shops": [
@@ -1170,7 +1183,8 @@
               "addressJa": "神奈川県藤沢市江の島2-1-9",
               "url": "https://enokama.jp/feature/9997/"
             }
-          ]
+          ],
+          "photo": "ice-monaka"
         }
       ],
       "shops": []
@@ -1222,7 +1236,8 @@
               "addressJa": "栃木県日光市安川町5-8",
               "url": "https://58rc1.hp.peraichi.com/"
             }
-          ]
+          ],
+          "photo": "print-yuba-soba"
         },
         {
           "id": "age-yuba-manju",
@@ -1254,7 +1269,8 @@
               "addressJa": "栃木県日光市松原町10-1",
               "url": "https://www.nikko-kankou.org/public/product/362"
             }
-          ]
+          ],
+          "photo": "print-age-yuba-manju"
         }
       ],
       "shops": []
@@ -1343,7 +1359,8 @@
               "addressJa": "神奈川県足柄下郡箱根町湯本635",
               "url": "https://hatsuhana.co.jp/"
             }
-          ]
+          ],
+          "photo": "print-hatsuhana-soba"
         },
         {
           "id": "yumochi",
@@ -1381,7 +1398,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "print-yumochi"
         },
         {
           "id": "mitarashi-ice",
@@ -1413,7 +1431,8 @@
               "addressJa": "神奈川県足柄下郡箱根町箱根10",
               "url": "https://www.shizutetsu-retailing.com/hakone/"
             }
-          ]
+          ],
+          "photo": "print-mitarashi-ice"
         }
       ],
       "shops": []
@@ -1498,7 +1517,8 @@
               "addressJa": "愛知県名古屋市中区大須2-18-50",
               "url": "https://www.aoyagiuirou.co.jp/store/"
             }
-          ]
+          ],
+          "photo": "print-kaeru-manju"
         },
         {
           "id": "hitsumabushi",
@@ -1575,6 +1595,7 @@
     },
     {
       "id": "kyoto",
+      "featuredFoodId": "yudofu",
       "name": {
         "pt": "Quioto",
         "ja": "京都",
@@ -1657,7 +1678,8 @@
               "addressJa": "京都府京都市東山区四条大橋東詰 川端町192",
               "url": "https://sobamatsuba.co.jp/access/"
             }
-          ]
+          ],
+          "photo": "nishin-soba"
         },
         {
           "id": "kinana",
@@ -1695,7 +1717,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "print-kinana"
         },
         {
           "id": "inarizushi",
@@ -1727,7 +1750,8 @@
               "addressJa": "京都府京都市伏見区深草開土町2-4",
               "url": "https://inafuku.storeinfo.jp/"
             }
-          ]
+          ],
+          "photo": "inarizushi"
         },
         {
           "id": "dashimaki",
@@ -1759,7 +1783,8 @@
               "addressJa": "京都府京都市中京区錦小路通富小路西入東魚屋町182",
               "url": "https://www.kyoto-nishiki.or.jp/stores/mikikeiran/"
             }
-          ]
+          ],
+          "photo": "dashimaki"
         },
         {
           "id": "botamochi",
@@ -1791,7 +1816,8 @@
               "addressJa": "京都府京都市下京区寺町通仏光寺上る中之町576",
               "url": "https://www.sentaro.co.jp/shop/honten.html"
             }
-          ]
+          ],
+          "photo": "botamochi"
         },
         {
           "id": "yudofu",
@@ -1902,6 +1928,7 @@
     },
     {
       "id": "otsu",
+      "featuredFoodId": "omi-beef",
       "name": {
         "pt": "Ōtsu e lago Biwa",
         "ja": "大津・びわ湖",
@@ -1953,7 +1980,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "soba-ueno"
         },
         {
           "id": "chikara-mochi",
@@ -1985,7 +2013,8 @@
               "addressJa": "滋賀県大津市浜大津2-1-30",
               "url": "https://www.tikaramoti.jp/item/"
             }
-          ]
+          ],
+          "photo": "print-chikara-mochi"
         },
         {
           "id": "omi-beef",
@@ -2109,7 +2138,8 @@
               "addressJa": "奈良県奈良市橋本町29",
               "url": "https://nakatanidou.jp/shop/"
             }
-          ]
+          ],
+          "photo": "yomogi-mochi"
         },
         {
           "id": "kuzu-mochi",
@@ -2141,7 +2171,8 @@
               "addressJa": "奈良県奈良市押上町1-6",
               "url": "https://www.kudzu.co.jp/shop.htm"
             }
-          ]
+          ],
+          "photo": "kuzu-mochi"
         }
       ],
       "shops": []
@@ -2193,7 +2224,8 @@
               "addressJa": "兵庫県姫路市本町68 いの屋敷",
               "url": "https://himejioden.jp/himeji-map/udonsoba.php"
             }
-          ]
+          ],
+          "photo": "himeji-oden"
         },
         {
           "id": "kobe-butaman",
@@ -2225,7 +2257,8 @@
               "addressJa": "兵庫県神戸市中央区元町通1-3-7",
               "url": "https://roushouki.com/shop/"
             }
-          ]
+          ],
+          "photo": "butaman"
         },
         {
           "id": "kobe-cheesecake",
@@ -2257,7 +2290,8 @@
               "addressJa": "兵庫県神戸市中央区元町通3-9-23",
               "url": "https://kannonya.co.jp/"
             }
-          ]
+          ],
+          "photo": "print-kobe-cheesecake"
         },
         {
           "id": "kobe-beef",
@@ -2295,7 +2329,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "kobe-beef"
         }
       ],
       "shops": []
@@ -2423,13 +2458,15 @@
               "addressJa": "広島県広島市東区光町1-1-13",
               "url": "https://www.kawadorimochi.com/"
             }
-          ]
+          ],
+          "photo": "kawadori-mochi"
         }
       ],
       "shops": []
     },
     {
       "id": "miyajima",
+      "featuredFoodId": "momiji-manju",
       "name": {
         "pt": "Miyajima",
         "ja": "宮島",
@@ -2475,7 +2512,8 @@
               "addressJa": "広島県廿日市市宮島町505-1",
               "url": "https://www.yakigaki-no-hayashi.co.jp/menu.html"
             }
-          ]
+          ],
+          "photo": "yakigaki"
         },
         {
           "id": "momiji-manju",
@@ -2678,7 +2716,8 @@
               "addressJa": "福岡県福岡市中央区天神2-11-3 ソラリアステージB2F",
               "url": "https://inabaudon.com/"
             }
-          ]
+          ],
+          "photo": "goboten-udon"
         },
         {
           "id": "yatai-oden",
@@ -2710,7 +2749,8 @@
               "addressJa": "福岡県福岡市中央区天神1-4-1 大丸福岡天神店前",
               "url": "https://yokanavi.com/spots/267999"
             }
-          ]
+          ],
+          "photo": "yatai-oden"
         },
         {
           "id": "fuk-pudding",
@@ -2748,7 +2788,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "fuk-pudding"
         },
         {
           "id": "motsunabe",
@@ -2813,7 +2854,8 @@
               "addressJa": "福岡県福岡市博多区上川端町12-20 ふくぎん博多ビル1F",
               "url": "https://www.suzukake.co.jp/shops/honten"
             }
-          ]
+          ],
+          "photo": "print-suzu-monaka"
         },
         {
           "id": "umegae-mochi",
@@ -2851,7 +2893,8 @@
                 "checkedOn": "2026-11-20"
               }
             }
-          ]
+          ],
+          "photo": "umegae-mochi"
         }
       ],
       "shops": [
@@ -2917,7 +2960,8 @@
             "ja": "香ばしい焦がしにんにくがきいた豚骨ラーメン。港を見たあと、熊本市内でお昼に。",
             "en": "Pork-bone ramen with roasted garlic. Try a bowl in downtown Kumamoto after the port."
           },
-          "done": false
+          "done": false,
+          "photo": "kumamoto-ramen"
         },
         {
           "id": "ikinari-dango",
@@ -2932,7 +2976,8 @@
             "ja": "さつまいもとあんを生地で包んで蒸したおやつ。城彩苑で温かいものを探そう。",
             "en": "A steamed dumpling filled with sweet potato and red bean paste. Look for a warm one at Jōsaien."
           },
-          "done": false
+          "done": false,
+          "photo": "ikinari-dango"
         }
       ],
       "shops": [
@@ -3000,7 +3045,8 @@
               "addressJa": "大分県別府市風呂本5組",
               "url": "https://www.city.beppu.oita.jp/sisetu/sangyou_kankou/11kankou_11-17jikgokumushi.html"
             }
-          ]
+          ],
+          "photo": "jigokumushi"
         },
         {
           "id": "onsen-purin",
@@ -3038,7 +3084,8 @@
                 "checkedOn": "2026-11-14"
               }
             }
-          ]
+          ],
+          "photo": "print-onsen-purin"
         }
       ],
       "shops": []
@@ -3318,7 +3365,8 @@
               "addressJa": "北海道札幌市西区宮の沢2条2丁目11-36",
               "url": "https://www.shiroikoibitopark.jp/"
             }
-          ]
+          ],
+          "photo": "chocolate-cookie"
         },
         {
           "id": "tarabagani",
@@ -3458,7 +3506,8 @@
               "addressJa": "北海道小樽市堺町3-7",
               "url": "https://kamaei.co.jp/store_introduce/chokubai/"
             }
-          ]
+          ],
+          "photo": "print-pan-roll"
         },
         {
           "id": "double-fromage",
@@ -3490,7 +3539,8 @@
               "addressJa": "北海道小樽市堺町7-16",
               "url": "https://www.letao.jp/shop/letao.php"
             }
-          ]
+          ],
+          "photo": "print-double-fromage"
         },
         {
           "id": "chocolate-soft",
@@ -3522,7 +3572,8 @@
               "addressJa": "北海道小樽市堺町4-19",
               "url": "https://www.letao.jp/shop/nouvellems.php"
             }
-          ]
+          ],
+          "photo": "chocolate-soft"
         },
         {
           "id": "kaisendon",
@@ -3554,7 +3605,8 @@
               "addressJa": "北海道小樽市稲穂3-10-16 三角市場内",
               "url": "https://otaru.gr.jp/shop/takinamisyokudou"
             }
-          ]
+          ],
+          "photo": "kaisendon"
         },
         {
           "id": "panju",
@@ -3586,7 +3638,8 @@
               "addressJa": "北海道小樽市色内1丁目 小樽運河ターミナル1F",
               "url": "https://kuwataya.jp/otaru_honten/"
             }
-          ]
+          ],
+          "photo": "panju"
         }
       ],
       "shops": [
@@ -3704,7 +3757,8 @@
             "ja": "朝は上野公園の並木道から、上野東照宮の金色の門へ。不忍池まで下りて弁天堂を見てから浅草へ行こう。",
             "en": "Start on the park's main avenue and see the gilded gate at Tōshō-gū. Walk down to Shinobazu Pond and Bentendō before heading to Asakusa."
           },
-          "source": "https://www.uenotoshogu.com/spot/"
+          "source": "https://www.uenotoshogu.com/spot/",
+          "photo": "stop-ueno-park"
         },
         {
           "id": "sensoji",
@@ -3758,7 +3812,8 @@
             "stopId": "sensoji",
             "mode": "walk",
             "minutes": 6
-          }
+          },
+          "photo": "stop-nishi-sando"
         },
         {
           "id": "sumida-river",
@@ -3780,7 +3835,8 @@
             "mode": "walk",
             "minutes": 15
           },
-          "source": "https://www.gotokyo.org/en/spot/506/index.html"
+          "source": "https://www.gotokyo.org/en/spot/506/index.html",
+          "photo": "stop-sumida-river"
         },
         {
           "id": "asakusa-evening",
@@ -3824,7 +3880,8 @@
             "minutes": 16
           },
           "source": "https://www.tnm.jp/modules/r_free_page/index.php?id=113-0",
-          "optional": true
+          "optional": true,
+          "photo": "stop-ueno-national-museum"
         },
         {
           "id": "skytree-town",
@@ -3847,7 +3904,8 @@
             "minutes": 22
           },
           "source": "https://www.tokyo-skytree.jp/en/",
-          "optional": true
+          "optional": true,
+          "photo": "stop-skytree-town"
         }
       ],
       "foodIds": [
@@ -4219,7 +4277,8 @@
             "mode": "walk",
             "minutes": 12
           },
-          "source": "https://www.ameyoko.net/"
+          "source": "https://www.ameyoko.net/",
+          "photo": "stop-ueno-ameyoko"
         },
         {
           "id": "ueno-evening",
@@ -4681,7 +4740,8 @@
             "stopId": "futarasan",
             "mode": "walk",
             "minutes": 22
-          }
+          },
+          "photo": "stop-shinkyo"
         },
         {
           "id": "nikko-return",
@@ -5156,7 +5216,8 @@
             "minutes": 25
           },
           "source": "https://www.hakonesekisyo.jp/userguide/index.html",
-          "optional": true
+          "optional": true,
+          "photo": "stop-sekisho"
         }
       ],
       "foodIds": [
@@ -5776,7 +5837,8 @@
             "mode": "walk",
             "minutes": 24
           },
-          "source": "https://kyoto.travel/en/destinations/ryoanji-temple"
+          "source": "https://kyoto.travel/en/destinations/ryoanji-temple",
+          "photo": "stop-ryoanji"
         },
         {
           "id": "nijo",
@@ -5835,7 +5897,8 @@
               "en": "Walk east on Oike-dōri, then turn south for the market's west entrance. In cold weather, take the Tōzai subway one stop to Karasuma-Oike and walk from there."
             }
           },
-          "source": "https://www.kyoto-nishiki.or.jp/en/contact/"
+          "source": "https://www.kyoto-nishiki.or.jp/en/contact/",
+          "photo": "stop-nishiki"
         },
         {
           "id": "pontocho",
@@ -6425,7 +6488,8 @@
             "mode": "walk",
             "minutes": 18
           },
-          "source": "https://www.skybldg.co.jp/en/"
+          "source": "https://www.skybldg.co.jp/en/",
+          "photo": "stop-umeda-sky-evening"
         },
         {
           "id": "katsuoji",
@@ -6694,7 +6758,8 @@
             "minutes": 7
           },
           "source": "https://www.himeji-machishin.jp/ryokka/kokoen/",
-          "optional": true
+          "optional": true,
+          "photo": "stop-kokoen"
         }
       ],
       "foodIds": [
@@ -6875,7 +6940,8 @@
             "minutes": 30
           },
           "source": "https://shukkeien.jp/guide/",
-          "optional": true
+          "optional": true,
+          "photo": "stop-shukkeien"
         }
       ],
       "foodIds": [
@@ -6987,7 +7053,8 @@
             "mode": "walk",
             "minutes": 22
           },
-          "source": "https://daisho-in.com/"
+          "source": "https://daisho-in.com/",
+          "photo": "stop-daishoin"
         },
         {
           "id": "hiroshima-after-island",
@@ -7150,7 +7217,8 @@
             "mode": "walk",
             "minutes": 13
           },
-          "source": "https://yokanavi.com/spot/26911/"
+          "source": "https://yokanavi.com/spot/26911/",
+          "photo": "stop-kushida"
         },
         {
           "id": "canal-city",
@@ -7637,7 +7705,8 @@
               "en": "Walk toward the bay and up Glover-dōri; streetcar 5 to Ōura Tenshudō shortens the flat stretch."
             }
           },
-          "source": "https://glover-garden.jp/guide/"
+          "source": "https://glover-garden.jp/guide/",
+          "photo": "stop-glover"
         }
       ],
       "foodIds": [
@@ -8202,7 +8271,8 @@
             "ja": "赤れんが庁舎から。外観を眺めて、展示が気になれば中へ。",
             "en": "Start at the red-brick building. See the exterior and go in if the exhibitions interest you."
           },
-          "source": "https://www.hokkaido-redbrick.jp/"
+          "source": "https://www.hokkaido-redbrick.jp/",
+          "photo": "stop-red-brick"
         },
         {
           "id": "clock-tower",

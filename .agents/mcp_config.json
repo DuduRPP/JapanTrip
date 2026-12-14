@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "command": "node",
+      "args": ["node_modules/shadcn/dist/index.js", "mcp"]
+    },
+    "magicui": {
+      "command": "node",
+      "args": ["node_modules/@magicuidesign/mcp/dist/server.js"]
+    },
+    "context7": { "serverUrl": "https://mcp.context7.com/mcp" },
+    "inspo": { "serverUrl": "https://inspomcp.dev/api/mcp" }
+  }
+}

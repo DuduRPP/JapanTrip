@@ -1,0 +1,69 @@
+﻿.diary-day { overflow-wrap: anywhere; }
+.diary-day > header { display: flex; justify-content: space-between; align-items: start; gap: 1rem; padding-block: 1.6rem; }
+.diary-day :is(h1,h2,h3) { font-weight: 400; }
+.diary-day p { margin-block: .5rem; }
+.day-seal { width: clamp(4rem, 8vw, 7rem); height: auto; }
+.day-kicker { color: var(--accent); text-transform: uppercase; font: .8rem/1.5 monospace; }
+.day-meta { color: var(--muted); font-size: .93rem; }
+.diary-day > :is(section,.day-columns,.day-next) { border-top: 1px solid var(--rule); padding-block: 1.6rem; }
+.day-feature, .day-columns, .day-food-grid { display: grid; gap: 1.5rem; }
+
+.day-feature strong { color: var(--accent); font-size: 1.15rem; }
+.day-feature h2 { font-size: clamp(2.6rem, 5vw, 4.3rem); margin-block: .4rem; }
+.day-feature > div:only-child { grid-column: 1 / -1; }
+.day-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem 1rem; font-size: .9rem; }
+.day-actions :is(a,button,summary), .day-more a { min-height: 44px; align-content: center; cursor: pointer; }
+.day-actions button { background: none; border: none; font: inherit; font-weight: 700; color: var(--ink); }
+.day-actions summary { color: var(--muted); }
+.day-actions details[open] { width: 100%; }
+.day-actions .day-map { color: var(--paper); background: var(--accent); border-radius: 3px; padding-inline: 1.3rem; font-weight: 700; text-decoration: none; }
+.day-actions :is(button,a,summary):hover { text-decoration: underline; }
+.day-columns ol { list-style: none; padding: 0; margin: 0; }
+.day-columns li { display: flex; gap: .85rem; margin-top: 1.5rem; }
+.day-columns li > span { flex: none; width: 2rem; height: 2rem; border: 1px solid var(--rule); border-radius: 50%; text-align: center; align-content: center; font: .8rem monospace; color: var(--accent); }
+.day-food-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; margin-block: 1.6rem; }
+.day-food-grid .photo-enlarge img { aspect-ratio: 1.6; }
+.day-food-grid h3 { margin-top: 1rem; }
+.day-food-grid h3 a, .day-next { color: var(--ink); }
+.day-more a { display: inline-block; margin-right: 1rem; }
+
+.day-visited .day-stop + .day-stop { margin-top: 1.5rem; }
+.day-next { display: flex; justify-content: space-between; gap: 1rem; font: 1.6rem/1.2 var(--display); }
+@media (min-width: 52rem) {
+  .day-feature { grid-template-columns: minmax(0, 36%) minmax(0, 1fr); gap: 2rem; }
+  .day-feature > .photo { grid-area: 1 / 1 / span 2; }
+  .day-feature > div { grid-column: 2; }
+  .day-feature { grid-template-rows: auto 1fr; }
+  .day-columns { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; }
+  .day-columns > section + section { border-left: 1px solid var(--rule); padding-left: 2rem; }
+  .day-columns > section:only-child { grid-column: 1 / -1; }
+}
+@media (width < 52rem) {
+  .day-feature .day-stop { display: flex; flex-direction: column; }
+  .day-feature .day-stop > p:not(.day-meta) { order: 1; }
+  .day-feature .day-actions { justify-content: center; }
+  .day-stop-photos { --stop-photo-width: 11rem; --stop-photo-gap: .75rem; }
+  .day-stop-photos:has(> .photo:nth-child(2)) {
+    --stop-photo-width: min(11rem, calc((100% - .75rem) / 2));
+  }
+  .day-feature .day-map { width: 100%; text-align: center; }
+}
+
+.diary-day :is(.day-feature,.day-stop,.day-photo-gallery) .photo-enlarge img { aspect-ratio: auto; object-fit: contain; }
+.day-feature > .photo { min-width: 0; }
+.day-stop { min-width: 0; flex: 1; }
+.day-stop-photos { display: flex; flex-wrap: wrap; gap: var(--stop-photo-gap, 1rem); margin-block-start: .85rem; }
+.day-stop-photos > .photo { width: min(100%, var(--stop-photo-width, 14rem)); }
+.day-photo-gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.day-stop-complete, .day-confirmation:not(:empty) { background: #f5e9d9; border: 1px solid #dbc3a8; border-radius: .35rem; padding: .85rem; }
+.day-impression, .day-confirmation:not(:empty) { display: flex; align-items: center; gap: .55rem; color: var(--accent); font-size: .88rem; font-weight: 700; }
+.day-impression svg, .day-confirmation svg { flex: none; width: 1rem; height: 1rem; }
+.day-impression svg:first-child { width: 3.5rem; height: 3.5rem; transform: rotate(-8deg); }
+.day-confirmation svg:first-child { width: 2.5rem; height: 2.5rem; }
+.day-confirmation:not(:empty) { margin-block: .5rem 1rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .day-confirmation:not(:empty) > svg:first-child { animation: stamp-impression 220ms ease-out; }
+}
+@keyframes stamp-impression {
+  from { transform: scale(1.2) rotate(-10deg); opacity: .45; }
+}
