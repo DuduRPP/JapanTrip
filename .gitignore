@@ -1,7 +1,10 @@
 node_modules/
+.astro/
 .npm-cache/
 dist/
 *.local
 .env
 .env.*
 *.log
+test-results/
+playwright-report/

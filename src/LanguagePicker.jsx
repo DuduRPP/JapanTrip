@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { Popover, PopoverTrigger, PopoverContent, PopoverClose } from './components/ui/popover';
 import { Icon } from './Icons';
 import { languages } from './labels';
 
@@ -23,51 +23,24 @@ const flags = {
 };
 
 function Flag({ lang }) {
+  if (!/Windows/.test(navigator.userAgent)) {
+    return <span aria-hidden="true">{{ pt: '🇧🇷', ja: '🇯🇵', en: '🇬🇧' }[lang]}</span>;
+  }
   return <svg className="language-flag" viewBox="0 0 30 20" aria-hidden="true">{flags[lang]}</svg>;
 }
 
 export function LanguagePicker({ lang, label, languageHref }) {
-  const picker = useRef(null);
-  const trigger = useRef(null);
-
-  useEffect(() => {
-    const details = picker.current;
-    function closeOutside(event) {
-      if (!details.contains(event.target)) details.open = false;
-    }
-    function closeOnNavigation() {
-      details.open = false;
-    }
-    document.addEventListener('pointerdown', closeOutside);
-    window.addEventListener('hashchange', closeOnNavigation);
-    return () => {
-      document.removeEventListener('pointerdown', closeOutside);
-      window.removeEventListener('hashchange', closeOnNavigation);
-    };
-  }, []);
-
-  function closeWithEscape(event) {
-    if (event.key !== 'Escape' || !picker.current.open) return;
-    event.preventDefault();
-    picker.current.open = false;
-    trigger.current.focus();
-  }
-
-  return <details className="language-control" ref={picker} onKeyDown={closeWithEscape}>
-    <summary ref={trigger} aria-label={label + ' · ' + languages[lang].name}>
+  return <Popover>
+    <PopoverTrigger className="language-trigger" aria-label={label + ', ' + languages[lang].label + ' · ' + languages[lang].name}>
       <Flag lang={lang} /> {languages[lang].label} <Icon name="chevron" />
-    </summary>
-    <nav className="language-options" aria-label={label}>
-      {Object.entries(languages).map(([code, language]) => <a key={code} href={languageHref(code)}
-        lang={language.tag} aria-current={code === lang ? 'true' : undefined}
-        onClick={() => {
-          if (code === lang) {
-            picker.current.open = false;
-            trigger.current.focus();
-          }
-        }}>
-        <Flag lang={code} /> {language.name}
-      </a>)}
-    </nav>
-  </details>;
+    </PopoverTrigger>
+    <PopoverContent align="end" sideOffset={6} className="language-options" aria-label={label}>
+        {Object.entries(languages).map(([code, language]) =>
+          <PopoverClose key={code} asChild>
+            <a href={languageHref(code)} lang={language.tag} aria-current={code === lang ? 'true' : undefined}>
+              <Flag lang={code} /> {language.name} {code === lang && <Icon name="check" />}
+            </a>
+          </PopoverClose>)}
+    </PopoverContent>
+  </Popover>;
 }

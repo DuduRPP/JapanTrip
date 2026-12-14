@@ -1,0 +1,43 @@
+.pwa-controls,
+.pwa-controls > * {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.pwa-controls {
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.pwa-controls :is(button, .footer-pdf) {
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  cursor: pointer;
+}
+
+.pwa-controls svg {
+  width: 1.15em;
+  height: 1.15em;
+}
+
+.offline-status {
+  color: #376451;
+  font-weight: 700;
+}
+
+.install-help {
+  max-width: 65ch;
+  margin-block: .6rem;
+}
+
+.pwa-controls .footer-pdf {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .pwa-controls .footer-pdf {
+    display: inline-flex;
+  }
+}

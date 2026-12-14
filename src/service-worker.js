@@ -8,7 +8,12 @@ const staticUrls = new Set(files.map(path => new URL(path, scope).href));
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(version);
-    await cache.addAll([...staticUrls].map(url => new Request(url, { cache: 'reload' })));
+    try {
+      await cache.addAll([...staticUrls].map(url => new Request(url, { cache: 'reload' })));
+    } catch (error) {
+      await caches.delete(version);
+      throw error;
+    }
     await self.skipWaiting();
   })());
 });
@@ -18,6 +23,15 @@ self.addEventListener('activate', event => {
     const keys = await caches.keys();
     await Promise.all(keys.filter(key => key.startsWith(prefix) && key !== version).map(key => caches.delete(key)));
     await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', event => {
+  if (event.data !== 'check-offline') return;
+  event.waitUntil((async () => {
+    const cache = await caches.open(version);
+    const stored = new Set((await cache.keys()).map(request => request.url));
+    if ([...staticUrls].every(url => stored.has(url))) event.source.postMessage('offline-ready');
   })());
 });
 

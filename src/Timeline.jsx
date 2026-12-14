@@ -1,4 +1,6 @@
-import { useEffect, useRef } from 'react';
+import { cityAccent } from './cityAccent';
+import { useEffect, useRef, useState } from 'react';
+import CitySeal from './CitySeal';
 import { Icon } from './Icons';
 
 export function localDateKey(date = new Date()) {
@@ -7,42 +9,24 @@ export function localDateKey(date = new Date()) {
   return [date.getFullYear(), month, day].join('-');
 }
 
-export function groupJourney(journey) {
-  const groups = [];
-  for (const step of journey) {
-    if (step.type === 'transfer') {
-      groups.push({ transfer: step });
-      continue;
-    }
-
-    const base = step.base === undefined ? step.city : step.base;
-    const city = base ?? step.city;
-    const hasStay = base !== null;
-    let group = groups.at(-1);
-    if (group?.city !== city || group?.hasStay !== hasStay) {
-      group = { id: step.id, city, hasStay, visits: [] };
-      groups.push(group);
-    }
-
-    let visit = group.visits.at(-1);
-    if (visit?.city !== step.city) {
-      visit = { city: step.city, days: [] };
-      group.visits.push(visit);
-    }
-    visit.days.push(step);
-  }
-  return groups;
-}
-
 export function TodayLink({ step, stepHref, label }) {
   if (!step) return null;
   return <a className="today-link" href={stepHref(step)}><Icon name="sun" /> {label}</a>;
 }
 
-export function Timeline({ groups, cities, t, translate, title, dayText, shortDate, stepHref,
-  cityHref, cityPages, cityPage, cityId, selected, today }) {
-  const dialog = useRef(null);
+export function Timeline({ dialog, ...props }) {
+  const { t, today, stepHref } = props;
   const rail = useRef(null);
+  const [allOpen, setAllOpen] = useState(true);
+
+  function setGroups(open) {
+    for (const group of rail.current.querySelectorAll('.timeline-city > details')) group.open = open;
+    setAllOpen(open);
+  }
+
+  function updateGroupState() {
+    setAllOpen(!rail.current.querySelector('.timeline-city > details:not([open])'));
+  }
 
   useEffect(() => {
     function closeOnNavigation() {
@@ -53,6 +37,7 @@ export function Timeline({ groups, cities, t, translate, title, dayText, shortDa
   }, []);
 
   function showTimeline() {
+    setGroups(true);
     dialog.current.showModal();
     const pane = rail.current;
     const current = pane.querySelector('.rail-step[aria-current="page"]')
@@ -72,15 +57,45 @@ export function Timeline({ groups, cities, t, translate, title, dayText, shortDa
     }
   }
 
+  return <div className="timeline">
+    <button type="button" className="timeline-toggle utility-button" aria-haspopup="dialog"
+      aria-controls="timeline-panel" aria-label={t.route} title={t.route} onClick={showTimeline}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
+        <path d="M5 16a3 3 0 1 0 .01 0M19 2a3 3 0 1 0 .01 0M8 19h8a3.5 3.5 0 1 0 0-7H8a3.5 3.5 0 1 1 0-7h8" />
+      </svg>
+    </button>
+    <dialog className="timeline-panel" id="timeline-panel" ref={dialog} aria-labelledby="timeline-title"
+      onClick={event => { if (event.target === event.currentTarget) dialog.current.close(); }}>
+      <div className="timeline-panel-content">
+        <header className="timeline-panel-header">
+          <h2 id="timeline-title"><Icon name="route" /> {t.route}</h2>
+          <button type="button" className="timeline-disclosures" onClick={() => setGroups(!allOpen)}>
+            {allOpen ? t.collapseAll : t.expandAll}
+          </button>
+          <button type="button" className="icon-link" aria-label={t.closeRoute} title={t.closeRoute}
+            autoFocus onClick={() => dialog.current.close()}><Icon name="close" /></button>
+        </header>
+        {today && <div className="timeline-today">
+          <TodayLink step={today} stepHref={stepHref} label={t.goToday} />
+        </div>}
+        <RouteIndex {...props} rail={rail} closeOnLink={closeOnLink} onToggle={updateGroupState} />
+      </div>
+    </dialog>
+  </div>;
+}
+
+export function RouteIndex({ rail, closeOnLink, onToggle, groups, cities, t, translate, title, dayText, shortDate, stepHref,
+  cityHref, cityPages, cityPage, cityId, selected, today }) {
+
   function cityLinks(city, kind, { showHotels = false, compact = false } = {}) {
     const name = translate(city.name);
     return <div className={'rail-city-tools' + (compact ? ' rail-city-tools-compact' : '')}>
       <a className="rail-city-link" href={cityHref('cidade', city.id)}
         aria-current={cityId === city.id && cityPage === 'cidade' ? 'page' : undefined}>
-        <span className="stamp"><Icon name={city.symbol} /></span>
+        {compact && <CitySeal id={city.id} className="rail-seal" />}
         <span className="rail-city-copy">
-          <strong>{name}</strong>
-          <span className="rail-city-kind">{kind}</span>
+          <strong>{compact ? name : t.overview}</strong>
+          {compact && <span className="rail-city-kind">{kind}</span>}
         </span>
       </a>
       {cityPages.filter(page => page.kind !== 'cidade' && (showHotels || page.kind !== 'hoteis')).map(page => {
@@ -98,30 +113,15 @@ export function Timeline({ groups, cities, t, translate, title, dayText, shortDa
     return <li key={step.id}>
       <a className="rail-step" href={stepHref(step)} aria-current={selected === step ? 'page' : undefined}
         data-today={step === today ? '' : undefined}>
-        <span className="rail-date"><span>{dayText(step.number)}</span><time dateTime={step.date}>{shortDate(step.date)}</time>
+        <span className="rail-date">{!rail && <span>{dayText(step.number)}</span>}<time dateTime={step.date}>{shortDate(step.date)}</time>
+          {rail && <span><span aria-hidden="true">· </span>{dayText(step.number)}</span>}
           {step === today && <strong className="today-tag">{t.today}</strong>}</span>
         <span className="rail-title">{title(step)}</span>
       </a>
     </li>;
   }
 
-  return <div className="timeline">
-    <button type="button" className="timeline-toggle utility-button" aria-haspopup="dialog"
-      aria-controls="timeline-panel" aria-label={t.route} title={t.route} onClick={showTimeline}>
-      <Icon name="route" /><span>{t.route}</span>
-    </button>
-    <dialog className="timeline-panel" id="timeline-panel" ref={dialog} aria-labelledby="timeline-title"
-      onClick={event => { if (event.target === event.currentTarget) dialog.current.close(); }}>
-      <div className="timeline-panel-content">
-        <header className="timeline-panel-header">
-          <h2 id="timeline-title"><Icon name="route" /> {t.route}</h2>
-          <button type="button" className="icon-link" aria-label={t.closeRoute} title={t.closeRoute}
-            autoFocus onClick={() => dialog.current.close()}><Icon name="close" /></button>
-        </header>
-        {today && <div className="timeline-today">
-          <TodayLink step={today} stepHref={stepHref} label={t.goToday} />
-        </div>}
-        <nav ref={rail} aria-label={t.route} className="timeline-steps" onClick={closeOnLink}>
+  return <nav ref={rail} aria-label={t.route} className="timeline-steps" onClick={closeOnLink}>
           <ol className="plain rail-groups">
             {groups.map(group => {
               if (group.transfer) {
@@ -133,26 +133,34 @@ export function Timeline({ groups, cities, t, translate, title, dayText, shortDa
                 </li>;
               }
               const city = cities[group.city];
-              return <li className="timeline-city" key={group.id} style={{ '--rail-accent': city.accent }}>
-                {cityLinks(city, group.hasStay ? t.lodgingBase : t.noOvernight, { showHotels: group.hasStay })}
+              const days = group.visits.flatMap(visit => visit.days);
+              const stay = group.hasStay ? t.lodgingBase : t.noOvernight;
+              const dates = shortDate(days[0].date) + (days.length > 1 ? ' – ' + shortDate(days.at(-1).date) : '');
+              return <li className="timeline-city" key={group.id} style={{ '--rail-accent': cityAccent(city) }}>
+                <details onToggle={onToggle} open={Boolean(rail) || days.includes(selected ?? today) || (!selected && cityId === city.id)}>
+                  <summary><CitySeal id={city.id} className="rail-seal" />
+                    <span>{rail ? <>{translate(city.name)}<small>{stay} · {dates}</small></>
+                      : <>{stay} · {translate(city.name)}<small>{dates}</small></>}
+                    </span>
+                  </summary>
+                {cityLinks(city, stay, { showHotels: group.hasStay })}
                 <ol className="plain rail-days">
                   {group.visits.map(visit => {
                     if (visit.city === group.city) return visit.days.map(dayLink);
 
                     const destination = cities[visit.city];
                     return <li className="rail-day-trip" key={visit.days[0].id}>
-                      <div className="rail-day-trip-content" style={{ '--rail-accent': destination.accent }}>
+                      <div className="rail-day-trip-content" style={{ '--rail-accent': cityAccent(destination) }}>
                         {cityLinks(destination, t.dayTripFrom(translate(city.name)), { compact: true })}
                         <ol className="plain rail-days">{visit.days.map(dayLink)}</ol>
+                        <small>↩ {t.returnTo(translate(city.name))}</small>
                       </div>
                     </li>;
                   })}
                 </ol>
+                </details>
               </li>;
             })}
           </ol>
-        </nav>
-      </div>
-    </dialog>
-  </div>;
+        </nav>;
 }

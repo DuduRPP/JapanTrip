@@ -1,13 +1,14 @@
-import { Icon } from './Icons';
+import { cityAccent } from './cityAccent';
+import CitySeal from './CitySeal';
 
 export function CityHeading({ city, title, level: Heading = 'h1', children }) {
-  return <header className="city-heading" style={{ '--accent': city.accent }}>
+  return <header className="city-heading" style={{ '--accent': cityAccent(city) }}>
     <div className="city-heading-copy">
       <Heading>{title}</Heading>
       {children}
     </div>
     <span className="city-seal" aria-hidden="true">
-      <Icon name={city.symbol} /><span lang="ja">{city.name.ja}</span>
+      <CitySeal id={city.id} /><span lang="ja">{city.name.ja}</span>
     </span>
   </header>;
 }
