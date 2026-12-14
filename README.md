@@ -16,7 +16,7 @@
 - **Visitas pessoais.** Ative os carimbos no aparelho para registrar ou desfazer uma visita. O diário considera as suas marcas e as visitas já concluídas no roteiro ao escolher a próxima parada.
 - **Cidades e comidas.** Toque em um dos 18 carimbos da capa ou escolha uma cidade pela foto. Em Comidas, escolha um prato para descobrir onde prová-lo. Troque entre 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English na página aberta.
 - **Fotos e ilustrações.** Toque em uma imagem para ampliá-la. Nos diretórios, toque no nome para abrir a cidade ou o prato. No roteiro diário, a foto principal vem primeiro e as miniaturas acompanham as paradas.
-- **Offline e PDF.** Abra o diário com conexão e aguarde a confirmação de que o conteúdo está disponível offline. Mapas e referências externas precisam de rede. A opção de PDF abre o roteiro completo no idioma selecionado para impressão pelo navegador.
+- **Offline e PDF.** Abra o diário com conexão e aguarde a confirmação de que o conteúdo está disponível offline. Mapas e referências externas precisam de rede. No celular, procure o botão de PDF no fim da página, junto à opção de instalar o diário. No computador, use o ícone no cabeçalho. O PDF abre no [roteiro compacto](docs/screenshots/v2/roteiro-compacto.png), com paradas, links para mapas, deslocamentos e sugestões de comida. Para incluir fotos, descrições e guias das cidades, selecione o diário completo antes de imprimir.
 
 ## Imagens do diário
 

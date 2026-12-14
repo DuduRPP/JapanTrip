@@ -18,7 +18,7 @@ The [Astro entry point](../src/pages/index.astro) mounts the diary. [Routes](../
 
 The [cover](../src/Cover.tsx) links to today's route during the trip. The [timeline](../src/Timeline.jsx) groups days under overnight bases and links to day trips and transfers. [City seals](../src/CitySeal.tsx) identify places across stays. The [day view](../src/DiaryDay.tsx) uses the trip descriptions and photo catalogue to show the next stop, its map, the remaining visits and food. [Visit rules](../src/visits.ts) combine the shared itinerary status with optional marks stored on the reader's device.
 
-The [print layout](../src/TripPrint.jsx) renders the whole itinerary in the selected language. The [Astro build](../astro.config.mjs) generates a versioned list of local assets for the [service worker](../src/service-worker.js). The [offline controls](../src/pwa.jsx) report readiness to the reader.
+The [print layout](../src/TripPrint.jsx) opens the compact itinerary by default. Both editions use the same trip data and active language. The compact edition keeps map links, transfers and food suggestions. The full diary adds the complete descriptions, photographs, credits and city guides. The [Astro build](../astro.config.mjs) generates a versioned list of local assets for the [service worker](../src/service-worker.js). The [offline controls](../src/pwa.jsx) report readiness to the reader.
 
 Use the [approved Paper screens](design/screens/README.md) for visual decisions, the [feature specification](features/travel-diary/architecture.md) for behavior, and the [testing guide](testing.md) for verification.
 
