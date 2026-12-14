@@ -80,8 +80,8 @@ test('illustrations have localized captions and real photographs lead the food d
   const originalFoods = city.foods;
   const art = { illustration: true, url: 'photos/test-illustration.webp', alt: { pt: 'Desenho', en: 'Drawing', ja: '絵' } };
   photos['test-illustration'] = art;
-  const dish = { ...originalFoods[0], photo: 'test-illustration' };
-  const realDish = { ...originalFoods[1], photo: city.photo };
+  const dish = { ...originalFoods[0], id: 'fixture-illustration', photo: 'test-illustration' };
+  const realDish = { ...originalFoods[1], id: 'fixture-photo', photo: city.photo };
   t.after(() => {
     city.foods = originalFoods;
     delete photos['test-illustration'];

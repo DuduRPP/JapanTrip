@@ -9,7 +9,8 @@ import CitySeal from './CitySeal';
 
 function Destination({ city, food, lang, translate }) {
   const [failed, setFailed] = useState(false);
-  const dish = food && (city.foods.find(item => photos[item.photo] && !photos[item.photo].illustration)
+  const dish = food && (city.foods.find(item => item.id === city.featuredFoodId)
+    ?? city.foods.find(item => photos[item.photo] && !photos[item.photo].illustration)
     ?? city.foods.find(item => photos[item.photo]?.illustration) ?? city.foods[0]);
   const photo = photos[food ? dish?.photo : city.photo];
   const url = href(lang, food ? 'sabores' : 'cidade', city.id, dish?.id);

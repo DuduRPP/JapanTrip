@@ -4,6 +4,7 @@
   "cities": [
     {
       "id": "tokyo",
+      "featuredFoodId": "tendon",
       "name": {
         "pt": "Tóquio",
         "ja": "東京",
@@ -1594,6 +1595,7 @@
     },
     {
       "id": "kyoto",
+      "featuredFoodId": "yudofu",
       "name": {
         "pt": "Quioto",
         "ja": "京都",
@@ -1926,6 +1928,7 @@
     },
     {
       "id": "otsu",
+      "featuredFoodId": "omi-beef",
       "name": {
         "pt": "Ōtsu e lago Biwa",
         "ja": "大津・びわ湖",
@@ -2463,6 +2466,7 @@
     },
     {
       "id": "miyajima",
+      "featuredFoodId": "momiji-manju",
       "name": {
         "pt": "Miyajima",
         "ja": "宮島",

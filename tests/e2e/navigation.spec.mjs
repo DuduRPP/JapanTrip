@@ -136,15 +136,41 @@ test('winter cover, linked seals and destination directories', async ({ page }) 
   await expect(main.locator('img')).toHaveCount(18)
   await page.goBack()
   await cards.last().click()
+  await expect(main.locator('a[href*="?prato="]')).toHaveCount(18)
+  await main.locator('a[href*="?prato="]').first().click()
+  await expect(main.locator('.linked-entry')).toBeFocused()
+})
+
+test('the food directory preserves all approved featured dishes', async ({ page }) => {
+  const approved = {
+    tokyo: 'tendon',
+    osaka: 'takoyaki',
+    kamakura: 'shirasu-don',
+    nikko: 'yuba-soba',
+    hakone: 'hatsuhana-soba',
+    nagoya: 'miso-katsu',
+    kyoto: 'yudofu',
+    otsu: 'omi-beef',
+    nara: 'kakinoha-zushi',
+    'himeji-kobe': 'himeji-oden',
+    hiroshima: 'hiroshima-okonomiyaki',
+    miyajima: 'momiji-manju',
+    fukuoka: 'hakata-ramen',
+    kumamoto: 'kumamoto-ramen',
+    beppu: 'jigokumushi',
+    nagasaki: 'champon',
+    sapporo: 'sapporo-miso-ramen',
+    otaru: 'chocolate-soft',
+  }
+  await page.goto('./#/pt/sabores')
+  const main = page.getByRole('main')
+  await expect(main.locator('a[href*="?prato="]')).toHaveCount(Object.keys(approved).length)
   for (const city of trip.cities) {
-    const food = city.foods.find(item => photos[item.photo] && !photos[item.photo].illustration)
-      ?? city.foods.find(item => photos[item.photo]?.illustration) ?? city.foods[0]
+    const food = city.foods.find(item => item.id === approved[city.id])
     const link = main.locator('a[href="#/pt/sabores/' + city.id + '?prato=' + food.id + '"]')
     await expect(link).toContainText(food.name.pt)
     await expect(link).toContainText(city.name.pt)
     await expect(link.locator(food.photo ? 'img' : 'svg')).toHaveCount(1)
     if (photos[food.photo]?.illustration) await expect(link.locator('..').locator('small')).toHaveText('Ilustração')
   }
-  await main.locator('a[href*="?prato="]').first().click()
-  await expect(main.locator('.linked-entry')).toBeFocused()
 })
