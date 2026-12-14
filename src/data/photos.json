@@ -802,5 +802,524 @@
       "ja": "熊本城の天守を背景に走る熊本市電",
       "en": "Kumamoto city tram with the castle keep in the distance"
     }
+  },
+  "soba-ueno": {
+    "url": "photos/soba-ueno.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mori-soba_002.jpg",
+    "author": "Ocdp",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "pt": "Soba frio servido em uma bandeja",
+      "ja": "せいろに盛った冷たい蕎麦",
+      "en": "Cold soba served on a tray"
+    }
+  },
+  "print-ice-melonpan": {
+    "url": "photos/print-ice-melonpan.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Melonpan com sorvete",
+      "ja": "アイスめろんぱん",
+      "en": "Ice cream melon pan"
+    }
+  },
+  "bondy-curry": {
+    "url": "photos/bondy-curry.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg",
+    "author": "Ocdp",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "pt": "Arroz com curry japonês de carne bovina",
+      "ja": "ビーフカレーライス",
+      "en": "Japanese beef curry with rice"
+    }
+  },
+  "sushi-avulso": {
+    "url": "photos/sushi-avulso.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rokusanen_Wakayama_Japan07s5.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Porção de sushi nigiri",
+      "ja": "握り寿司の盛り合わせ",
+      "en": "Assortment of nigiri sushi"
+    }
+  },
+  "shoyu-ramen": {
+    "url": "photos/shoyu-ramen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+    "author": "Quercus acuta",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Tigela de ramen com caldo de shoyu",
+      "ja": "醤油ラーメン",
+      "en": "Bowl of shōyu ramen"
+    }
+  },
+  "tonkatsu": {
+    "url": "photos/tonkatsu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tonkatsu_by_ayustety_in_Tokyo.jpg",
+    "author": "ayustety from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": {
+      "pt": "Tonkatsu de porco empanado",
+      "ja": "衣をつけて揚げたとんかつ",
+      "en": "Breaded pork cutlet"
+    }
+  },
+  "print-awa-zenzai": {
+    "url": "photos/print-awa-zenzai.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Zenzai quente",
+      "ja": "あわぜんざい",
+      "en": "Warm zenzai"
+    }
+  },
+  "osaka-okonomiyaki": {
+    "url": "photos/osaka-okonomiyaki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_001.jpg",
+    "author": "ume-y",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": {
+      "pt": "Okonomiyaki ao estilo de Osaka",
+      "ja": "大阪風のお好み焼き",
+      "en": "Osaka-style okonomiyaki"
+    }
+  },
+  "butaman": {
+    "url": "photos/butaman.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikuman.jpg",
+    "author": "hirotomo ,https://www.flickr.com/photos/travelstar/ , http://blog.travelstar.jp/",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": {
+      "pt": "Pão cozido no vapor com recheio de porco",
+      "ja": "豚肉入りの蒸しまんじゅう",
+      "en": "Steamed pork bun"
+    }
+  },
+  "rikuro-cheesecake": {
+    "url": "photos/rikuro-cheesecake.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Souffl%C3%A9-style_cheesecake_001.jpg",
+    "author": "Ocdp",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "pt": "Cheesecake japonês tipo suflê",
+      "ja": "スフレタイプのチーズケーキ",
+      "en": "Japanese soufflé cheesecake"
+    }
+  },
+  "meoto-zenzai": {
+    "url": "photos/meoto-zenzai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zenzai_(sweet_red_bean_soup)_and_tea,_Kanazawa,_March_2026.jpg",
+    "author": "NevinThompson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Sopa doce de feijão vermelho servida com chá",
+      "ja": "お茶を添えたぜんざい",
+      "en": "Sweet red bean soup served with tea"
+    }
+  },
+  "kitsune-udon": {
+    "url": "photos/kitsune-udon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Udon_(Kitsune_udon)_2.jpg",
+    "author": "MemColorLab",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Udon com tofu frito",
+      "ja": "油揚げをのせたきつねうどん",
+      "en": "Udon topped with fried tofu"
+    }
+  },
+  "ice-monaka": {
+    "url": "photos/ice-monaka.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_Ice_Cream_,_Monaka_(%E6%9C%80%E4%B8%AD)_-_Flickr_-_Daiju_Azuma.jpg",
+    "author": "Daiju Azuma from KOBE, Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": {
+      "pt": "Sorvete japonês em uma casquinha de monaka",
+      "ja": "最中の皮で包んだアイス",
+      "en": "Japanese ice cream in a monaka wafer"
+    }
+  },
+  "print-yuba-soba": {
+    "url": "photos/print-yuba-soba.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Soba quente com yuba",
+      "ja": "ゆばそば",
+      "en": "Hot soba with yuba"
+    }
+  },
+  "print-age-yuba-manju": {
+    "url": "photos/print-age-yuba-manju.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Manjū frito de yuba",
+      "ja": "揚げゆばまんじゅう",
+      "en": "Fried yuba manjū"
+    }
+  },
+  "print-hatsuhana-soba": {
+    "url": "photos/print-hatsuhana-soba.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Soba de inhame da montanha",
+      "ja": "自然薯そば",
+      "en": "Mountain yam soba"
+    }
+  },
+  "print-yumochi": {
+    "url": "photos/print-yumochi.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Yumochi",
+      "ja": "湯もち",
+      "en": "Yumochi"
+    }
+  },
+  "print-mitarashi-ice": {
+    "url": "photos/print-mitarashi-ice.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Sorvete com dango e calda mitarashi",
+      "ja": "みたらしアイス",
+      "en": "Mitarashi dango ice cream"
+    }
+  },
+  "print-kaeru-manju": {
+    "url": "photos/print-kaeru-manju.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Kaeru manjū",
+      "ja": "カエルまんじゅう",
+      "en": "Kaeru manjū"
+    }
+  },
+  "nishin-soba": {
+    "url": "photos/nishin-soba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Esashi_Nishin_Soba.JPG",
+    "author": "Hhaithait",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Soba com arenque",
+      "ja": "ニシンをのせた蕎麦",
+      "en": "Soba topped with herring"
+    }
+  },
+  "print-kinana": {
+    "url": "photos/print-kinana.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Sorvete de kinako",
+      "ja": "きなな",
+      "en": "Roasted soybean ice cream"
+    }
+  },
+  "inarizushi": {
+    "url": "photos/inarizushi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Inari_zushi_in_201902_001.jpg",
+    "author": "Mc681",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Sushi inari em bolsas de tofu frito",
+      "ja": "油揚げに酢飯を詰めたいなり寿司",
+      "en": "Inari sushi in fried tofu pockets"
+    }
+  },
+  "dashimaki": {
+    "url": "photos/dashimaki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashimaki_tamago_and_teapot_by_yajico_in_Ebisu,_Tokyo.jpg",
+    "author": "yajico from Japanese restaurant Kuon in Ebisu, Shibuya, Tokyo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": {
+      "pt": "Omelete enrolada com dashi ao lado de um bule",
+      "ja": "だし巻き卵と急須",
+      "en": "Dashi rolled omelet beside a teapot"
+    }
+  },
+  "botamochi": {
+    "url": "photos/botamochi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ohagi_Botamochi.jpg",
+    "author": "Tomomarusan",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Bolinho de arroz coberto com pasta de feijão vermelho",
+      "ja": "あんで包んだぼた餅",
+      "en": "Rice cake coated in red bean paste"
+    }
+  },
+  "print-chikara-mochi": {
+    "url": "photos/print-chikara-mochi.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Chikara mochi",
+      "ja": "三井寺力餅",
+      "en": "Chikara mochi"
+    }
+  },
+  "yomogi-mochi": {
+    "url": "photos/yomogi-mochi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yomogi_mochi.JPG",
+    "author": "Midori",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": {
+      "pt": "Mochi verde de artemísia",
+      "ja": "ヨモギを練り込んだ餅",
+      "en": "Green mugwort mochi"
+    }
+  },
+  "kuzu-mochi": {
+    "url": "photos/kuzu-mochi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:140614_Yagyu_Iris_Garden_Nara_Japan07s.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Kuzu mochi de Nara",
+      "ja": "奈良の葛餅",
+      "en": "Kuzu mochi from Nara"
+    }
+  },
+  "himeji-oden": {
+    "url": "photos/himeji-oden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_Oden.jpg",
+    "author": "漱石の猫",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Porção de oden de Himeji",
+      "ja": "姫路おでん",
+      "en": "Serving of Himeji oden"
+    }
+  },
+  "print-kobe-cheesecake": {
+    "url": "photos/print-kobe-cheesecake.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Cheesecake quente de Kobe",
+      "ja": "デンマークチーズケーキ",
+      "en": "Hot Kobe cheesecake"
+    }
+  },
+  "kobe-beef": {
+    "url": "photos/kobe-beef.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:4_Kobe_Beef,_Kobe_Japan.jpg",
+    "author": "Orlando G. Calvo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Carne bovina de Kobe",
+      "ja": "神戸牛",
+      "en": "Kobe beef"
+    }
+  },
+  "kawadori-mochi": {
+    "url": "photos/kawadori-mochi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BA%83%E5%B3%B6%E5%B8%82%E4%BA%80%E5%B1%8B%E3%81%AE%E5%B7%9D%E9%80%9A%E3%82%8A%E9%A4%85.jpg",
+    "author": "Yoshi Canopus",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "pt": "Kawadōri mochi da confeitaria Kameya de Hiroshima",
+      "ja": "広島の亀屋の川通り餅",
+      "en": "Kawadōri mochi from Kameya in Hiroshima"
+    }
+  },
+  "yakigaki": {
+    "url": "photos/yakigaki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_oysters_Food_in_Miyajima_-_DSC02189.JPG",
+    "author": "Daderot",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Grilled_oysters_Food_in_Miyajima_-_DSC02189.JPG",
+    "alt": {
+      "pt": "Ostras grelhadas em Miyajima",
+      "ja": "宮島の焼き牡蠣",
+      "en": "Grilled oysters in Miyajima"
+    }
+  },
+  "goboten-udon": {
+    "url": "photos/goboten-udon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Goboten-udon.jpg",
+    "author": "Kyoww",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Goboten-udon.jpg",
+    "alt": {
+      "pt": "Udon com tempurá de bardana",
+      "ja": "ごぼうの天ぷらをのせたうどん",
+      "en": "Udon topped with burdock tempura"
+    }
+  },
+  "yatai-oden": {
+    "url": "photos/yatai-oden.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yataioden.jpg",
+    "author": "Hykw-a4",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": {
+      "pt": "Oden em uma barraca de rua",
+      "ja": "屋台のおでん",
+      "en": "Oden at a street stall"
+    }
+  },
+  "fuk-pudding": {
+    "url": "photos/fuk-pudding.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_Caramel_Custard_Pudding,_Purin,_Flan.jpg",
+    "author": "Clairenguyen23",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Pudim japonês de caramelo servido em um prato",
+      "ja": "皿に盛ったカラメルプリン",
+      "en": "Japanese caramel custard served on a plate"
+    }
+  },
+  "print-suzu-monaka": {
+    "url": "photos/print-suzu-monaka.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Monaka de azuki",
+      "ja": "鈴乃最中",
+      "en": "Red bean monaka"
+    }
+  },
+  "umegae-mochi": {
+    "url": "photos/umegae-mochi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E3%83%B6%E6%9E%9D%E9%A4%85%E3%81%A8%E6%8A%B9%E8%8C%B6.JPG",
+    "author": "KCyamazaki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Umegae mochi servido com matcha",
+      "ja": "梅ヶ枝餅と抹茶",
+      "en": "Umegae mochi served with matcha"
+    }
+  },
+  "kumamoto-ramen": {
+    "url": "photos/kumamoto-ramen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumamoro-ramen.jpg",
+    "author": "皇翔",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "pt": "Tigela de ramen de Kumamoto",
+      "ja": "熊本ラーメン",
+      "en": "Bowl of Kumamoto ramen"
+    }
+  },
+  "ikinari-dango": {
+    "url": "photos/ikinari-dango.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ikinaridango.JPG",
+    "author": "User: (WT-shared) NY066 at  wts wikivoyage",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Ikinari dango com batata-doce e pasta de feijão vermelho",
+      "ja": "サツマイモとあん入りのいきなり団子",
+      "en": "Ikinari dango with sweet potato and red bean paste"
+    }
+  },
+  "jigokumushi": {
+    "url": "photos/jigokumushi.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%B7_%E5%9C%B0%E7%8D%84%E8%92%B8%E3%81%97_%E3%81%95%E3%81%A4%E3%81%BE%E3%81%84%E3%82%82_%E7%8E%89%E5%AD%90_%E3%81%A8%E3%81%86%E3%82%82%E3%82%8D%E3%81%93%E3%81%97_(21457061596).jpg",
+    "author": "極地狐",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": {
+      "pt": "Vapor subindo de uma estação de cozimento em Beppu",
+      "ja": "別府の地獄蒸しの蒸し場から立ち上る湯気",
+      "en": "Steam rising from a hot spring cooking station in Beppu"
+    }
+  },
+  "print-onsen-purin": {
+    "url": "photos/print-onsen-purin.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Pudim do vapor termal",
+      "ja": "地獄蒸し焼きプリン",
+      "en": "Hot spring steamed pudding"
+    }
+  },
+  "chocolate-cookie": {
+    "url": "photos/chocolate-cookie.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shiroi_koibito.jpg",
+    "author": "Fk at Japanese Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": {
+      "pt": "Biscoito Shiroi Koibito de Hokkaido",
+      "ja": "北海道の白い恋人",
+      "en": "Shiroi Koibito cookie from Hokkaido"
+    }
+  },
+  "print-pan-roll": {
+    "url": "photos/print-pan-roll.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Kamaboko de Otaru",
+      "ja": "小樽のかまぼこ",
+      "en": "Otaru kamaboko"
+    }
+  },
+  "print-double-fromage": {
+    "url": "photos/print-double-fromage.webp",
+    "illustration": true,
+    "alt": {
+      "pt": "Double Fromage",
+      "ja": "ドゥーブルフロマージュ",
+      "en": "Double Fromage"
+    }
+  },
+  "chocolate-soft": {
+    "url": "photos/chocolate-soft.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%82%BD%E3%83%95%E3%83%88%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0_in_%E8%BE%B2%E8%A9%A6%E5%85%AC%E5%9C%92_01.jpg",
+    "author": "ノボホショコロトソ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Sorvete expresso de chocolate",
+      "ja": "チョコレートソフトクリーム",
+      "en": "Chocolate soft serve"
+    }
+  },
+  "kaisendon": {
+    "url": "photos/kaisendon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaisendon.jpg",
+    "author": "海鮮ドン",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Tigela de arroz coberta com frutos do mar",
+      "ja": "魚介をのせた海鮮丼",
+      "en": "Rice bowl topped with seafood"
+    }
+  },
+  "panju": {
+    "url": "photos/panju.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E3%81%B1%E3%82%93%E3%81%98%E3%82%85%E3%81%86%EF%BC%93.JPG",
+    "author": "Karada.design",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Bolinhos panjū",
+      "ja": "ぱんじゅう",
+      "en": "Panjū cakes"
+    }
   }
 }
