@@ -1,0 +1,65 @@
+.print-controls .print-edition {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+  font-weight: 700;
+}
+.print-edition select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: .35rem .55rem;
+  border: 1px solid var(--accent);
+  border-radius: .25rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+}
+.print-controls:has(.print-edition) p { flex-basis: 100%; }
+.print-book .print-cover {
+  padding: 1rem clamp(.75rem, 3vw, 2rem);
+  border-block: 1px solid var(--accent);
+  background: var(--paper);
+}
+.print-book .print-cover h1 { color: var(--accent); }
+.print-book .print-cover p:last-child { margin-bottom: 0; }
+.print-book.print-compact { max-width: 58rem; margin-inline: auto; }
+.print-compact .print-entry h3 { color: var(--accent); margin: .65em 0 .2em; }
+.print-day-content {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 1rem 2rem;
+}
+.print-list { margin: 0; padding-inline-start: 1.25em; }
+ol.print-list { list-style: decimal; }
+ul.print-list { list-style: disc; }
+.print-list li { margin-block: .18em; overflow-wrap: anywhere; }
+.print-venues { list-style: none; padding: 0; margin: 0 0 .45em; }
+.print-detail { color: var(--muted); }
+.print-visited { color: var(--accent); }
+
+@media screen and (max-width: 38rem) {
+  .print-day-content { grid-template-columns: 1fr; gap: .5rem; }
+}
+@media print {
+  .print-book .print-cover { break-inside: avoid; padding: 3mm 4mm; }
+  .print-book .print-cover h1 { margin: 0; }
+  .print-book .print-cover p { margin-block: 1mm 0; }
+  .print-book.print-compact {
+    max-width: none;
+    color: var(--ink);
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+  .print-book.print-compact .print-cover h1 { font-size: 27pt; }
+  .print-book.print-compact .print-entry {
+    break-inside: avoid;
+    margin-top: 5mm;
+    padding-top: 2mm;
+  }
+  .print-book.print-compact .print-entry h2 { font-size: 18pt; margin-bottom: 0; }
+  .print-book.print-compact .print-entry h3 { font-size: 12pt; }
+  .print-book.print-compact .city-heading { margin-bottom: 1mm; }
+  .print-book.print-compact .city-seal { width: 12mm; font-size: 7pt; }
+  .print-book.print-compact .chapter { font-size: 9pt; }
+}

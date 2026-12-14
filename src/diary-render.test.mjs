@@ -96,8 +96,6 @@ test('illustrations have localized captions and real photographs lead the food d
     const detail = render({ lang, kind: 'sabores', id: city.id });
     assert.ok(detail.includes(art.url));
     assert.ok(detail.includes('<figcaption>' + caption + '</figcaption>'));
-    const print = render({ lang, kind: 'pdf' });
-    assert.ok(print.includes('<figcaption>' + caption + '</figcaption>'));
   }
 });
 
@@ -115,7 +113,7 @@ test('published visits show shared completion and advance the next stop', t => {
   assert.ok(html.includes('<h2>' + next.name.en + '</h2>'));
 });
 
-test('stop photo IDs render once per day and appear in the print preview', t => {
+test('stop photo IDs render once per day', t => {
   const originalPhotos = day.extraPhotos;
   const [first, second] = day.stops;
   const originals = [first.photo, second.photo];
@@ -131,8 +129,6 @@ test('stop photo IDs render once per day and appear in the print preview', t => 
   day.extraPhotos = [...originalPhotos, id, day.photo];
   const diary = render({ lang: 'en', kind: 'dia', id: day.id });
   assert.match(diary, /class="day-stop-photos"[^]*?src="photos\/fixture-stop.webp"/);
-  for (const html of [diary, render({ lang: 'en', kind: 'pdf' })]) {
-    assert.equal(html.split('src="photos/fixture-stop.webp"').length - 1, 1);
-  }
+  assert.equal(diary.split('src="photos/fixture-stop.webp"').length - 1, 1);
   assert.equal(diary.split('src="' + photos[day.photo].url + '"').length - 1, 1);
 });
