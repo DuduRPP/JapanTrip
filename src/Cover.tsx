@@ -1,4 +1,5 @@
-﻿import CitySeal from './CitySeal';
+import { ZoomImage } from './TripContent';
+import CitySeal from './CitySeal';
 import trip from './data/trip.json';
 import photos from './data/photos.json';
 import { labels } from './labels';
@@ -51,7 +52,7 @@ export default function Cover({ lang, translate, today, stepHref, shortDate, dur
   const destination = trip.cities.find(city => city.id === today?.city);
   return <>
     <div className="winter">
-      <img src="photos/miyajima-winter.webp" alt={c.winter} fetchPriority="high" />
+      <ZoomImage src="photos/miyajima-winter.webp" alt={c.winter} translate={translate} eager priority="high" />
       <div>
         <p>{shortDate(first.date!)} — {shortDate(trip.journey.at(-1)!.date!)} 2027</p>
         <h1>{t.title}</h1>

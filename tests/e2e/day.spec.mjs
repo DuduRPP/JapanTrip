@@ -18,9 +18,10 @@ for (const lang of ['pt', 'en', 'ja']) {
       expect(descriptions.sort(), entry.id).toEqual(entry.stops.map(stop => stop.description[lang]).sort());
       if (lang === 'pt') {
         const mainPhoto = entry.photo ?? trip.cities.find(city => city.id === entry.city).photo;
-        const figures = page.locator('figure').filter({ has: page.locator('.photo-enlarge') });
-        await expect(figures).toHaveCount(1 + (entry.extraPhotos?.length ?? 0));
-        for (const id of [mainPhoto, ...entry.extraPhotos ?? []]) {
+        const figures = page.locator('.diary-day figure:not(.day-food-grid figure)');
+        const ids = new Set([mainPhoto, ...entry.extraPhotos ?? [], ...entry.stops.map(stop => stop.photo).filter(Boolean)]);
+        await expect(figures).toHaveCount(ids.size);
+        for (const id of ids) {
           const photo = photos[id];
           const figure = figures.filter({ has: page.getByAltText(photo.alt.pt, { exact: true }) });
           const intact = await figure.locator('img').evaluate(async image => {
@@ -81,4 +82,78 @@ test('Kamakura photos appear with their stops and enlarge by keyboard', async ({
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(zoom).toBeFocused();
+});
+
+test('Ueno stop photos stay compact and follow the main photo on mobile', async ({ page }) => {
+  await page.goto('./#/en/dia/asakusa');
+  const main = page.locator('.day-feature > .photo img');
+  const stops = page.locator('.day-feature .day-stop-photos img');
+  await expect(stops).toHaveCount(2);
+  await stops.evaluateAll(images => Promise.all(images.map(image => {
+    image.loading = 'eager';
+    return image.decode();
+  })));
+  expect((await stops.first().boundingBox()).width).toBeLessThanOrEqual(240);
+  for (const width of [320, 390]) {
+    await page.setViewportSize({ width, height: 844 });
+    const first = await stops.nth(0).boundingBox();
+    const second = await stops.nth(1).boundingBox();
+    expect(first.width).toBeLessThanOrEqual(200);
+    expect(first.y).toBe(second.y);
+    expect(second.x).toBeGreaterThan(first.x + first.width);
+    expect(first.y).toBeGreaterThan((await main.boundingBox()).y);
+  }
+});
+
+test('food directory photos enlarge independently of their detail links', async ({ page }) => {
+  await page.goto('./#/en/sabores');
+  const card = page.locator('.directory li').filter({ has: page.getByRole('button', { name: /^Enlarge photo/ }) }).first();
+  const trigger = card.getByRole('button', { name: /^Enlarge photo/ });
+  await expect(card.getByRole('link').first()).toHaveAttribute('href', /sabores/);
+  const inline = await trigger.boundingBox();
+  await trigger.click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  const enlarged = await dialog.locator('img').boundingBox();
+  expect(enlarged.width).toBeGreaterThan(inline.width);
+  await page.mouse.click(1, 1);
+  await expect(dialog).toBeHidden();
+  await expect(trigger).toBeFocused();
+  await trigger.press('Enter');
+  await dialog.getByRole('button', { name: 'Close photo' }).click();
+  await expect(trigger).toBeFocused();
+});
+
+test('Japanese photo controls keep their localized labels', async ({ page }) => {
+  await page.goto('./#/ja/dia/asakusa');
+  const trigger = page.locator('.day-feature > figure').getByRole('button', { name: /^写真を拡大 · /u });
+  await trigger.click();
+  const dialog = page.getByRole('dialog');
+  await dialog.getByRole('button', { name: '写真を閉じる' }).click();
+  await expect(trigger).toBeFocused();
+});
+
+test('the mobile viewer grows the main photo and supports a pannable second zoom level', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('./#/en/dia/asakusa');
+  const trigger = page.locator('.day-feature > figure > button');
+  await trigger.locator('img').evaluate(image => image.decode());
+  const inline = await trigger.locator('img').boundingBox();
+  await trigger.click();
+  const viewer = page.getByRole('dialog');
+  const image = viewer.locator('img');
+  const fittedWidth = await image.evaluate(async img => {
+    await img.decode();
+    return Math.min(img.clientWidth, img.clientHeight * img.naturalWidth / img.naturalHeight);
+  });
+  expect(fittedWidth).toBeGreaterThan(inline.width);
+  await image.click();
+  const viewport = viewer.locator('.photo-viewport');
+  const scroll = await viewport.evaluate(node => {
+    node.scrollTo(100, 100);
+    return [node.scrollLeft, node.scrollTop];
+  });
+  expect(scroll).toEqual([100, 100]);
+  await viewer.getByRole('button', { name: 'Fit photo to screen' }).press('Enter');
+  await expect(viewer.getByRole('button', { name: 'Enlarge photo' })).toBeVisible();
 });

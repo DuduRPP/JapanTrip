@@ -30,6 +30,14 @@ for (const language of ['pt', 'en', 'ja']) {
       await expect(section.locator('.food-list figcaption').filter({ hasText: labels[language].illustration }))
         .toHaveCount(dishes.filter(food => photos[food.photo].illustration).length)
     }
+    for (const [index, step] of trip.journey.entries()) {
+      const section = page.locator('.print-itinerary .print-entry').nth(index)
+      const urls = await section.locator('.day-gallery img').evaluateAll(images =>
+        images.map(image => image.getAttribute('src')))
+      for (const id of new Set(step.stops?.map(stop => stop.photo).filter(Boolean))) {
+        expect(urls.filter(url => url === photos[id].url)).toHaveLength(1)
+      }
+    }
     await page.locator('.print-book img').evaluateAll(images => Promise.all(images.map(image => image.decode())))
     const pdf = await page.pdf({ preferCSSPageSize: true, path: testInfo.outputPath(language + '.pdf') })
     expect(pdf.subarray(0, 5).toString()).toBe('%PDF-')

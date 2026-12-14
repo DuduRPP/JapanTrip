@@ -170,7 +170,7 @@ test('the food directory preserves all approved featured dishes', async ({ page 
     const link = main.locator('a[href="#/pt/sabores/' + city.id + '?prato=' + food.id + '"]')
     await expect(link).toContainText(food.name.pt)
     await expect(link).toContainText(city.name.pt)
-    await expect(link.locator(food.photo ? 'img' : 'svg')).toHaveCount(1)
+    await expect(link.locator('..').locator(food.photo ? 'button img' : '.directory-art svg')).toHaveCount(1)
     if (photos[food.photo]?.illustration) await expect(link.locator('..').locator('small')).toHaveText('Ilustração')
   }
 })

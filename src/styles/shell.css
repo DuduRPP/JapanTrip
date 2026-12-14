@@ -21,8 +21,8 @@ svg { display: inline-block; }
 .page.cover { --gutter: clamp(1rem,3.5vw,3.25rem); padding: 0 var(--gutter) 2.5rem; }
 .winter, .today-post { margin-inline: calc(-1 * var(--gutter)); }
 .winter { position: relative; color: #522a22; }
-.winter img { width: 100%; aspect-ratio: 3; object-fit: cover; object-position: 56% center; }
-.winter > div { position: absolute; top: 21%; left: 5%; width: 55%; }
+.winter > .photo-enlarge img { width: 100%; aspect-ratio: 3; object-fit: cover; object-position: 56% center; }
+.winter > div { pointer-events: none; position: absolute; top: 21%; left: 5%; width: 55%; }
 .winter p, .today-post p:first-child { margin: 0; font-size: clamp(.78rem,1.3vw,1.05rem); text-transform: uppercase; }
 .winter h1 { font: 400 min(8vw,7.2rem)/1 var(--display); margin: .25rem 0 0; text-wrap: initial; }
 :lang(en) .winter h1 { font-size: min(6.4vw,5.75rem); }
@@ -48,7 +48,7 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
 .directory-tabs [aria-current] { color: var(--primary); border-bottom: 3px solid; }
 .directory { gap: 1.7rem clamp(.85rem,2vw,1.6rem); }
 .directory li > a { display: block; color: var(--ink); text-decoration: none; }
-.directory img, .directory-art { display: grid; place-items: center; width: 100%; aspect-ratio: 1.55; object-fit: cover; border-radius: .45rem; background: #f2e2c9; color: var(--primary); }
+.directory .photo-enlarge img, .directory-art { display: grid; place-items: center; width: 100%; aspect-ratio: 1.55; object-fit: cover; border-radius: .45rem; background: #f2e2c9; color: var(--primary); }
 .directory-art svg { width: 32%; height: auto; }
 .directory h2 { margin: .4rem 0 .15rem; font-size: clamp(1.6rem,3vw,2rem); }
 .dish-city { color: #893426; font-size: .93rem; }
@@ -62,8 +62,8 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
   .cover-links { gap: .5rem; }
   .cover-links a { padding: .7rem .55rem; font-size: clamp(1.3rem,5.8vw,2rem); }
   .cover-links small { font-size: clamp(.65rem,2.7vw,.8rem); }
-  .winter img { aspect-ratio: 1.93; }
-  .winter > div { top: 12%; left: 4.2%; width: 50%; }
+  .winter > .photo-enlarge img { aspect-ratio: 1.93; }
+  .winter > div { pointer-events: none; top: 12%; left: 4.2%; width: 50%; }
   .winter h1 { font-size: 11.4vw; }
   :lang(en) .winter h1 { font-size: 9vw; }
   :lang(ja) .winter h1 { font-size: 7.5vw; }

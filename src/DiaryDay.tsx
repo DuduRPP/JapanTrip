@@ -20,6 +20,7 @@ type Stop = {
   description?: Text;
   source?: string;
   addressJa?: string;
+  photo?: string;
   travelFrom?: { stopId: string; minutes: number; mode: string; line?: Text; note?: Text };
 };
 type Day = {
@@ -53,7 +54,7 @@ type Props = {
 
 const words = {
   pt: {
-    enlarge: 'Ampliar foto', closePhoto: 'Fechar foto', gallery: 'Fotos do dia',
+    gallery: 'Fotos do dia',
     stamped: 'Visita carimbada', shared: 'Visita concluída na viagem',
     next: 'Próxima parada', later: 'A seguir', visited: 'Já visitadas', mark: 'Carimbar visita',
     undo: 'Desfazer carimbo', enable: 'Ativar carimbos neste aparelho', finished: 'Dia concluído',
@@ -62,7 +63,7 @@ const words = {
     count: (n: number, total: number) => `Dia ${n} de ${total}`,
   },
   en: {
-    enlarge: 'Enlarge photo', closePhoto: 'Close photo', gallery: 'Day photos',
+    gallery: 'Day photos',
     stamped: 'Visit stamped', shared: 'Completed on the shared itinerary',
     next: 'Next stop', later: 'Coming up', visited: 'Already visited', mark: 'Stamp visit',
     undo: 'Undo stamp', enable: 'Enable stamps on this device', finished: 'Day complete',
@@ -71,7 +72,7 @@ const words = {
     count: (n: number, total: number) => `Day ${n} of ${total}`,
   },
   ja: {
-    enlarge: '写真を拡大', closePhoto: '写真を閉じる', gallery: '今日の写真',
+    gallery: '今日の写真',
     stamped: 'スタンプを押しました', shared: '共有旅程で訪問済み',
     next: '次の目的地', later: 'この後の予定', visited: '訪問済み', mark: 'スタンプを押す',
     undo: 'スタンプを取り消す', enable: 'この端末でスタンプを有効にする', finished: '本日の予定は終了しました',
@@ -107,7 +108,18 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
   useLayoutEffect(() => {
     if (confirmation) confirmationStatus.current?.focus();
   }, [confirmation]);
-  const gallery = day.extraPhotos?.filter(id => !day.stops.some(stop => stop.id === photoStops[id])) ?? [];
+  const mainPhoto = day.photo ?? city.photo;
+  const assignedPhotos = new Set([mainPhoto]);
+  const stopPhotos = new Map(day.stops.map(stop => {
+    const candidates = [stop.photo, ...(day.extraPhotos ?? []).filter(id => photoStops[id] === stop.id)];
+    const ids = candidates.filter((id): id is string => {
+      if (!id || assignedPhotos.has(id)) return false;
+      assignedPhotos.add(id);
+      return true;
+    });
+    return [stop.id, ids] as const;
+  }));
+  const gallery = [...new Set(day.extraPhotos)].filter(id => !assignedPhotos.has(id));
   const current = nextStop(day, visits);
   const pending = day.stops.filter(stop => !stop.optional && stop !== current && !visited(day.id, stop, visits));
   const stamped = day.stops.filter(stop => !stop.optional && visited(day.id, stop, visits));
@@ -127,6 +139,13 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
   const nextLink = <a className="day-next" href={nextDayHref}>
     {nextDay?.title ? translate(nextDay.title) : t.route} <span aria-hidden="true">→</span>
   </a>;
+
+  function stopPictures(stop: Stop) {
+    const ids = stopPhotos.get(stop.id);
+    return !!ids?.length && <div className="day-stop-photos">
+      {ids.map(id => <Photo key={id} id={id} translate={translate} />)}
+    </div>;
+  }
 
   function stopContent(stop: Stop) {
     const featured = stop === current;
@@ -168,8 +187,7 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
           {stop.source && <a href={stop.source}>{name} ↗</a>}
         </details>}
       </div>
-      {day.extraPhotos?.filter(id => photoStops[id] === stop.id).map(id =>
-        <Photo key={id} id={id} translate={translate} zoomLabels={copy} />)}
+      {!featured && stopPictures(stop)}
     </div>;
   }
 
@@ -195,7 +213,8 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
         <strong>{current ? copy.next : copy.finished}</strong>
         {current ? stopContent(current) : nextLink}
       </div>
-      <Photo id={day.photo ?? city.photo} eager translate={translate} zoomLabels={copy} />
+      <Photo id={mainPhoto} eager translate={translate} />
+      {current && stopPictures(current)}
     </section>
     {(pending.length > 0 || foods.length > 0) && <div className="day-columns">
       {pending.length > 0 && <section>
@@ -228,7 +247,7 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
     {gallery.length > 0 && <section>
       <h2>{copy.gallery}</h2>
       <div className="day-photo-gallery">
-        {gallery.map(id => <Photo key={id} id={id} translate={translate} zoomLabels={copy} />)}
+        {gallery.map(id => <Photo key={id} id={id} translate={translate} />)}
       </div>
     </section>}
     {stamped.length > 0 && <section className="day-visited">

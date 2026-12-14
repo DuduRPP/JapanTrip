@@ -1,7 +1,7 @@
 ﻿import { useState } from 'react';
 import trip from './data/trip.json';
 import photos from './data/photos.json';
-import { PhotoCredit } from './TripContent';
+import { PhotoCredit, ZoomImage } from './TripContent';
 import { Icon } from './Icons';
 import { labels } from './labels';
 import { href } from './routes';
@@ -15,10 +15,10 @@ function Destination({ city, food, lang, translate }) {
   const photo = photos[food ? dish?.photo : city.photo];
   const url = href(lang, food ? 'sabores' : 'cidade', city.id, dish?.id);
   return <li>
+    {photo && !failed
+      ? <ZoomImage src={photo.url} alt={translate(photo.alt)} translate={translate} onError={() => setFailed(true)} />
+      : <span className="directory-art">{food ? <Icon name="bowl" /> : <CitySeal id={city.id} />}</span>}
     <a href={url}>
-      {photo && !failed
-        ? <img src={photo.url} alt={translate(photo.alt)} loading="lazy" onError={() => setFailed(true)} />
-        : <span className="directory-art">{food ? <Icon name="bowl" /> : <CitySeal id={city.id} />}</span>}
       <h2>{translate(dish ? dish.name : city.name)}</h2>
       {dish && <span className="dish-city">{translate(city.name)}</span>}
     </a>

@@ -114,3 +114,25 @@ test('published visits show shared completion and advance the next stop', t => {
   const next = day.stops.find(stop => !stop.optional && !stop.done);
   assert.ok(html.includes('<h2>' + next.name.en + '</h2>'));
 });
+
+test('stop photo IDs render once per day and appear in the print preview', t => {
+  const originalPhotos = day.extraPhotos;
+  const [first, second] = day.stops;
+  const originals = [first.photo, second.photo];
+  const id = 'fixture-stop-photo';
+  photos[id] = { ...photos[day.photo], url: 'photos/fixture-stop.webp' };
+  t.after(() => {
+    day.extraPhotos = originalPhotos;
+    [first.photo, second.photo] = originals;
+    delete photos[id];
+  });
+  first.photo = id;
+  second.photo = day.photo;
+  day.extraPhotos = [...originalPhotos, id, day.photo];
+  const diary = render({ lang: 'en', kind: 'dia', id: day.id });
+  assert.match(diary, /class="day-stop-photos"[^]*?src="photos\/fixture-stop.webp"/);
+  for (const html of [diary, render({ lang: 'en', kind: 'pdf' })]) {
+    assert.equal(html.split('src="photos/fixture-stop.webp"').length - 1, 1);
+  }
+  assert.equal(diary.split('src="' + photos[day.photo].url + '"').length - 1, 1);
+});

@@ -106,7 +106,28 @@ p { line-height: 1.55; }
 .chapter { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; margin: 0 0 .55rem; color: var(--accent); font-weight: 600; }
 .spread { display: grid; gap: clamp(1.3rem, 4vw, 3rem); margin-block: 1.6rem 2.6rem; }
 .photo { margin: 0; min-width: 0; align-self: start; }
-.photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; background: #e0e5df; }
+.photo .photo-enlarge img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; background: #e0e5df; }
+.photo-enlarge { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.photo-enlarge:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.photo-dialog { margin: auto; padding: 0; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); }
+.photo-dialog::backdrop { background: rgb(20 16 12 / 82%); }
+.photo-dialog > div { padding: .65rem; }
+.photo-dialog .icon-link { display: flex; margin-inline-start: auto; margin-block-end: .45rem; }
+.photo-viewport { width: min(88vw, 75rem); height: 75dvh; overflow: auto; }
+.photo-magnifier { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.photo-magnifier[data-magnified="true"] { width: 200%; height: 200%; cursor: zoom-out; }
+.photo-magnifier:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+.photo-magnifier img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (width < 52rem) {
+  .photo-dialog { max-width: 100%; }
+  .photo-dialog > div { padding-inline: 0; }
+  .photo-dialog .icon-link { margin-inline-end: .65rem; }
+  .photo-viewport { width: calc(100vw - 4px); }
+}
+@media print {
+  .photo-dialog { display: none; }
+  .photo-enlarge { display: contents; }
+}
 .photo figcaption { margin-top: .3rem; font-size: .82rem; color: var(--muted); }
 .day-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.7rem, 2vw, 1.25rem); align-content: start; min-width: 0; }
 .day-gallery > .photo:first-child { grid-column: 1 / -1; }
@@ -181,7 +202,7 @@ p { line-height: 1.55; }
 .print-controls p { margin: 0; color: var(--muted); }
 .print-cover { text-align: center; }
 .print-cover > .photo { max-width: 40rem; margin-inline: auto; }
-.print-cover > .photo img { aspect-ratio: 2; }
+.print-cover > .photo .photo-enlarge img { aspect-ratio: 2; }
 .print-book .print-entry { margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
 .print-entry > .photo { max-width: 28rem; margin-bottom: 1rem; }
 .print-entry h3 { margin-top: 1rem; }
@@ -211,8 +232,8 @@ p { line-height: 1.55; }
   .print-book h3 { font-size: 16pt; }
   .print-book h1, .print-book h2, .print-book h3, .print-book h4, .print-book .chapter { break-after: avoid; }
   .print-book .photo, .print-book li { break-inside: avoid; }
-  .print-book .photo img { max-height: 53mm; aspect-ratio: 2; object-fit: cover; }
-  .print-book .print-cover .photo img { max-height: 74mm; aspect-ratio: 2; }
+  .print-book .photo-enlarge img { max-height: 53mm; aspect-ratio: 2; object-fit: cover; }
+  .print-book .print-cover .photo-enlarge img { max-height: 74mm; aspect-ratio: 2; }
   .print-book .print-entry { margin-top: 1.35rem; padding-top: .65rem; }
   .print-book .print-city-entry { border-top: 0; }
   .print-book .city-heading { break-inside: avoid; break-after: avoid; gap: 1rem; margin-bottom: .8rem; padding-bottom: .45rem; }
@@ -223,11 +244,13 @@ p { line-height: 1.55; }
   .print-book .day-food, .print-book .day-shops { margin-top: 1rem; }
   .print-book .day-gallery:has(.photo) { display: flex; gap: .55rem; align-items: flex-start; }
   .print-book .day-gallery .photo { flex: 1; }
-  .print-book .day-gallery .photo img { max-height: 43mm; }
+  .print-book .day-gallery:has(> .photo:nth-child(4)) { flex-wrap: wrap; }
+  .print-book .day-gallery:has(> .photo:nth-child(4)) > .photo { flex: 0 1 31%; }
+  .print-book .day-gallery .photo-enlarge img { max-height: 43mm; }
   .print-book .food-list { display: block; }
   .print-book .food-list > li:has(> .photo) { display: grid; grid-template-columns: minmax(0, 1fr) 34mm; gap: .65rem; }
   .print-book .food-list .photo { margin: 0; }
-  .print-book .food-list .photo img { max-height: 22mm; }
+  .print-book .food-list .photo-enlarge img { max-height: 22mm; }
   .print-book .food-sections { display: block; }
   .print-book .stop-details { grid-template-columns: 1.1rem 1.25rem minmax(0, 1fr); }
   .print-book .optional-stops .stop-details { grid-template-columns: 1.25rem minmax(0, 1fr); }

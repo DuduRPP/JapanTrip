@@ -3,30 +3,61 @@ import photos from './data/photos.json';
 import { labels } from './labels';
 import { Icon } from './Icons';
 
-/** @param {{ id?: string, translate: (text: Record<keyof typeof labels, string>) => string, eager?: boolean, zoomLabels?: { enlarge: string, closePhoto: string } }} props */
-export function Photo({ id, translate, eager = false, zoomLabels }) {
-  const photo = photos[id];
-  const [failed, setFailed] = useState(false);
-  const zoom = useRef(null);
-  const [zoomed, setZoomed] = useState(false);
+const enlargeLabel = { pt: 'Ampliar foto', en: 'Enlarge photo', ja: '写真を拡大' };
+const closeLabel = { pt: 'Fechar foto', en: 'Close photo', ja: '写真を閉じる' };
+
+const fitLabel = { pt: 'Ajustar foto à tela', en: 'Fit photo to screen', ja: '写真を画面に合わせる' };
+
+/** @param {{ src: string, alt: string, translate: (text: Record<keyof typeof labels, string>) => string, eager?: boolean, priority?: 'high', onError?: () => void }} props */
+export function ZoomImage({ src, alt, translate, eager = false, priority, onError }) {
+  const dialog = useRef(null);
+  const close = useRef(null);
   const trigger = useRef(null);
-  if (!photo || failed) return null;
-  const alt = translate(photo.alt);
-  const picture = <img src={photo.url} alt={alt} loading={eager ? 'eager' : 'lazy'}
-    onError={() => setFailed(true)} />;
+  const [open, setOpen] = useState(false);
+  const [magnified, setMagnified] = useState(false);
+  return <>
+    <button type="button" className="photo-enlarge" ref={trigger} aria-label={translate(enlargeLabel) + ' · ' + alt}
+      aria-haspopup="dialog" onClick={() => {
+        setOpen(true);
+        dialog.current.showModal();
+        close.current.focus();
+      }}>
+      <img src={src} alt={alt} loading={eager ? 'eager' : 'lazy'} fetchPriority={priority} onError={onError} />
+    </button>
+    <dialog className="photo-dialog" ref={dialog} aria-label={alt}
+      onClick={event => {
+        if (event.target === dialog.current) dialog.current.close();
+      }}
+      onClose={() => {
+        setOpen(false);
+        setMagnified(false);
+        trigger.current.focus();
+      }}>
+      <div>
+        <button type="button" className="icon-link" ref={close} aria-label={translate(closeLabel)}
+          onClick={() => dialog.current.close()}><Icon name="close" /></button>
+        {open && <div className="photo-viewport">
+          <button type="button" className="photo-magnifier" aria-label={translate(magnified ? fitLabel : enlargeLabel)}
+            data-magnified={magnified} onClick={event => {
+              if (magnified) event.currentTarget.parentElement.scrollTo(0, 0);
+              setMagnified(!magnified);
+            }}>
+            <img src={src} alt={alt} />
+          </button>
+        </div>}
+      </div>
+    </dialog>
+  </>;
+}
+
+/** @param {{ id?: string, translate: (text: Record<keyof typeof labels, string>) => string, eager?: boolean }} props */
+export function Photo({ id, translate, eager = false }) {
+  const photo = photos[id];
+  const [failed, setFailed] = useState(null);
+  if (!photo || failed === id) return null;
   return <figure className="photo">
-    {zoomLabels ? <>
-      <button type="button" className="photo-enlarge" ref={trigger} aria-label={zoomLabels.enlarge + ' · ' + alt}
-        onClick={() => { setZoomed(true); zoom.current.showModal(); }}>
-        {picture}<span className="photo-enlarge-label">{zoomLabels.enlarge} ↗</span>
-      </button>
-      <dialog className="photo-dialog" ref={zoom} aria-label={alt}
-        onClose={() => { setZoomed(false); trigger.current.focus(); }}>
-        <button type="button" className="icon-link" aria-label={zoomLabels.closePhoto} autoFocus
-          onClick={() => zoom.current.close()}><Icon name="close" /></button>
-        {zoomed && <img src={photo.url} alt={alt} />}
-      </dialog>
-    </> : picture}
+    <ZoomImage src={photo.url} alt={translate(photo.alt)} translate={translate} eager={eager}
+      onError={() => setFailed(id)} />
     <figcaption><PhotoCredit photo={photo} translate={translate} /></figcaption>
   </figure>;
 }
@@ -202,6 +233,7 @@ export function DayContent({ day, city, display, eager = false, foodHref, shopHr
   const dayPhotos = [...new Set([
     day.photo,
     ...(day.extraPhotos ?? []),
+    ...day.stops.map(stop => stop.photo),
     ...suggestions.map(food => food.photo),
   ].filter(Boolean))];
   return <div className="spread spread-side day-spread">
