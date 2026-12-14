@@ -18,16 +18,38 @@ svg { display: inline-block; }
 .primary-nav a:hover { text-decoration: underline; }
 .primary-nav [aria-current] { color: var(--primary); font-weight: 700; }
 .destination { font: 2rem/1.2 var(--display); }
-.page.cover { --gutter: clamp(1rem,3.5vw,3.25rem); padding: 0 var(--gutter) 2.5rem; }
-.winter, .today-post { margin-inline: calc(-1 * var(--gutter)); }
+.page.cover {
+  --gutter: clamp(1rem,3.5vw,3.25rem);
+  --hero-ratio: 3;
+  container-type: inline-size;
+  padding: 0 var(--gutter) 2.5rem;
+}
+.winter { margin-inline: calc(-1 * var(--gutter)); }
+.winter + :is(.cover-links, .today-post) {
+  position: relative;
+  margin-block-start: calc((100cqw + 2 * var(--gutter)) / var(--hero-ratio) * -.18);
+}
 .winter { position: relative; color: #522a22; }
-.winter > .photo-enlarge img { width: 100%; aspect-ratio: 3; object-fit: cover; object-position: 56% center; }
+.winter > .photo-enlarge img {
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--hero-ratio);
+  object-fit: cover;
+  object-position: 61% bottom;
+  mask-image: linear-gradient(#000 92%, transparent);
+}
 .winter > div { pointer-events: none; position: absolute; top: 21%; left: 5%; width: 55%; }
 .winter p, .today-post p:first-child { margin: 0; font-size: clamp(.78rem,1.3vw,1.05rem); text-transform: uppercase; }
 .winter h1 { font: 400 min(8vw,7.2rem)/1 var(--display); margin: .25rem 0 0; text-wrap: initial; }
 :lang(en) .winter h1 { font-size: min(6.4vw,5.75rem); }
 :lang(ja) .winter h1 { font-size: min(6vw,5.4rem); }
-.today-post { padding: 1.25rem var(--gutter); background: var(--primary); color: white; }
+.today-post {
+  padding: 1.25rem clamp(1rem, 3.5vw, 2.5rem);
+  background: var(--primary);
+  color: white;
+  border-radius: .6rem;
+}
+.winter + .today-post, .winter + .cover-links a { box-shadow: 0 4px 12px rgb(64 39 28 / 12%); }
 .today-post h2 { margin: .5rem 0; }
 .today-post a { display: inline-flex; align-items: center; min-height: 44px; padding: .5rem 1rem; text-decoration: none; font-weight: 700; color: inherit; }
 .today-post .cover-map { background: var(--paper); color: #742418; border-radius: 4px; margin-right: .5rem; }
@@ -62,8 +84,8 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
   .cover-links { gap: .5rem; }
   .cover-links a { padding: .7rem .55rem; font-size: clamp(1.3rem,5.8vw,2rem); }
   .cover-links small { font-size: clamp(.65rem,2.7vw,.8rem); }
-  .winter > .photo-enlarge img { aspect-ratio: 1.93; }
-  .winter > div { pointer-events: none; top: 12%; left: 4.2%; width: 50%; }
+  .page.cover { --hero-ratio: 1.8; }
+  .winter > div { top: 12%; left: 4.2%; width: 50%; }
   .winter h1 { font-size: 11.4vw; }
   :lang(en) .winter h1 { font-size: 9vw; }
   :lang(ja) .winter h1 { font-size: 7.5vw; }
