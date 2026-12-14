@@ -1,8 +1,9 @@
+import { FileDown } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Icon } from './Icons';
 import './styles/pwa.css';
 
-export function PwaControls({ t }) {
+export function PwaControls({ t, pdfHref }) {
   const [prompt, setPrompt] = useState(null);
   const [offline, setOffline] = useState(false);
   const [help, setHelp] = useState(false);
@@ -66,6 +67,7 @@ export function PwaControls({ t }) {
     <div className="pwa-controls">
       {!installed && <button type="button" className="utility-button" onClick={install}
         aria-expanded={help} aria-controls="install-help"><Icon name="download" /> {t.install}</button>}
+      {pdfHref && <a className="utility-button footer-pdf" href={pdfHref}><FileDown aria-hidden="true" /> {t.pdf}</a>}
       {offline && <span className="offline-status" role="status"><Icon name="check" /> {t.offline}</span>}
     </div>
     {help && <p className="install-help" id="install-help">{t.installHelp} {t.offlineHelp}</p>}

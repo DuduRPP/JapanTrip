@@ -1,4 +1,4 @@
-﻿import { test, expect } from '@playwright/test'
+import { test, expect } from '@playwright/test'
 import { labels } from '../../src/labels.js'
 
 for (const width of [390, 1440]) {
@@ -18,8 +18,14 @@ for (const width of [390, 1440]) {
           const hero = await art.boundingBox()
           const overlay = await panel.boundingBox()
           const overlap = (hero.y + hero.height - overlay.y) / hero.height
-          expect(overlap).toBeGreaterThanOrEqual(.16)
-          expect(overlap).toBeLessThanOrEqual(.20)
+          expect(overlap).toBeGreaterThanOrEqual(.10)
+          expect(overlap).toBeLessThanOrEqual(.12)
+          const formerHeight = hero.width / (width === 390 ? 1.8 : 3)
+          expect(hero.height / formerHeight).toBeGreaterThanOrEqual(1.08)
+          expect(hero.height / formerHeight).toBeLessThanOrEqual(1.12)
+          const cards = await page.locator('.cover-links').boundingBox()
+          const stamps = await page.locator('.seals').boundingBox()
+          expect(stamps.y - (cards.y + cards.height)).toBeGreaterThanOrEqual(width === 390 ? 85 : 110)
           expect(overlay.x).toBeGreaterThan(hero.x)
           const titleBox = await title.boundingBox()
           expect(titleBox.y + titleBox.height).toBeLessThan(overlay.y)

@@ -10,7 +10,7 @@
   gap: 1.25rem;
 }
 
-.pwa-controls button {
+.pwa-controls :is(button, .footer-pdf) {
   min-height: 44px;
   text-decoration: underline;
   text-underline-offset: .25em;
@@ -30,4 +30,14 @@
 .install-help {
   max-width: 65ch;
   margin-block: .6rem;
+}
+
+.pwa-controls .footer-pdf {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .pwa-controls .footer-pdf {
+    display: inline-flex;
+  }
 }

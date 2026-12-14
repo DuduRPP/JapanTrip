@@ -225,7 +225,7 @@ export default function Journal({ route }) {
           <a key={url} href={url} aria-current={active ? 'location' : undefined}><Icon name={icon} />{label}</a>)}
       </nav>
       {home && <CoverCredit lang={lang} />}
-      <PwaControls t={t} />
+      <PwaControls t={t} pdfHref={printable ? undefined : href(lang, 'pdf')} />
     </footer>
   </div>;
 }

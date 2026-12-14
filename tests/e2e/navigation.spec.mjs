@@ -1,3 +1,4 @@
+import { labels } from '../../src/labels.js'
 import { test, expect } from '@playwright/test'
 import trip from '../../src/data/trip.json' with { type: 'json' }
 import photos from '../../src/data/photos.json' with { type: 'json' }
@@ -121,11 +122,11 @@ test('winter cover, linked seals and destination directories', async ({ page }) 
   await expect(cards).toHaveCount(3)
   await expect(cards.first()).toHaveCSS('background-color', 'rgb(175, 57, 41)')
   await expect(cards.first()).toHaveAttribute('href', '#/pt/dia/' + trip.journey[0].id)
-  for (const control of [page.locator('.timeline-toggle'), page.locator('.header-pdf')]) {
-    await expect(control).toBeVisible()
-    await expect(control).toHaveText('')
-    await expect(control).toHaveAccessibleName(await control.getAttribute('title'))
-  }
+  const menu = page.locator('.timeline-toggle')
+  await expect(menu).toBeVisible()
+  await expect(menu).toHaveText('')
+  await expect(menu).toHaveAccessibleName(await menu.getAttribute('title'))
+  await expect(page.locator('.footer-pdf')).toHaveText(labels.pt.pdf)
   const seals = main.locator('a[href*="/cidade/"]')
   await expect(seals).toHaveCount(18)
   for (const [i, city] of trip.cities.entries()) {
@@ -174,3 +175,28 @@ test('the food directory preserves all approved featured dishes', async ({ page 
     if (photos[food.photo]?.illustration) await expect(link.locator('..').locator('small')).toHaveText('Ilustração')
   }
 })
+
+for (const lang of ['pt', 'ja', 'en']) {
+  test('PDF navigation follows the viewport and remains available after installation in ' + lang, async ({ page }) => {
+    const copy = labels[lang]
+    await page.setViewportSize({ width: 1440, height: 900 })
+    await page.goto('./#/' + lang + '/dia/asakusa')
+    const header = page.locator('header').getByRole('link', { name: copy.pdf, exact: true })
+    const footer = page.locator('footer').getByRole('link', { name: copy.pdf, exact: true })
+    await expect(header).toBeVisible()
+    await expect(footer).toHaveCount(0)
+    await page.setViewportSize({ width: 390, height: 844 })
+    await expect(header).toHaveCount(0)
+    const install = page.getByRole('button', { name: copy.install, exact: true })
+    await expect(install).toBeVisible()
+    await expect(footer).toBeVisible()
+    await expect(footer).toHaveAttribute('href', '#/' + lang + '/pdf')
+    await page.evaluate(() => window.dispatchEvent(new Event('appinstalled')))
+    await expect(install).toHaveCount(0)
+    await footer.focus()
+    await expect(footer).toBeInViewport()
+    await footer.press('Enter')
+    await expect(page).toHaveURL(new RegExp('/' + lang + '/pdf$'))
+    await expect(footer).toHaveCount(0)
+  })
+}
