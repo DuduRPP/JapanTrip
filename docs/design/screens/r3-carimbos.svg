@@ -11,11 +11,11 @@
   </symbol>
   <symbol id="osaka" viewBox="0 0 64 64">
     <title>Osaka · Castelo de Osaka</title>
-    <g fill="none" stroke="#983f35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#285d8a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="32" cy="32" r="30"/>
       <circle cx="32" cy="32" r="26.5" stroke-width="1.2"/>
       <path d="M17 23Q25 22 32 14Q39 22 47 23ZM22 24V29L14 34H50L42 29V24M20 34V39L14 44H50L44 39V34M19 44L18 49H46L45 44M27 28V29M32 28V29M37 28V29M24 44L32 37L40 44"/>
-      <path d="M22 21H42L46 23H18ZM17 32H47L49 34H15Z" fill="#983f35" stroke="none"/>
+      <path d="M22 21H42L46 23H18ZM17 32H47L49 34H15Z" fill="#285d8a" stroke="none"/>
     </g>
   </symbol>
   <symbol id="kamakura" viewBox="0 0 64 64">

@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test'
 import trip from '../../src/data/trip.json' with { type: 'json' }
+import photos from '../../src/data/photos.json' with { type: 'json' }
 
 for (const date of ['2027-01-07', '2027-02-10']) {
   test('the cover opens the index on ' + date, async ({ page }) => {
@@ -81,14 +82,24 @@ test('route controls and the map remain reachable at 320 CSS pixels', async ({ p
   await page.goto('./')
   await page.locator('main a[href="#/pt/dia/asakusa"]').tap()
   const links = page.locator('.primary-nav a')
-  await expect(links).toHaveText(['Hoje', 'Roteiro', 'Cidades', 'Comidas'])
+  await expect(links).toHaveText(['Hoje', 'Roteiro', 'Cidades'])
   await expect(links.first()).toHaveAttribute('aria-current', 'location')
   const trigger = page.locator('button[aria-controls="timeline-panel"]')
   await trigger.tap()
   const panel = page.getByRole('dialog')
   const current = panel.locator('.rail-step[aria-current="page"]')
   await expect(current).toContainText('Ueno e Asakusa')
+  await expect(current.locator('.rail-date')).toContainText(/9 de jan\.\s*· Dia 2/)
   await expect(current).toBeInViewport()
+  const groups = panel.locator('.timeline-city details')
+  const total = await groups.count()
+  await expect(panel.locator('.timeline-city details[open]')).toHaveCount(total)
+  await panel.getByRole('button', { name: 'Recolher tudo' }).tap()
+  await expect(panel.locator('.timeline-city details[open]')).toHaveCount(0)
+  await groups.first().locator('summary').press('Enter')
+  await expect(panel.locator('.timeline-city details[open]')).toHaveCount(1)
+  await panel.getByRole('button', { name: 'Expandir tudo' }).tap()
+  await expect(panel.locator('.timeline-city details[open]')).toHaveCount(total)
   await panel.getByRole('button', { name: 'Fechar roteiro' }).tap()
   await expect(panel).toBeHidden()
   const map = page.getByRole('link', { name: /Abrir mapa.*Parque de Ueno/ })
@@ -126,11 +137,13 @@ test('winter cover, linked seals and destination directories', async ({ page }) 
   await page.goBack()
   await cards.last().click()
   for (const city of trip.cities) {
-    const food = city.foods.find(item => item.photo) ?? city.foods[0]
+    const food = city.foods.find(item => photos[item.photo] && !photos[item.photo].illustration)
+      ?? city.foods.find(item => photos[item.photo]?.illustration) ?? city.foods[0]
     const link = main.locator('a[href="#/pt/sabores/' + city.id + '?prato=' + food.id + '"]')
     await expect(link).toContainText(food.name.pt)
     await expect(link).toContainText(city.name.pt)
     await expect(link.locator(food.photo ? 'img' : 'svg')).toHaveCount(1)
+    if (photos[food.photo]?.illustration) await expect(link.locator('..').locator('small')).toHaveText('Ilustração')
   }
   await main.locator('a[href*="?prato="]').first().click()
   await expect(main.locator('.linked-entry')).toBeFocused()

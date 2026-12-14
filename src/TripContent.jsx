@@ -1,18 +1,41 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import photos from './data/photos.json';
+import { labels } from './labels';
 import { Icon } from './Icons';
 
-export function Photo({ id, translate, eager = false }) {
+/** @param {{ id?: string, translate: (text: Record<keyof typeof labels, string>) => string, eager?: boolean, zoomLabels?: { enlarge: string, closePhoto: string } }} props */
+export function Photo({ id, translate, eager = false, zoomLabels }) {
   const photo = photos[id];
   const [failed, setFailed] = useState(false);
+  const zoom = useRef(null);
+  const [zoomed, setZoomed] = useState(false);
+  const trigger = useRef(null);
   if (!photo || failed) return null;
+  const alt = translate(photo.alt);
+  const picture = <img src={photo.url} alt={alt} loading={eager ? 'eager' : 'lazy'}
+    onError={() => setFailed(true)} />;
   return <figure className="photo">
-    <img src={photo.url} alt={translate(photo.alt)} loading={eager ? 'eager' : 'lazy'}
-      onError={() => setFailed(true)} />
-    <figcaption>
-      <a href={photo.source}>{photo.author}</a> · <a href={photo.licenseUrl}>{photo.license}</a>
-    </figcaption>
+    {zoomLabels ? <>
+      <button type="button" className="photo-enlarge" ref={trigger} aria-label={zoomLabels.enlarge + ' · ' + alt}
+        onClick={() => { setZoomed(true); zoom.current.showModal(); }}>
+        {picture}<span className="photo-enlarge-label">{zoomLabels.enlarge} ↗</span>
+      </button>
+      <dialog className="photo-dialog" ref={zoom} aria-label={alt}
+        onClose={() => { setZoomed(false); trigger.current.focus(); }}>
+        <button type="button" className="icon-link" aria-label={zoomLabels.closePhoto} autoFocus
+          onClick={() => zoom.current.close()}><Icon name="close" /></button>
+        {zoomed && <img src={photo.url} alt={alt} />}
+      </dialog>
+    </> : picture}
+    <figcaption><PhotoCredit photo={photo} translate={translate} /></figcaption>
   </figure>;
+}
+
+const illustrationLabels = Object.fromEntries(Object.entries(labels).map(([lang, copy]) => [lang, copy.illustration]));
+
+export function PhotoCredit({ photo, translate }) {
+  if (photo.illustration) return translate(illustrationLabels);
+  return <><a href={photo.source}>{photo.author}</a> · <a href={photo.licenseUrl}>{photo.license}</a></>;
 }
 
 export function Status({ done, complete, pending }) {

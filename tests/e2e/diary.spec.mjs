@@ -83,6 +83,7 @@ test('the last day has a working exit after the final stamp', async ({ page }) =
   await page.getByRole('button', { name: /Ativar carimbos/ }).click()
   for (const stop of trip.journey.at(-1).stops) {
     await page.getByRole('button', { name: 'Carimbar visita · ' + stop.name.pt }).click()
+    await expect(page.locator('.day-confirmation')).toHaveText('Visita carimbada · ' + stop.name.pt)
   }
   await expect(page.getByText('Dia concluído')).toBeVisible()
   await page.locator('.day-feature .day-next').click()

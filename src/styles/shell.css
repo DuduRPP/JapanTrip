@@ -14,6 +14,7 @@ svg { display: inline-block; }
 .cover-credit { max-width: 44ch; }
 .primary-nav { display: flex; gap: 1.5rem; }
 .primary-nav a { display: grid; place-items: center; color: var(--ink); text-decoration: none; min-width: 44px; min-height: 44px; }
+.primary-nav a svg { width: 1.15rem; height: 1.15rem; }
 .primary-nav a:hover { text-decoration: underline; }
 .primary-nav [aria-current] { color: var(--primary); font-weight: 700; }
 .destination { font: 2rem/1.2 var(--display); }
@@ -99,5 +100,18 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
 .timeline-steps [aria-current] { text-decoration: underline; font-weight: bold; }
 .city-seal { border: none; background: none; }
 .city-seal svg { width: 4em; height: 4em; }
-.index-link { padding: .8rem 1rem; }
 .page > .timeline-steps { max-width: 48rem; margin: auto; padding: 0; overflow: visible; }
+
+.timeline-panel .timeline-city { border-bottom: 0; padding-bottom: .35rem; }
+.timeline-panel .rail-groups > li + li { border-top: 1px solid var(--rule); }
+.timeline-panel .timeline-transfer { border-block-end: 0; margin: 0; }
+.timeline-panel .timeline-transfer:first-child { border-block-start: 0; }
+.timeline-panel .timeline-city summary { gap: .55rem; padding-block: .35rem; font-size: 1.2rem; }
+.timeline-panel .rail-seal { width: 2.5rem; height: 2.5rem; }
+.timeline-panel .rail-day-trip .rail-seal { width: 2rem; height: 2rem; }
+.timeline-panel .timeline-city summary small { margin-top: .1rem; color: var(--muted); font-size: .76rem; }
+.timeline-panel .rail-city-tools:not(.rail-city-tools-compact) :is(.rail-city-link,.rail-shortcut) { font-size: .8rem; }
+.timeline-panel .rail-city-tools:not(.rail-city-tools-compact) .rail-shortcut svg { display: none; }
+.timeline-panel .rail-date time { color: var(--ink); font-weight: 700; }
+.timeline-panel .rail-date > span { font-weight: 400; }
+.timeline-disclosures { min-height: 44px; padding-inline: .35rem; color: var(--accent); cursor: pointer; font-size: .82rem; font-weight: 700; }

@@ -1,6 +1,7 @@
 ﻿import { useState } from 'react';
 import trip from './data/trip.json';
 import photos from './data/photos.json';
+import { PhotoCredit } from './TripContent';
 import { Icon } from './Icons';
 import { labels } from './labels';
 import { href } from './routes';
@@ -8,7 +9,8 @@ import CitySeal from './CitySeal';
 
 function Destination({ city, food, lang, translate }) {
   const [failed, setFailed] = useState(false);
-  const dish = food && (city.foods.find(item => item.photo) ?? city.foods[0]);
+  const dish = food && (city.foods.find(item => photos[item.photo] && !photos[item.photo].illustration)
+    ?? city.foods.find(item => photos[item.photo]?.illustration) ?? city.foods[0]);
   const photo = photos[food ? dish?.photo : city.photo];
   const url = href(lang, food ? 'sabores' : 'cidade', city.id, dish?.id);
   return <li>
@@ -20,7 +22,7 @@ function Destination({ city, food, lang, translate }) {
       {dish && <span className="dish-city">{translate(city.name)}</span>}
     </a>
     {photo && !failed && <small>
-      <a href={photo.source}>{photo.author}</a> · <a href={photo.licenseUrl}>{photo.license}</a>
+      <PhotoCredit photo={photo} translate={translate} />
     </small>}
   </li>;
 }

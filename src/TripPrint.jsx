@@ -1,3 +1,4 @@
+import { cityAccent } from './cityAccent';
 import { useRef } from 'react';
 import { Icon } from './Icons';
 import { CityHeading, DayHeading } from './CityHeading';
@@ -35,7 +36,7 @@ export function TripPrint({ trip, coverPhoto, cities, display, title, dayText, d
             <TransportList step={step} display={display} />
           </section>;
           const city = cities[step.city];
-          return <section className="print-entry print-city-entry" key={step.id} style={{ '--accent': city.accent }}>
+          return <section className="print-entry print-city-entry" key={step.id} style={{ '--accent': cityAccent(city) }}>
             <DayHeading city={city} cityName={translate(city.name)} title={title(step)}
               day={dayText(step.number)} date={step.date} formattedDate={date(step.date)} level="h2" />
             <DayContent day={step} city={city} display={{ ...display, t: cityLabels(lang, city) }} eager />
@@ -47,7 +48,7 @@ export function TripPrint({ trip, coverPhoto, cities, display, title, dayText, d
           const name = translate(city.name);
           const local = cityLabels(lang, city);
           const cityDisplay = { ...display, t: local };
-          return <section className="print-entry print-city-entry" key={city.id} style={{ '--accent': city.accent }}>
+          return <section className="print-entry print-city-entry" key={city.id} style={{ '--accent': cityAccent(city) }}>
             <CityHeading city={city} title={name} level="h2" />
             {city.description && <p>{translate(city.description)}</p>}
             <Photo id={city.photo} translate={translate} eager />

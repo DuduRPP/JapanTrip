@@ -1,20 +1,21 @@
 import { expect, test } from '@playwright/test'
 import trip from '../../src/data/trip.json' with { type: 'json' }
+import photos from '../../src/data/photos.json' with { type: 'json' }
 import { labels } from '../../src/labels.js'
 
 test.use({ serviceWorkers: 'allow' })
 
-test('the complete journal prints in every language after an offline reload', async ({ page, context }, testInfo) => {
-  test.setTimeout(240000)
-  const worker = await page.request.get('sw.js')
-  expect(worker.status()).toBe(200)
-  await page.goto('./')
-  await expect(page.locator('link[rel="manifest"]')).toHaveAttribute('href', /manifest\.webmanifest$/)
-  await expect(page.locator('.offline-status')).toBeVisible({ timeout: 20000 })
-  await context.setOffline(true)
-  await page.reload()
-  await page.locator('main img[src$="miyajima-winter.webp"]').evaluate(image => image.decode())
-  for (const language of ['pt', 'en', 'ja']) {
+for (const language of ['pt', 'en', 'ja']) {
+  test('the complete journal prints offline in ' + language, async ({ page, context }, testInfo) => {
+    test.setTimeout(180000)
+    const worker = await page.request.get('sw.js')
+    expect(worker.status()).toBe(200)
+    await page.goto('./')
+    await expect(page.locator('link[rel="manifest"]')).toHaveAttribute('href', /manifest\.webmanifest$/)
+    await expect(page.locator('.offline-status')).toBeVisible({ timeout: 20000 })
+    await context.setOffline(true)
+    await page.reload()
+    await page.locator('main img[src$="miyajima-winter.webp"]').evaluate(image => image.decode())
     await page.goto('./#/' + language + '/pdf')
     const response = await page.reload()
     expect(response.fromServiceWorker()).toBe(true)
@@ -22,11 +23,18 @@ test('the complete journal prints in every language after an offline reload', as
     await expect(page.locator('.print-itinerary .print-city-entry')).toHaveCount(33)
     await expect(page.locator('.print-itinerary .print-entry')).toHaveCount(trip.journey.length)
     await expect(page.locator('.print-city-guide .print-entry')).toHaveCount(trip.cities.length)
+    for (const [index, city] of trip.cities.entries()) {
+      const section = page.locator('.print-city-guide .print-entry').nth(index)
+      const dishes = city.foods.filter(food => photos[food.photo])
+      await expect(section.locator('.food-list img')).toHaveCount(dishes.length)
+      await expect(section.locator('.food-list figcaption').filter({ hasText: labels[language].illustration }))
+        .toHaveCount(dishes.filter(food => photos[food.photo].illustration).length)
+    }
     await page.locator('.print-book img').evaluateAll(images => Promise.all(images.map(image => image.decode())))
     const pdf = await page.pdf({ preferCSSPageSize: true, path: testInfo.outputPath(language + '.pdf') })
     expect(pdf.subarray(0, 5).toString()).toBe('%PDF-')
-  }
-})
+  })
+}
 
 test('activation replaces only this diary cache and reports incomplete storage', async ({ page, baseURL }) => {
   const prior = 'japantrip-' + baseURL + '-v1'

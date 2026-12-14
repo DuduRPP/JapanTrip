@@ -7,7 +7,7 @@
 .day-meta { color: var(--muted); font-size: .93rem; }
 .diary-day > :is(section,.day-columns,.day-next) { border-top: 1px solid var(--rule); padding-block: 1.6rem; }
 .day-feature, .day-columns, .day-food-grid { display: grid; gap: 1.5rem; }
-.day-feature .photo img { aspect-ratio: 2.1; }
+
 .day-feature strong { color: var(--accent); font-size: 1.15rem; }
 .day-feature h2 { font-size: clamp(2.6rem, 5vw, 4.3rem); margin-block: .4rem; }
 .day-feature > div:only-child { grid-column: 1 / -1; }
@@ -26,22 +26,44 @@
 .day-food-grid h3 { margin-top: 1rem; }
 .day-food-grid h3 a, .day-next { color: var(--ink); }
 .day-more a { display: inline-block; margin-right: 1rem; }
-.day-visited .photo { max-width: 16rem; margin-bottom: 1rem; }
+
 .day-visited .day-stop + .day-stop { margin-top: 1.5rem; }
 .day-next { display: flex; justify-content: space-between; gap: 1rem; font: 1.6rem/1.2 var(--display); }
 @media (min-width: 52rem) {
-  .day-feature { grid-template-columns: 44% 1fr; gap: 2rem; }
+  .day-feature { grid-template-columns: minmax(0, 36%) minmax(0, 1fr); gap: 2rem; }
+  .day-feature > .photo { order: -1; }
   .day-columns { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 2rem; }
   .day-columns > section + section { border-left: 1px solid var(--rule); padding-left: 2rem; }
   .day-columns > section:only-child { grid-column: 1 / -1; }
-  .day-visited { display: grid; grid-template-columns: 19% 1fr; column-gap: 2rem; }
-  .day-visited h2 { grid-column: 1 / -1; }
-  .day-visited .photo img { aspect-ratio: 1.7; }
 }
 @media (width < 52rem) {
-  .day-feature .photo { order: 1; }
   .day-feature .day-stop { display: flex; flex-direction: column; }
   .day-feature .day-stop > p:not(.day-meta) { order: 1; }
   .day-feature .day-actions { justify-content: center; }
+  .day-feature .day-stop > .photo { order: 2; }
   .day-feature .day-map { width: 100%; text-align: center; }
+}
+
+.diary-day :is(.day-feature,.day-stop,.day-photo-gallery) .photo img { aspect-ratio: auto; object-fit: contain; }
+.day-feature > .photo { min-width: 0; }
+.day-stop { min-width: 0; flex: 1; }
+.day-stop > .photo { margin-block-start: .85rem; max-width: 36rem; }
+.day-photo-gallery { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.photo-enlarge { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.photo-enlarge-label { display: block; text-align: end; color: var(--accent); font-size: .8rem; margin-block-start: .35rem; }
+.photo-dialog { margin: auto; padding: .65rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); }
+.photo-dialog::backdrop { background: rgb(20 16 12 / 82%); }
+.photo-dialog .icon-link { display: flex; margin-inline-start: auto; margin-block-end: .45rem; }
+.diary-day .photo-dialog img { width: auto; max-width: min(85vw, 75rem); max-height: 75dvh; }
+.day-stop-complete, .day-confirmation:not(:empty) { background: #f5e9d9; border: 1px solid #dbc3a8; border-radius: .35rem; padding: .85rem; }
+.day-impression, .day-confirmation:not(:empty) { display: flex; align-items: center; gap: .55rem; color: var(--accent); font-size: .88rem; font-weight: 700; }
+.day-impression svg, .day-confirmation svg { flex: none; width: 1rem; height: 1rem; }
+.day-impression svg:first-child { width: 3.5rem; height: 3.5rem; transform: rotate(-8deg); }
+.day-confirmation svg:first-child { width: 2.5rem; height: 2.5rem; }
+.day-confirmation:not(:empty) { margin-block: .5rem 1rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .day-confirmation:not(:empty) > svg:first-child { animation: stamp-impression 220ms ease-out; }
+}
+@keyframes stamp-impression {
+  from { transform: scale(1.2) rotate(-10deg); opacity: .45; }
 }

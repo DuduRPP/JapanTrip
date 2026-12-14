@@ -15,6 +15,7 @@ import { LanguagePicker } from './LanguagePicker';
 import { CityHeading } from './CityHeading';
 import { TripPrint } from './TripPrint';
 import { PwaControls } from './pwa';
+import { cityAccent } from './cityAccent';
 import './style.css';
 import './styles/shell.css';
 
@@ -138,13 +139,12 @@ export default function Journal({ route }) {
   };
 
   const sections = [
-    { label: t.today, url: today ? stepHref(today) : href(lang), active: home || (today && step === today) },
-    { label: t.route, url: timeline.indexHref, active: index || (step && step !== today) },
-    { label: t.cityIndex, url: href(lang, 'cidades'), active: kind === 'cidades' || (cityPage && kind !== 'sabores') },
-    { label: t.foodIndex, url: href(lang, 'sabores'), active: kind === 'sabores' },
+    { label: t.today, icon: 'sun', url: today ? stepHref(today) : href(lang), active: home || (today && step === today) },
+    { label: t.route, icon: 'book', url: timeline.indexHref, active: index || (step && step !== today) },
+    { label: t.cityIndex, icon: 'castle', url: href(lang, 'cidades'), active: directory || cityPage },
   ];
 
-  return <div className="site" style={{ '--accent': city?.accent }}>
+  return <div className="site" style={{ '--accent': city && cityAccent(city) }}>
     <a className="skip" href="#content" onClick={event => { event.preventDefault(); main.current?.focus(); }}>{t.skip}</a>
     <header className="site-header" ref={header} tabIndex={-1}>
       <Timeline dialog={dialog} {...timeline} />
@@ -182,8 +182,8 @@ export default function Journal({ route }) {
         </section>
       </div>}
       {kind === 'hoteis' && city && <HotelList city={city} display={display} />}
-      {step?.type === 'day' && <DiaryDay cityHref={cityHref('cidade', city.id)}
-        lastDay={!nextDay} nextDayHref={nextDay ? stepHref(nextDay) : href(lang, 'roteiro')} day={step} city={city} display={display}
+      {step?.type === 'day' && <DiaryDay key={step.id} cityHref={cityHref('cidade', city.id)}
+        nextDayHref={nextDay ? stepHref(nextDay) : href(lang, 'roteiro')} day={step} city={city} display={display}
         foodHref={food => href(lang, 'sabores', city.id, food.id)}
         shopHref={shop => href(lang, 'compras', city.id, shop.id)} />}
       {step?.type === 'transfer' && <section>
@@ -221,8 +221,8 @@ export default function Journal({ route }) {
     <BackToTop header={header} label={t.backToTop} />
     <footer className="site-footer wrap">
       <nav className="primary-nav" aria-label={t.title}>
-        {sections.map(({ label, url, active }) =>
-          <a key={url} href={url} aria-current={active ? 'location' : undefined}>{label}</a>)}
+        {sections.map(({ label, icon, url, active }) =>
+          <a key={url} href={url} aria-current={active ? 'location' : undefined}><Icon name={icon} />{label}</a>)}
       </nav>
       {home && <CoverCredit lang={lang} />}
       <PwaControls t={t} />

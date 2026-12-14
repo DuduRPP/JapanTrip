@@ -58,7 +58,8 @@ test('the day shows published tasting status for illustrated and text-only dishe
   });
   city.foods = [true, false].flatMap(illustrated =>
     [true, false].map(done => ({
-      ...originalFoods.find(food => Boolean(food.photo) === illustrated),
+      ...originalFoods[0],
+      photo: illustrated ? city.photo : undefined,
       id: `${illustrated ? 'card' : 'text'}-${done}`,
       done,
     }))
@@ -73,4 +74,43 @@ test('the day shows published tasting status for illustrated and text-only dishe
     assert.ok(link.includes(`class="sr-only">${food.done ? 'Tasted' : 'To try'}</span>`), food.id);
     assert.equal(link.includes('status-done'), food.done);
   }
+});
+
+test('illustrations have localized captions and real photographs lead the food directory', t => {
+  const originalFoods = city.foods;
+  const art = { illustration: true, url: 'photos/test-illustration.webp', alt: { pt: 'Desenho', en: 'Drawing', ja: '絵' } };
+  photos['test-illustration'] = art;
+  const dish = { ...originalFoods[0], photo: 'test-illustration' };
+  const realDish = { ...originalFoods[1], photo: city.photo };
+  t.after(() => {
+    city.foods = originalFoods;
+    delete photos['test-illustration'];
+  });
+  city.foods = [dish, realDish];
+  const directory = lang => render({ lang, kind: 'sabores' });
+  assert.ok(directory('en').includes('?prato=' + realDish.id));
+  assert.ok(!directory('en').includes(art.url));
+  city.foods = [dish];
+  for (const [lang, caption] of Object.entries({ pt: 'Ilustração', en: 'Illustration', ja: 'イラスト' })) {
+    assert.ok(directory(lang).includes('<small>' + caption + '</small>'));
+    const detail = render({ lang, kind: 'sabores', id: city.id });
+    assert.ok(detail.includes(art.url));
+    assert.ok(detail.includes('<figcaption>' + caption + '</figcaption>'));
+    const print = render({ lang, kind: 'pdf' });
+    assert.ok(print.includes('<figcaption>' + caption + '</figcaption>'));
+  }
+});
+
+test('published visits show shared completion and advance the next stop', t => {
+  const first = day.stops.find(stop => !stop.optional && !stop.done);
+  const originalDone = first.done;
+  t.after(() => { first.done = originalDone; });
+  first.done = true;
+  const html = render({ lang: 'en', kind: 'dia', id: day.id });
+  const complete = html.split('class="day-visited"')[1];
+  assert.ok(complete.includes(first.name.en));
+  assert.ok(complete.includes('Completed on the shared itinerary'));
+  assert.ok(!complete.includes('Undo stamp'));
+  const next = day.stops.find(stop => !stop.optional && !stop.done);
+  assert.ok(html.includes('<h2>' + next.name.en + '</h2>'));
 });

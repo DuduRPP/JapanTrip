@@ -1,7 +1,8 @@
+import { cityAccent } from './cityAccent';
 import CitySeal from './CitySeal';
 
 export function CityHeading({ city, title, level: Heading = 'h1', children }) {
-  return <header className="city-heading" style={{ '--accent': city.accent }}>
+  return <header className="city-heading" style={{ '--accent': cityAccent(city) }}>
     <div className="city-heading-copy">
       <Heading>{title}</Heading>
       {children}

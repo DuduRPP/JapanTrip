@@ -1,8 +1,10 @@
+import { useLayoutEffect, useRef, useState } from 'react';
 import trip from './data/trip.json';
 import { labels, languages } from './labels';
 import { Photo, Status } from './TripContent';
 import { localDateKey } from './Timeline';
 import CitySeal from './CitySeal';
+import { Icon } from './Icons';
 import { nextStop, saveVisits, toggleVisit, useVisits, visited } from './visits';
 import './styles/day.css';
 
@@ -51,6 +53,8 @@ type Props = {
 
 const words = {
   pt: {
+    enlarge: 'Ampliar foto', closePhoto: 'Fechar foto', gallery: 'Fotos do dia',
+    stamped: 'Visita carimbada', shared: 'Visita concluída na viagem',
     next: 'Próxima parada', later: 'A seguir', visited: 'Já visitadas', mark: 'Carimbar visita',
     undo: 'Desfazer carimbo', enable: 'Ativar carimbos neste aparelho', finished: 'Dia concluído',
     error: 'Não foi possível salvar os carimbos. As alterações podem se perder ao sair.',
@@ -58,6 +62,8 @@ const words = {
     count: (n: number, total: number) => `Dia ${n} de ${total}`,
   },
   en: {
+    enlarge: 'Enlarge photo', closePhoto: 'Close photo', gallery: 'Day photos',
+    stamped: 'Visit stamped', shared: 'Completed on the shared itinerary',
     next: 'Next stop', later: 'Coming up', visited: 'Already visited', mark: 'Stamp visit',
     undo: 'Undo stamp', enable: 'Enable stamps on this device', finished: 'Day complete',
     error: 'Stamps could not be saved. Changes may be lost when you leave.',
@@ -65,6 +71,8 @@ const words = {
     count: (n: number, total: number) => `Day ${n} of ${total}`,
   },
   ja: {
+    enlarge: '写真を拡大', closePhoto: '写真を閉じる', gallery: '今日の写真',
+    stamped: 'スタンプを押しました', shared: '共有旅程で訪問済み',
     next: '次の目的地', later: 'この後の予定', visited: '訪問済み', mark: 'スタンプを押す',
     undo: 'スタンプを取り消す', enable: 'この端末でスタンプを有効にする', finished: '本日の予定は終了しました',
     error: 'スタンプを保存できませんでした。ページを閉じると変更が失われる可能性があります。',
@@ -75,10 +83,31 @@ const words = {
 
 const days = trip.journey.filter(step => step.type === 'day');
 
+const photoStops: Readonly<Record<string, string>> = {
+  'ueno-toshogu': 'ueno-park',
+  'enoden-kamakura': 'kamakurakokomae',
+  'enoshima-fuji': 'enoshima',
+  'shinjuku-gyoen': 'shinjuku-gyoen',
+  'gotokuji-cats': 'gotokuji',
+  kiyomizu: 'higashiyama-visit',
+  miidera: 'miidera',
+  dotonbori: 'dotonbori',
+  nara: 'todaiji',
+  'katsuoji-daruma': 'katsuoji',
+  josaien: 'kumamoto-josaien',
+  fukuoka: 'ohori',
+};
+
 export default function DiaryDay({ day, city, cityHref, nextDayHref, display, foodHref, shopHref }: Props) {
   const { lang, t, translate, duration } = display;
   const copy = words[lang];
   const visits = useVisits();
+  const [confirmation, setConfirmation] = useState('');
+  const confirmationStatus = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    if (confirmation) confirmationStatus.current?.focus();
+  }, [confirmation]);
+  const gallery = day.extraPhotos?.filter(id => !day.stops.some(stop => stop.id === photoStops[id])) ?? [];
   const current = nextStop(day, visits);
   const pending = day.stops.filter(stop => !stop.optional && stop !== current && !visited(day.id, stop, visits));
   const stamped = day.stops.filter(stop => !stop.optional && visited(day.id, stop, visits));
@@ -107,8 +136,12 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
     const travel = stop.travelFrom;
     const origin = day.stops.find(item => item.id === travel?.stopId);
     const mode = Object.entries(t.travelModes).find(([key]) => key === travel?.mode)?.[1];
-    return <div key={stop.id} className="day-stop">
-      <Heading>{name}{stop.optional && done && ' · ' + copy.visited}</Heading>
+    return <div key={stop.id} className={done ? 'day-stop day-stop-complete' : 'day-stop'}>
+      <Heading>{name}</Heading>
+      {done && <div className="day-impression">
+        <CitySeal id={city.id} />
+        <Icon name="check" /> <span>{stop.done ? copy.shared : copy.stamped}</span>
+      </div>}
       <p className="day-meta">
         {stop.minutes != null && duration(stop.minutes)}
         {travel && <>{stop.minutes != null && ' · '}{travel.line ? translate(travel.line) : mode ?? t.travelModes.other}
@@ -120,7 +153,10 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
           href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(stop.mapQuery)}
           aria-label={copy.map + ' · ' + name}>{featured ? copy.map : t.map}</a>}
         {visits.enabled && !stop.done && <button type="button" aria-label={(done ? copy.undo : copy.mark) + ' · ' + name}
-          onClick={() => saveVisits(toggleVisit(visits, day.id, stop.id))}>{done ? copy.undo : copy.mark}</button>}
+          onClick={() => {
+            setConfirmation(done ? '' : name);
+            saveVisits(toggleVisit(visits, day.id, stop.id));
+          }}>{done ? copy.undo : copy.mark}</button>}
         {!visits.enabled && featured && <button type="button"
           onClick={() => saveVisits({ ...visits, enabled: true })}>{copy.enable}</button>}
         {(stop.source || travel || stop.addressJa || lang !== 'ja') && <details>
@@ -132,6 +168,8 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
           {stop.source && <a href={stop.source}>{name} ↗</a>}
         </details>}
       </div>
+      {day.extraPhotos?.filter(id => photoStops[id] === stop.id).map(id =>
+        <Photo key={id} id={id} translate={translate} zoomLabels={copy} />)}
     </div>;
   }
 
@@ -149,12 +187,15 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
       <CitySeal id={city.id} className="day-seal" />
     </header>
     {visits.failed && <p role="alert">{copy.error}</p>}
+    <div role="status" className="day-confirmation" tabIndex={-1} ref={confirmationStatus}>{confirmation && <>
+      <CitySeal id={city.id} /> <Icon name="check" /> {copy.stamped} · {confirmation}
+    </>}</div>
     <section className="day-feature">
-      <Photo key={day.id} id={day.photo ?? city.photo} eager translate={translate} />
-      <div aria-live="polite">
+      <div>
         <strong>{current ? copy.next : copy.finished}</strong>
         {current ? stopContent(current) : nextLink}
       </div>
+      <Photo id={day.photo ?? city.photo} eager translate={translate} zoomLabels={copy} />
     </section>
     {(pending.length > 0 || foods.length > 0) && <div className="day-columns">
       {pending.length > 0 && <section>
@@ -184,10 +225,15 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
     {shops.length > 0 && <section><h2>{t.dayShops}</h2>
       {shops.map(shop => <a className="day-next" key={shop.id} href={shopHref(shop)}>{translate(shop.name)} →</a>)}
     </section>}
-    {(stamped.length > 0 || day.extraPhotos?.length) && <section className="day-visited">
-      {stamped.length > 0 && <h2>{copy.visited}</h2>}
-      <div>{day.extraPhotos?.map(id => <Photo key={id} id={id} translate={translate} />)}</div>
-      <div>{stamped.map(stopContent)}</div>
+    {gallery.length > 0 && <section>
+      <h2>{copy.gallery}</h2>
+      <div className="day-photo-gallery">
+        {gallery.map(id => <Photo key={id} id={id} translate={translate} zoomLabels={copy} />)}
+      </div>
+    </section>}
+    {stamped.length > 0 && <section className="day-visited">
+      <h2>{copy.visited}</h2>
+      {stamped.map(stopContent)}
     </section>}
     {current && nextLink}
   </article>;
