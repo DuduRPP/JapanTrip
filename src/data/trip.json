@@ -3757,7 +3757,8 @@
             "ja": "朝は上野公園の並木道から、上野東照宮の金色の門へ。不忍池まで下りて弁天堂を見てから浅草へ行こう。",
             "en": "Start on the park's main avenue and see the gilded gate at Tōshō-gū. Walk down to Shinobazu Pond and Bentendō before heading to Asakusa."
           },
-          "source": "https://www.uenotoshogu.com/spot/"
+          "source": "https://www.uenotoshogu.com/spot/",
+          "photo": "stop-ueno-park"
         },
         {
           "id": "sensoji",
@@ -3811,7 +3812,8 @@
             "stopId": "sensoji",
             "mode": "walk",
             "minutes": 6
-          }
+          },
+          "photo": "stop-nishi-sando"
         },
         {
           "id": "sumida-river",
@@ -3833,7 +3835,8 @@
             "mode": "walk",
             "minutes": 15
           },
-          "source": "https://www.gotokyo.org/en/spot/506/index.html"
+          "source": "https://www.gotokyo.org/en/spot/506/index.html",
+          "photo": "stop-sumida-river"
         },
         {
           "id": "asakusa-evening",
@@ -3877,7 +3880,8 @@
             "minutes": 16
           },
           "source": "https://www.tnm.jp/modules/r_free_page/index.php?id=113-0",
-          "optional": true
+          "optional": true,
+          "photo": "stop-ueno-national-museum"
         },
         {
           "id": "skytree-town",
@@ -3900,7 +3904,8 @@
             "minutes": 22
           },
           "source": "https://www.tokyo-skytree.jp/en/",
-          "optional": true
+          "optional": true,
+          "photo": "stop-skytree-town"
         }
       ],
       "foodIds": [
@@ -4272,7 +4277,8 @@
             "mode": "walk",
             "minutes": 12
           },
-          "source": "https://www.ameyoko.net/"
+          "source": "https://www.ameyoko.net/",
+          "photo": "stop-ueno-ameyoko"
         },
         {
           "id": "ueno-evening",
@@ -4734,7 +4740,8 @@
             "stopId": "futarasan",
             "mode": "walk",
             "minutes": 22
-          }
+          },
+          "photo": "stop-shinkyo"
         },
         {
           "id": "nikko-return",
@@ -5209,7 +5216,8 @@
             "minutes": 25
           },
           "source": "https://www.hakonesekisyo.jp/userguide/index.html",
-          "optional": true
+          "optional": true,
+          "photo": "stop-sekisho"
         }
       ],
       "foodIds": [
@@ -5829,7 +5837,8 @@
             "mode": "walk",
             "minutes": 24
           },
-          "source": "https://kyoto.travel/en/destinations/ryoanji-temple"
+          "source": "https://kyoto.travel/en/destinations/ryoanji-temple",
+          "photo": "stop-ryoanji"
         },
         {
           "id": "nijo",
@@ -5888,7 +5897,8 @@
               "en": "Walk east on Oike-dōri, then turn south for the market's west entrance. In cold weather, take the Tōzai subway one stop to Karasuma-Oike and walk from there."
             }
           },
-          "source": "https://www.kyoto-nishiki.or.jp/en/contact/"
+          "source": "https://www.kyoto-nishiki.or.jp/en/contact/",
+          "photo": "stop-nishiki"
         },
         {
           "id": "pontocho",
@@ -6478,7 +6488,8 @@
             "mode": "walk",
             "minutes": 18
           },
-          "source": "https://www.skybldg.co.jp/en/"
+          "source": "https://www.skybldg.co.jp/en/",
+          "photo": "stop-umeda-sky-evening"
         },
         {
           "id": "katsuoji",
@@ -6747,7 +6758,8 @@
             "minutes": 7
           },
           "source": "https://www.himeji-machishin.jp/ryokka/kokoen/",
-          "optional": true
+          "optional": true,
+          "photo": "stop-kokoen"
         }
       ],
       "foodIds": [
@@ -6928,7 +6940,8 @@
             "minutes": 30
           },
           "source": "https://shukkeien.jp/guide/",
-          "optional": true
+          "optional": true,
+          "photo": "stop-shukkeien"
         }
       ],
       "foodIds": [
@@ -7040,7 +7053,8 @@
             "mode": "walk",
             "minutes": 22
           },
-          "source": "https://daisho-in.com/"
+          "source": "https://daisho-in.com/",
+          "photo": "stop-daishoin"
         },
         {
           "id": "hiroshima-after-island",
@@ -7203,7 +7217,8 @@
             "mode": "walk",
             "minutes": 13
           },
-          "source": "https://yokanavi.com/spot/26911/"
+          "source": "https://yokanavi.com/spot/26911/",
+          "photo": "stop-kushida"
         },
         {
           "id": "canal-city",
@@ -7690,7 +7705,8 @@
               "en": "Walk toward the bay and up Glover-dōri; streetcar 5 to Ōura Tenshudō shortens the flat stretch."
             }
           },
-          "source": "https://glover-garden.jp/guide/"
+          "source": "https://glover-garden.jp/guide/",
+          "photo": "stop-glover"
         }
       ],
       "foodIds": [
@@ -8255,7 +8271,8 @@
             "ja": "赤れんが庁舎から。外観を眺めて、展示が気になれば中へ。",
             "en": "Start at the red-brick building. See the exterior and go in if the exhibitions interest you."
           },
-          "source": "https://www.hokkaido-redbrick.jp/"
+          "source": "https://www.hokkaido-redbrick.jp/",
+          "photo": "stop-red-brick"
         },
         {
           "id": "clock-tower",

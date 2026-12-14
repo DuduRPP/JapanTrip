@@ -1321,5 +1321,209 @@
       "ja": "ぱんじゅう",
       "en": "Panjū cakes"
     }
+  },
+  "stop-nishi-sando": {
+    "url": "photos/stop-nishi-sando.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasaje_comercial_de_Asakusa.jpg",
+    "author": "ProtoplasmaKid",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "alt": {
+      "pt": "Galeria comercial coberta de Nishi Sandō, em Asakusa",
+      "ja": "浅草の西参道商店街のアーケード",
+      "en": "Covered Nishi Sandō shopping arcade in Asakusa"
+    }
+  },
+  "stop-sumida-river": {
+    "url": "photos/stop-sumida-river.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sumidagawa_River_from_Azumabashi_Bridge.JPG",
+    "author": "そらみみ",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Rio Sumida visto da ponte Azumabashi",
+      "ja": "吾妻橋から見た隅田川",
+      "en": "Sumida River viewed from Azumabashi Bridge"
+    }
+  },
+  "stop-ueno-national-museum": {
+    "url": "photos/stop-ueno-national-museum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum,_Honkan_2010.jpg",
+    "author": "Wiiii",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Fachada do edifício principal do Museu Nacional de Tóquio",
+      "ja": "東京国立博物館本館の正面",
+      "en": "Front of the Tokyo National Museum’s Honkan building"
+    }
+  },
+  "stop-skytree-town": {
+    "url": "photos/stop-skytree-town.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_2014_%E2%85%A2.jpg",
+    "author": "Kakidai",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Torre Tokyo Skytree",
+      "ja": "東京スカイツリー",
+      "en": "Tokyo Skytree tower"
+    }
+  },
+  "stop-ueno-park": {
+    "url": "photos/stop-ueno-park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hasuike_Shinobazu_No_Ike02bs3200.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Lago Shinobazu no Parque de Ueno",
+      "ja": "上野公園の不忍池",
+      "en": "Shinobazu Pond in Ueno Park"
+    }
+  },
+  "stop-sekisho": {
+    "url": "photos/stop-sekisho.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_above_Hakone_Checkpoint_Museum,_May_2017_1.jpg",
+    "author": "Celuici",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Vista do posto histórico de Hakone junto ao lago Ashi",
+      "ja": "芦ノ湖のほとりにある箱根関所を見下ろす眺め",
+      "en": "View over the historic Hakone Checkpoint beside Lake Ashi"
+    }
+  },
+  "stop-ryoanji": {
+    "url": "photos/stop-ryoanji.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg",
+    "author": "DXR",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Jardim de pedras do templo Ryōan-ji, em Kyoto",
+      "ja": "京都・龍安寺の石庭",
+      "en": "Rock garden at Ryōan-ji Temple in Kyoto"
+    }
+  },
+  "stop-nishiki": {
+    "url": "photos/stop-nishiki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nishiki_Ichiba_by_matsuyuki.jpg",
+    "author": "matsuyuki",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": {
+      "pt": "Entrada coberta do Mercado Nishiki, em Kyoto",
+      "ja": "京都の錦市場のアーケード入口",
+      "en": "Covered entrance to Nishiki Market in Kyoto"
+    }
+  },
+  "stop-umeda-sky-evening": {
+    "url": "photos/stop-umeda-sky-evening.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Umeda_Sky_Building.jpg",
+    "author": "Kakidai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Torres do Umeda Sky Building, em Osaka",
+      "ja": "大阪の梅田スカイビル",
+      "en": "Towers of the Umeda Sky Building in Osaka"
+    }
+  },
+  "stop-shukkeien": {
+    "url": "photos/stop-shukkeien.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Takueichi_Pond_in_Shukkei_Garden_19.jpg",
+    "author": "そらみみ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": {
+      "pt": "Lago do jardim Shukkei-en, em Hiroshima",
+      "ja": "広島の縮景園にある濯纓池",
+      "en": "Pond at Shukkei-en Garden in Hiroshima"
+    }
+  },
+  "stop-red-brick": {
+    "url": "photos/stop-red-brick.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hokkaido_Prefectural_Office02s5s4272.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Prédio de tijolos vermelhos da antiga sede do governo de Hokkaido",
+      "ja": "赤れんが造りの北海道庁旧本庁舎",
+      "en": "Red-brick former Hokkaido Government Office"
+    }
+  },
+  "stop-glover": {
+    "url": "photos/stop-glover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nagasaki_glover_16835805_886671322b_o_d.jpg",
+    "author": "Flickr user: Kanko* from Nagasaki, Japan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": {
+      "pt": "Vista do porto de Nagasaki a partir do Jardim Glover",
+      "ja": "グラバー園から眺めた長崎港",
+      "en": "View of Nagasaki Harbor from Glover Garden"
+    }
+  },
+  "stop-kokoen": {
+    "url": "photos/stop-kokoen.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Himeji_Koukoen10bs4592.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Jardim Kōko-en, em Himeji",
+      "ja": "姫路の好古園",
+      "en": "Kōko-en Garden in Himeji"
+    }
+  },
+  "stop-daishoin": {
+    "url": "photos/stop-daishoin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Daisho-in_temple_03.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Templo Daishō-in em Miyajima",
+      "ja": "宮島の大聖院",
+      "en": "Daishō-in Temple on Miyajima"
+    }
+  },
+  "stop-shinkyo": {
+    "url": "photos/stop-shinkyo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shinkyo_Sacred_Bridge_(11284693104).jpg",
+    "author": "KimonBerlin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "alt": {
+      "pt": "Ponte vermelha Shinkyō em Nikkō",
+      "ja": "日光の赤い神橋",
+      "en": "Red Shinkyō Bridge in Nikkō"
+    }
+  },
+  "stop-ueno-ameyoko": {
+    "url": "photos/stop-ueno-ameyoko.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ameya-yokocho01s5s3200.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "alt": {
+      "pt": "Rua comercial Ameyoko, em Ueno",
+      "ja": "上野のアメ横商店街",
+      "en": "Ameyoko shopping street in Ueno"
+    }
+  },
+  "stop-kushida": {
+    "url": "photos/stop-kushida.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kushidajinjafukuoka01.jpg",
+    "author": "Pontafon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": {
+      "pt": "Santuário Kushida em Fukuoka",
+      "ja": "福岡の櫛田神社",
+      "en": "Kushida Shrine in Fukuoka"
+    }
   }
 }
