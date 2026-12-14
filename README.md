@@ -15,7 +15,14 @@
 - **Roteiro.** Cada cidade tem um carimbo. Abra uma base para percorrer os dias e bate-voltas daquela estadia. Os deslocamentos ligam as bases na ordem da viagem.
 - **Visitas pessoais.** Ative os carimbos no aparelho para registrar ou desfazer uma visita. O diário considera as suas marcas e as visitas já concluídas no roteiro ao escolher a próxima parada.
 - **Cidades e comidas.** Toque em um dos 18 carimbos da capa ou escolha uma cidade pela foto. Em Comidas, escolha um prato para descobrir onde prová-lo. Troque entre 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English na página aberta.
+- **Fotos do dia.** Toque na foto de uma parada para ampliá-la. A página preserva o enquadramento original e mostra os créditos junto à imagem.
 - **Offline e PDF.** Abra o diário com conexão e aguarde a confirmação de que o conteúdo está disponível offline. Mapas e referências externas precisam de rede. A opção de PDF abre o roteiro completo no idioma selecionado para impressão pelo navegador.
+
+## Imagens do diário
+
+[Kamakura e Enoshima no celular](docs/screenshots/v2/kamakura-mobile.jpg) · [Versão desktop](docs/screenshots/v2/kamakura-desktop.jpg) · [Painel do roteiro](docs/screenshots/v2/painel-mobile.jpg) · [Visita carimbada](docs/screenshots/v2/carimbo-mobile.jpg)
+
+As fotos dos pratos representam a receita e podem ter sido feitas em outro estabelecimento. As 32 fotografias adicionadas na quinta rodada vieram do Wikimedia Commons e foram recodificadas em JPEG, com redução de tamanho quando necessária. O [catálogo de imagens](src/data/photos.json) registra as fontes, os autores e as licenças. Os 15 desenhos de pratos criados com IA aparecem com a indicação de ilustração.
 
 ## Instalação e desenvolvimento
 

@@ -1,5 +1,13 @@
 # Revisão das telas · JapanTrip
 
+## Quinta rodada · fotos, carimbos e roteiro
+
+O mantenedor aprovou os [quadros e planos da quinta rodada](https://github.com/DuduRPP/JapanTrip/issues/1#issuecomment-7694303057) com duas observações sobre as imagens. Cada parada aproveita as fotos disponíveis. Para os pratos das páginas de cidade, procurar primeiro uma fotografia do prato com autorização de uso e créditos. Quando faltar uma foto adequada, identificar o desenho como ilustração.
+
+- [Kamakura e Enoshima no celular](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1N0) e [no desktop](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1PH) mostram o Buda inteiro, a Enoden e a vista do Fuji perto das paradas correspondentes.
+- O [painel do roteiro](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1KH) abre com todas as estadias expandidas. A data ganha destaque antes do número do dia. O carimbo azul de Osaka distingue a cidade de Tóquio.
+- A [visita concluída](https://app.paper.design/file/01M9HWZXWJPSHVXCRGVHEM08GS/Pa1/a1OH) recebe o carimbo da cidade. A barra inferior reúne Hoje, Roteiro e Cidades. JapanTrip leva à capa, onde permanece o cartão Comidas.
+
 ## Quarta rodada · capa e navegação
 
 O mantenedor aprovou os [planos de implementação e testes](https://github.com/DuduRPP/JapanTrip/issues/1#issuecomment-7677248583) com um ajuste final. No cabeçalho, o botão à esquerda abre o roteiro apenas pelo ícone. O PDF também tem um ícone próprio. Os dois controles mantêm nomes acessíveis nos três idiomas.
