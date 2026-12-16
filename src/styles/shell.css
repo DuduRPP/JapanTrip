@@ -124,6 +124,9 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
 .city-seal { border: none; background: none; }
 .city-seal svg { width: 4em; height: 4em; }
 .page > .timeline-steps { max-width: 48rem; margin: auto; padding: 0; overflow: visible; }
+.page > .timeline-steps :is(.rail-title, .timeline-transfer a) { font-size: 1.125rem; }
+.page > .timeline-steps .rail-date { font-size: .9375rem; }
+.page > .timeline-steps .timeline-city summary small { font-size: .9375rem; }
 
 .timeline-panel .timeline-city { padding-bottom: .35rem; }
 .timeline-panel .timeline-city summary { gap: .55rem; padding-block: .35rem; font-size: 1.2rem; }
