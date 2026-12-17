@@ -111,11 +111,11 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
 }
 @media print { .site-footer { display: none; } }
 .timeline-panel { width: min(34rem,100vw); }
-.timeline-city { border-bottom: 1px solid var(--rule); }
-.timeline-city summary { display: flex; align-items: center; gap: 1rem; padding-block: .55rem; font: 1.45rem/1.2 var(--display); }
+.timeline-city summary { display: flex; align-items: center; gap: 1rem; padding-block: .55rem; font: 1.65rem/1.2 var(--display); }
 .timeline-city summary::after { content: '›'; margin-left: auto; }
 .timeline-city details[open] summary::after { transform: rotate(90deg); }
-.timeline-city small { display: block; margin-top: .25rem; font: .85rem "DM Sans",sans-serif; }
+.rail-city-title { color: var(--rail-accent); }
+.timeline-city small { color: var(--muted); display: block; margin-top: .25rem; font: .85rem "DM Sans",sans-serif; }
 .rail-seal { width: 3.8rem; height: 3.8rem; }
 .rail-day-trip .rail-seal { width: 2.5rem; height: 2.5rem; }
 .rail-day-trip-content { padding-left: .5rem; }
@@ -124,17 +124,15 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
 .city-seal { border: none; background: none; }
 .city-seal svg { width: 4em; height: 4em; }
 .page > .timeline-steps { max-width: 48rem; margin: auto; padding: 0; overflow: visible; }
+.page > .timeline-steps :is(.rail-title, .timeline-transfer a) { font-size: 1.125rem; }
+.page > .timeline-steps .rail-date { font-size: .9375rem; }
+.page > .timeline-steps .timeline-city summary small { font-size: .9375rem; }
 
-.timeline-panel .timeline-city { border-bottom: 0; padding-bottom: .35rem; }
-.timeline-panel .rail-groups > li + li { border-top: 1px solid var(--rule); }
-.timeline-panel .timeline-transfer { border-block-end: 0; margin: 0; }
-.timeline-panel .timeline-transfer:first-child { border-block-start: 0; }
+.timeline-panel .timeline-city { padding-bottom: .35rem; }
 .timeline-panel .timeline-city summary { gap: .55rem; padding-block: .35rem; font-size: 1.2rem; }
 .timeline-panel .rail-seal { width: 2.5rem; height: 2.5rem; }
 .timeline-panel .rail-day-trip .rail-seal { width: 2rem; height: 2rem; }
-.timeline-panel .timeline-city summary small { margin-top: .1rem; color: var(--muted); font-size: .76rem; }
+.timeline-panel .timeline-city summary small { margin-top: .1rem; font-size: .76rem; }
 .timeline-panel .rail-city-tools:not(.rail-city-tools-compact) :is(.rail-city-link,.rail-shortcut) { font-size: .8rem; }
 .timeline-panel .rail-city-tools:not(.rail-city-tools-compact) .rail-shortcut svg { display: none; }
-.timeline-panel .rail-date time { color: var(--ink); font-weight: 700; }
-.timeline-panel .rail-date > span { font-weight: 400; }
 .timeline-disclosures { min-height: 44px; padding-inline: .35rem; color: var(--accent); cursor: pointer; font-size: .82rem; font-weight: 700; }

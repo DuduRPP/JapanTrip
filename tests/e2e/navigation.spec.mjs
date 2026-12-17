@@ -200,3 +200,37 @@ for (const lang of ['pt', 'ja', 'en']) {
     await expect(footer).toHaveCount(0)
   })
 }
+
+test('both itinerary surfaces show city-first headings and one border per group boundary', async ({ page }) => {
+  await page.clock.setFixedTime(new Date('2027-01-09T09:00:00+09:00'))
+  await page.goto('./#/pt/roteiro')
+  const index = page.locator('main .timeline-steps')
+  await expect(index.locator('.timeline-city > details[open]')).toHaveCount(1)
+  const menu = page.locator('.timeline-toggle')
+  await menu.press('Enter')
+  const sidebar = page.getByRole('dialog').locator('.timeline-steps')
+  for (const surface of [sidebar, index]) {
+    const rows = surface.locator('.rail-groups > li')
+    const borders = await rows.evaluateAll(nodes => nodes.map(node => {
+      const style = getComputedStyle(node)
+      return [style.borderBlockStartWidth, style.borderBlockEndWidth, style.borderBlockStartStyle]
+    }))
+    expect(borders.length).toBeGreaterThan(1)
+    expect(borders[0].slice(0, 2)).toEqual(['0px', '0px'])
+    for (const boundary of borders.slice(1)) expect(boundary).toEqual(['1px', '0px', 'solid'])
+
+    const city = surface.locator('.timeline-city:has([data-today])').first()
+    const summary = city.locator('summary')
+    const heading = summary.locator('.rail-city-title')
+    await expect(heading).toHaveText(trip.cities.find(city => city.id === 'tokyo').name.pt)
+    await expect(summary.locator('small')).toHaveText(/Base.*jan/)
+    const accent = await city.locator('.rail-city-link').first().evaluate(node => getComputedStyle(node).color)
+    await expect(heading).toHaveCSS('color', accent)
+    await expect(city.locator('[data-today] .rail-date')).toContainText(/9 de jan\.\s*\u00b7 Dia 2/u)
+  }
+  await page.keyboard.press('Escape')
+  const transfer = index.locator('.timeline-transfer a').first()
+  const href = await transfer.getAttribute('href')
+  await transfer.press('Enter')
+  expect(new URL(page.url()).hash).toBe(href)
+})

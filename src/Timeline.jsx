@@ -113,8 +113,8 @@ export function RouteIndex({ rail, closeOnLink, onToggle, groups, cities, t, tra
     return <li key={step.id}>
       <a className="rail-step" href={stepHref(step)} aria-current={selected === step ? 'page' : undefined}
         data-today={step === today ? '' : undefined}>
-        <span className="rail-date">{!rail && <span>{dayText(step.number)}</span>}<time dateTime={step.date}>{shortDate(step.date)}</time>
-          {rail && <span><span aria-hidden="true">· </span>{dayText(step.number)}</span>}
+        <span className="rail-date"><time dateTime={step.date}>{shortDate(step.date)}</time>
+          <span><span aria-hidden="true">· </span>{dayText(step.number)}</span>
           {step === today && <strong className="today-tag">{t.today}</strong>}</span>
         <span className="rail-title">{title(step)}</span>
       </a>
@@ -139,8 +139,8 @@ export function RouteIndex({ rail, closeOnLink, onToggle, groups, cities, t, tra
               return <li className="timeline-city" key={group.id} style={{ '--rail-accent': cityAccent(city) }}>
                 <details onToggle={onToggle} open={Boolean(rail) || days.includes(selected ?? today) || (!selected && cityId === city.id)}>
                   <summary><CitySeal id={city.id} className="rail-seal" />
-                    <span>{rail ? <>{translate(city.name)}<small>{stay} · {dates}</small></>
-                      : <>{stay} · {translate(city.name)}<small>{dates}</small></>}
+                    <span><span className="rail-city-title">{translate(city.name)}</span>
+                      <small>{stay} · {dates}</small>
                     </span>
                   </summary>
                 {cityLinks(city, stay, { showHotels: group.hasStay })}
