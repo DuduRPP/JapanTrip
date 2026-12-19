@@ -3,6 +3,8 @@ import AxeBuilder from '@axe-core/playwright'
 import trip from '../../src/data/trip.json' with { type: 'json' }
 
 const tokyo = trip.cities.find(city => city.id === 'tokyo')
+const asakusa = trip.journey.find(step => step.id === 'asakusa')
+const [firstAsakusaStop, secondAsakusaStop] = asakusa.stops.filter(stop => !stop.optional)
 
 async function checkAccess(page) {
   const report = await new AxeBuilder({ page })
@@ -30,8 +32,8 @@ for (const width of [390, 1440]) {
       await expect(coverMap).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\//)
       await checkAccess(page)
       await today.click()
-      await expect(page.locator('h1')).toHaveText('Ueno e Asakusa')
-      const map = page.getByRole('link', { name: /Abrir mapa.*Parque de Ueno/ })
+      await expect(page.locator('h1')).toHaveText(asakusa.title.pt)
+      const map = page.getByRole('link', { name: 'Abrir mapa · ' + firstAsakusaStop.name.pt })
       await expect(map).toBeVisible()
       expect((await map.boundingBox()).height).toBeGreaterThanOrEqual(44)
       await expect(page.locator('.day-food-grid img').first()).toBeVisible()
@@ -74,8 +76,8 @@ test('storage failure warns and preserves the visit for this session', async ({ 
   await page.goto('./#/pt/dia/asakusa')
   await page.getByRole('button', { name: /Ativar carimbos/ }).click()
   await expect(page.getByRole('alert')).toContainText('Não foi possível salvar')
-  await page.getByRole('button', { name: /Carimbar visita.*Parque de Ueno/ }).click()
-  await expect(page.getByRole('link', { name: /Abrir mapa.*Sensō-ji/ })).toBeVisible()
+  await page.getByRole('button', { name: 'Carimbar visita · ' + firstAsakusaStop.name.pt }).click()
+  await expect(page.locator('.day-feature').getByRole('link', { name: 'Abrir mapa · ' + secondAsakusaStop.name.pt })).toBeVisible()
 })
 
 test('the last day has a working exit after the final stamp', async ({ page }) => {

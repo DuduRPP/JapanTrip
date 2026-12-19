@@ -41,7 +41,7 @@ Plan automated browser checks for critical workflows or regressions that depend 
 
 ## Component defaults
 
-For compatible new web frontends, use Tailwind CSS for styling, shadcn/ui for accessible primitives, and the [Magic UI registry](frontend-tools.md#shadcn-and-magic-ui) for selected components that serve the design. Reuse the app's existing stack and components where possible. Include any migration in the agreed scope. Consult Tailwind documentation through the configured MCP and use shadcn MCP to inspect registry components, dependencies, and variants before adding them. Use the dedicated Magic UI MCP for Magic UI discovery when available. Keep motion purposeful and verify a reduced-motion path.
+For compatible new web frontends, use Tailwind CSS for styling, shadcn/ui for accessible primitives, and the [Magic UI registry](frontend-tools.md#shadcn-and-magic-ui) for selected components that serve the design. Reuse the app's existing stack and components where possible. Include any migration in the agreed scope. Consult the official Tailwind CSS documentation and use shadcn MCP to inspect registry components, dependencies, and variants before adding them. Use the dedicated Magic UI MCP for Magic UI discovery when available. Keep motion purposeful and verify a reduced-motion path.
 
 ## Prototype in Paper
 
