@@ -79,6 +79,7 @@ test('the full itinerary opens today’s excursion at 320 CSS pixels', async ({ 
 })
 
 test('route controls and the map remain reachable at 320 CSS pixels', async ({ page }) => {
+  const day = trip.journey.find(step => step.id === 'asakusa')
   await page.clock.setFixedTime(new Date('2027-01-09T09:00:00+09:00'))
   await page.goto('./')
   await page.locator('main a[href="#/pt/dia/asakusa"]').tap()
@@ -89,7 +90,7 @@ test('route controls and the map remain reachable at 320 CSS pixels', async ({ p
   await trigger.tap()
   const panel = page.getByRole('dialog')
   const current = panel.locator('.rail-step[aria-current="page"]')
-  await expect(current).toContainText('Ueno e Asakusa')
+  await expect(current).toContainText(day.title.pt)
   await expect(current.locator('.rail-date')).toContainText(/9 de jan\.\s*· Dia 2/)
   await expect(current).toBeInViewport()
   const groups = panel.locator('.timeline-city details')
@@ -103,7 +104,7 @@ test('route controls and the map remain reachable at 320 CSS pixels', async ({ p
   await expect(panel.locator('.timeline-city details[open]')).toHaveCount(total)
   await panel.getByRole('button', { name: 'Fechar roteiro' }).tap()
   await expect(panel).toBeHidden()
-  const map = page.getByRole('link', { name: /Abrir mapa.*Parque de Ueno/ })
+  const map = page.getByRole('link', { name: 'Abrir mapa · ' + day.stops[0].name.pt })
   await map.tap({ trial: true })
   await expect(map).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\//)
   for (const control of [...await links.all(), trigger, map, page.locator('.language-trigger')]) {

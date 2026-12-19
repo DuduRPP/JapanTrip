@@ -861,6 +861,21 @@
               },
               "addressJa": "大阪府大阪市此花区島屋6-2-61 ユニバーサル・シティウォーク大阪4F",
               "url": "https://ucw.jp/restaurant/takopa/"
+            },
+            {
+              "id": "hanadako-umeda",
+              "name": {
+                "pt": "Hanadako",
+                "ja": "はなだこ",
+                "en": "Hanadako"
+              },
+              "description": {
+                "pt": "Na Shin-Umeda Shokudōgai. Peça negi mayo se quiser o takoyaki coberto de cebolinha.",
+                "ja": "新梅田食道街。ねぎたっぷりなら、ねぎマヨを。",
+                "en": "In Shin-Umeda Shokudōgai. Order negi mayo for a topping of chopped green onions."
+              },
+              "addressJa": "大阪府大阪市北区角田町9-20 新梅田食道街1F",
+              "url": "https://shinume.com/shop/%E3%81%AF%E3%81%AA%E3%81%A0%E3%81%93/"
             }
           ],
           "photo": "takoyaki"
@@ -960,6 +975,21 @@
               },
               "addressJa": "大阪府大阪市浪速区恵美須東2-3-9",
               "url": "https://www.kushikatu-daruma.com/location/shinsekai"
+            },
+            {
+              "id": "matsuba-umeda",
+              "name": {
+                "pt": "Matsuba Sōhonten",
+                "ja": "串かつ松葉 総本店",
+                "en": "Matsuba Sōhonten"
+              },
+              "description": {
+                "pt": "Espetinhos fritos no balcão de pé da Shin-Umeda Shokudōgai.",
+                "ja": "新梅田食道街の立ち食い串カツ。",
+                "en": "Deep-fried skewers at a standing counter in Shin-Umeda Shokudōgai."
+              },
+              "addressJa": "大阪府大阪市北区角田町9-20 新梅田食道街1F",
+              "url": "https://meisei-matsuba.com/shop/honten/"
             }
           ],
           "photo": "kushikatsu"
@@ -1558,6 +1588,262 @@
             }
           ],
           "photo": "hitsumabushi"
+        },
+        {
+          "id": "taiwan-ramen",
+          "kind": "savory",
+          "name": {
+            "pt": "Taiwan ramen",
+            "ja": "台湾ラーメン",
+            "en": "Taiwan ramen"
+          },
+          "description": {
+            "pt": "Lámen de Nagoya com carne moída e pimenta. Escolha se estiver com vontade de um jantar picante.",
+            "ja": "ひき肉と唐辛子がのった名古屋のラーメン。辛いものを食べたい日の一杯。",
+            "en": "Nagoya ramen with minced meat and chili, for when you want a spicy dinner."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "misen-jr-nagoya",
+              "name": {
+                "pt": "Misen na estação JR Nagoya",
+                "ja": "味仙 JR名古屋駅店",
+                "en": "Misen at JR Nagoya Station"
+              },
+              "description": {
+                "pt": "Na ala Taikō-dōri da Umaimon-dōri, perto da saída do Shinkansen.",
+                "ja": "うまいもん通り太閤通口。新幹線口の近く。",
+                "en": "In the Taikō-dōri section of Umaimon-dōri, near the Shinkansen exit."
+              },
+              "addressJa": "愛知県名古屋市中村区名駅1-1-4 うまいもん通り太閤通口",
+              "url": "https://www.nsk-eki.com/nagoya/map/detail/?cd=000172"
+            }
+          ]
+        },
+        {
+          "id": "kishimen",
+          "kind": "savory",
+          "name": {
+            "pt": "Kishimen",
+            "ja": "きしめん",
+            "en": "Kishimen"
+          },
+          "description": {
+            "pt": "Macarrão chato e largo servido em caldo. Boa opção para comer perto do trem.",
+            "ja": "平たく幅広い麺をだしで。列車に乗る前にも食べやすい。",
+            "en": "Wide, flat noodles served in broth. A handy meal before the train."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "kishimentei-esca",
+              "name": {
+                "pt": "Kishimentei no ESCA",
+                "ja": "きしめん亭 エスカ店",
+                "en": "Kishimentei at ESCA"
+              },
+              "description": {
+                "pt": "Na galeria subterrânea da saída do Shinkansen.",
+                "ja": "新幹線口側の地下街。",
+                "en": "In the underground mall on the Shinkansen side."
+              },
+              "addressJa": "愛知県名古屋市中村区椿町6-9 エスカ地下街",
+              "url": "https://www.esca-sc.com/shop_guide/133/"
+            }
+          ]
+        },
+        {
+          "id": "miso-nikomi-udon",
+          "kind": "savory",
+          "name": {
+            "pt": "Miso nikomi udon",
+            "ja": "味噌煮込みうどん",
+            "en": "Miso nikomi udon"
+          },
+          "description": {
+            "pt": "Udon firme cozido em caldo de missô vermelho, servido bem quente.",
+            "ja": "コシのあるうどんを赤味噌のつゆで煮込んで、熱々をいただく。",
+            "en": "Firm udon simmered in red miso broth and served piping hot."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "yamamotoya-esca",
+              "name": {
+                "pt": "Yamamotoya Honten no ESCA",
+                "ja": "山本屋本店 エスカ店",
+                "en": "Yamamotoya Honten at ESCA"
+              },
+              "description": {
+                "pt": "Uma alternativa de jantar perto do Shinkansen.",
+                "ja": "新幹線に乗る前の夕食にも。",
+                "en": "A dinner option near the Shinkansen."
+              },
+              "addressJa": "愛知県名古屋市中村区椿町6-9 エスカ地下街",
+              "url": "https://www.esca-sc.com/shop_guide/120/"
+            }
+          ]
+        },
+        {
+          "id": "miso-oden",
+          "kind": "savory",
+          "name": {
+            "pt": "Miso oden",
+            "ja": "味噌おでん",
+            "en": "Miso oden"
+          },
+          "description": {
+            "pt": "Oden com missô de soja. Cabe como alternativa de refeição perto da estação.",
+            "ja": "豆味噌で味わうおでん。駅近くで食事を取るときの候補に。",
+            "en": "Oden with soybean miso, another meal option near the station."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "yamatora-nagoya",
+              "name": {
+                "pt": "Yamatora perto da estação Nagoya",
+                "ja": "山虎 大名古屋ビルヂング店",
+                "en": "Yamatora near Nagoya Station"
+              },
+              "description": {
+                "pt": "No 3º andar do Dai Nagoya Building. Confira o intervalo entre almoço e jantar.",
+                "ja": "大名古屋ビルヂング3階。昼と夜の間は営業休止。",
+                "en": "On the third floor of Dai Nagoya Building. Check the break between lunch and dinner."
+              },
+              "addressJa": "愛知県名古屋市中村区名駅3-28-12 大名古屋ビルヂング3F",
+              "url": "https://dainagoyabuilding.com/floor/restaurant/333/"
+            }
+          ]
+        },
+        {
+          "id": "ogura-toast",
+          "kind": "sweet",
+          "name": {
+            "pt": "Torrada ogura",
+            "ja": "小倉トースト",
+            "en": "Ogura toast"
+          },
+          "description": {
+            "pt": "Torrada com pasta doce de azuki. Cabe como café da manhã ou pausa, se der tempo.",
+            "ja": "あんこをのせたトースト。朝ごはんや時間があるときのおやつに。",
+            "en": "Toast with sweet red bean paste, for breakfast or a break if time allows."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "komeda-esca",
+              "name": {
+                "pt": "Komeda’s Coffee no ESCA",
+                "ja": "コメダ珈琲店 エスカ店",
+                "en": "Komeda’s Coffee at ESCA"
+              },
+              "description": {
+                "pt": "Café perto da saída do Shinkansen, útil se chegar cedo.",
+                "ja": "新幹線口側にある喫茶店。早めに着いたら朝ごはんに。",
+                "en": "A coffee shop near the Shinkansen exit, handy if you arrive early."
+              },
+              "addressJa": "愛知県名古屋市中村区椿町6-9 エスカ地下街",
+              "url": "https://www.esca-sc.com/shop_guide/132/"
+            }
+          ]
+        },
+        {
+          "id": "aoyagi-uiro",
+          "kind": "sweet",
+          "name": {
+            "pt": "Uirō da Aoyagi",
+            "ja": "青柳ういろう",
+            "en": "Aoyagi uirō"
+          },
+          "description": {
+            "pt": "Doce macio de farinha de arroz, cozido no vapor. Procure na Aoyagi após visitar Ōsu Kannon.",
+            "ja": "米粉を使った、もっちりした蒸し菓子。大須観音のあとに青柳総本家へ。",
+            "en": "A soft steamed rice-flour sweet. Look for it at Aoyagi after visiting Ōsu Kannon."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "aoyagi-osu-uiro",
+              "name": {
+                "pt": "Aoyagi Sōhonke Ōsu",
+                "ja": "青柳総本家 大須本店",
+                "en": "Aoyagi Sōhonke Ōsu"
+              },
+              "description": {
+                "pt": "A loja original fica perto do templo.",
+                "ja": "大須観音近くの本店。",
+                "en": "The original shop is near the temple."
+              },
+              "addressJa": "愛知県名古屋市中区大須2-18-50",
+              "url": "https://www.aoyagiuirou.co.jp/store/"
+            }
+          ]
+        },
+        {
+          "id": "tabimakura",
+          "kind": "sweet",
+          "name": {
+            "pt": "Tabimakura",
+            "ja": "旅まくら",
+            "en": "Tabimakura"
+          },
+          "description": {
+            "pt": "Doce pequeno recheado de anko, da Ryōguchiya Korekiyo. Cabe na mochila para o trem.",
+            "ja": "両口屋是清の小さなあん菓子。電車のお供やお土産に。",
+            "en": "A small red bean sweet from Ryōguchiya Korekiyo that packs easily for the train."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "ryoguchiya-jr-nagoya",
+              "name": {
+                "pt": "Tabimakura na estação JR Nagoya",
+                "ja": "旅まくら JR名古屋駅受取",
+                "en": "Tabimakura at JR Nagoya Station"
+              },
+              "description": {
+                "pt": "A JR Central oferece retirada na estação mediante pedido antecipado.",
+                "ja": "JR東海の事前注文で駅受取ができる。",
+                "en": "JR Central offers station pickup with an advance order."
+              },
+              "addressJa": "愛知県名古屋市中村区名駅1-1-4",
+              "url": "https://market.jr-central.co.jp/shop/g/gS4538278103186-2/"
+            }
+          ]
+        },
+        {
+          "id": "piyorin",
+          "kind": "sweet",
+          "name": {
+            "pt": "Piyorin",
+            "ja": "ぴよりん",
+            "en": "Piyorin"
+          },
+          "description": {
+            "pt": "Doce em forma de pintinho com pudim no centro. É delicado, então vale comer em Nagoya.",
+            "ja": "ひよこ形のお菓子の中にプリン。崩れやすいので名古屋で食べるのがおすすめ。",
+            "en": "A chick-shaped dessert with a pudding center. It travels poorly, so enjoy it in Nagoya."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "piyorin-shop-nagoya",
+              "name": {
+                "pt": "Piyorin Shop na estação JR Nagoya",
+                "ja": "ぴよりんshop",
+                "en": "Piyorin Shop at JR Nagoya Station"
+              },
+              "description": {
+                "pt": "Na ala Hirokōji da Umaimon-dōri. Os lotes anunciados saem às 9h, 12h, 15h e 18h, com estoque limitado. Confira o horário no dia.",
+                "ja": "うまいもん通り広小路口。販売は9時・12時・15時・18時で数量限定。当日の案内を確認。",
+                "en": "In the Hirokōji section of Umaimon-dōri. Limited batches are listed at 9 a.m., noon, 3 p.m. and 6 p.m. Check on the day."
+              },
+              "addressJa": "愛知県名古屋市中村区名駅1-1-4 うまいもん通り広小路口",
+              "url": "https://piyorin.com/shop/piyorinshop/"
+            }
+          ]
         }
       ],
       "shops": [
@@ -2552,9 +2838,9 @@
           "id": "anago-meshi",
           "kind": "savory",
           "name": {
-            "pt": "Anago-meshi",
-            "ja": "あなごめし",
-            "en": "Anago-meshi"
+            "pt": "Anago-meshi e anago-don",
+            "ja": "あなごめし・あなご丼",
+            "en": "Anago-meshi and anago-don"
           },
           "description": {
             "pt": "Congro marinho grelhado sobre arroz com molho. É a especialidade de Miyajima e tem sabor mais suave que o unagi.",
@@ -2577,9 +2863,56 @@
               },
               "addressJa": "広島県廿日市市宮島町505-1",
               "url": "https://www.yakigaki-no-hayashi.co.jp/menu.html"
+            },
+            {
+              "id": "umeyama-miyajima",
+              "name": {
+                "pt": "Umeyama",
+                "ja": "お食事処 梅山",
+                "en": "Umeyama"
+              },
+              "description": {
+                "pt": "O cardápio inclui あなご丼 e pratos de ostra. Confirme a abertura, pois as folgas são irregulares.",
+                "ja": "あなご丼とかき料理の店。不定休なので当日の営業を確認。",
+                "en": "Serves anago-don and oyster dishes. Check opening on the day because closing days vary."
+              },
+              "addressJa": "広島県廿日市市宮島町844-1",
+              "url": "https://www.miyajima.or.jp/sp/shoplist01.php"
             }
           ],
           "photo": "anago-meshi"
+        },
+        {
+          "id": "oyster-onigiri",
+          "kind": "savory",
+          "name": {
+            "pt": "Onigiri de ostra",
+            "ja": "牡蠣おにぎり",
+            "en": "Oyster rice ball"
+          },
+          "description": {
+            "pt": "Bolinho de arroz com ostra frita de Hiroshima. Funciona como lanche depois do ferry.",
+            "ja": "広島県産のカキフライを使ったおむすび。フェリーを降りたあとのおやつに。",
+            "en": "A rice ball with a fried Hiroshima oyster. A handy snack after the ferry."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "miyajima-enmusubi",
+              "name": {
+                "pt": "Miyajima Enmusubi no etto",
+                "ja": "宮島縁むすび etto店",
+                "en": "Miyajima Enmusubi at etto"
+              },
+              "description": {
+                "pt": "No térreo do etto, junto ao terminal de Miyajimaguchi no continente.",
+                "ja": "本土側の宮島口フェリー乗り場に隣接するettoの1階。",
+                "en": "On the ground floor of etto beside the mainland ferry terminal at Miyajimaguchi."
+              },
+              "addressJa": "広島県廿日市市宮島口1-11-8 etto1F",
+              "url": "https://ryokounotomo-honpo.com/osinagaki/"
+            }
+          ]
         }
       ],
       "shops": []
@@ -2961,7 +3294,24 @@
             "en": "Pork-bone ramen with roasted garlic. Try a bowl in downtown Kumamoto after the port."
           },
           "done": false,
-          "photo": "kumamoto-ramen"
+          "photo": "kumamoto-ramen",
+          "venues": [
+            {
+              "id": "tengaiten-kumamoto",
+              "name": {
+                "pt": "Tengaiten na estação Kumamoto",
+                "ja": "天外天 熊本本店",
+                "en": "Tengaiten at Kumamoto Station"
+              },
+              "description": {
+                "pt": "Lámen perto da catraca do Shinkansen, no Higo Yokamon Ichiba.",
+                "ja": "新幹線改札近くの肥後よかモン市場でラーメンを。",
+                "en": "Ramen at Higo Yokamon Ichiba near the Shinkansen gates."
+              },
+              "addressJa": "熊本県熊本市西区春日3-15-30 肥後よかモン市場",
+              "url": "https://kumamoto-guide.jp/ramen_navi/download/ramen_list.pdf"
+            }
+          ]
         },
         {
           "id": "ikinari-dango",
@@ -2978,6 +3328,166 @@
           },
           "done": false,
           "photo": "ikinari-dango"
+        },
+        {
+          "id": "taipien",
+          "kind": "savory",
+          "name": {
+            "pt": "Taipien",
+            "ja": "太平燕",
+            "en": "Taipien"
+          },
+          "description": {
+            "pt": "Sopa de macarrão transparente com legumes e frutos do mar. Vale como refeição se houver folga para ir ao centro.",
+            "ja": "春雨に野菜や魚介を合わせたスープ。中心街に寄れる時間があれば一食に。",
+            "en": "A soup of glass noodles, vegetables and seafood. Have it as a meal if there’s time to go downtown."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "kourantei-shimotori",
+              "name": {
+                "pt": "Kōrantei Shimotōri",
+                "ja": "紅蘭亭 下通本店",
+                "en": "Kōrantei Shimotōri"
+              },
+              "description": {
+                "pt": "Restaurante de comida chinesa na galeria de Shimotōri.",
+                "ja": "下通アーケードにある中華料理店。",
+                "en": "A Chinese restaurant in the Shimotōri shopping arcade."
+              },
+              "addressJa": "熊本県熊本市中央区安政町5-26",
+              "url": "https://www.kourantei.com/"
+            }
+          ]
+        },
+        {
+          "id": "akaushi",
+          "kind": "savory",
+          "name": {
+            "pt": "Akaushi",
+            "ja": "あか牛",
+            "en": "Akaushi beef"
+          },
+          "description": {
+            "pt": "Carne bovina regional. Em Jōsaien, procure a tigela com arroz antes de subir ao castelo.",
+            "ja": "熊本の牛肉。城に上がる前に城彩苑であか牛丼を。",
+            "en": "Local beef. Look for an akaushi rice bowl at Jōsaien before heading up to the castle."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "yamamichaya-josaien",
+              "name": {
+                "pt": "Yamamichaya em Jōsaien",
+                "ja": "阿蘇庭 山見茶屋",
+                "en": "Yamamichaya at Jōsaien"
+              },
+              "description": {
+                "pt": "Perto do castelo. O restaurante também serve carne de cavalo grelhada.",
+                "ja": "城のすぐ近く。馬焼きもある。",
+                "en": "Close to the castle. The restaurant also serves grilled horse meat."
+              },
+              "addressJa": "熊本県熊本市中央区二の丸1-1-2 桜の馬場 城彩苑",
+              "url": "https://1592.jp/shopif"
+            }
+          ]
+        },
+        {
+          "id": "karashi-renkon",
+          "kind": "savory",
+          "name": {
+            "pt": "Karashi renkon",
+            "ja": "辛子蓮根",
+            "en": "Karashi renkon"
+          },
+          "description": {
+            "pt": "Raiz de lótus crocante com recheio de missô e mostarda forte.",
+            "ja": "シャキッとした蓮根に辛子味噌を詰めた名物。",
+            "en": "Crisp lotus root stuffed with miso and hot mustard."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "mori-josaien",
+              "name": {
+                "pt": "Mori Karashi Renkon",
+                "ja": "森からし蓮根",
+                "en": "Mori Karashi Renkon"
+              },
+              "description": {
+                "pt": "Leve uma porção de Jōsaien para dividir ou guardar.",
+                "ja": "城彩苑店で買って、分けたり持ち帰ったり。",
+                "en": "Pick up a portion at Jōsaien to share or take away."
+              },
+              "addressJa": "熊本県熊本市中央区二の丸1-1-2 桜の馬場 城彩苑",
+              "url": "https://1592.jp/shopif"
+            }
+          ]
+        },
+        {
+          "id": "kokuto-donut-bo",
+          "kind": "sweet",
+          "name": {
+            "pt": "Donuts de açúcar mascavo",
+            "ja": "黒糖ドーナツ棒",
+            "en": "Brown-sugar doughnut sticks"
+          },
+          "description": {
+            "pt": "Donuts em palitos com açúcar mascavo japonês. São fáceis de levar para o trem.",
+            "ja": "黒糖を使った棒状のドーナツ。電車のおやつにも。",
+            "en": "Japanese brown-sugar doughnuts in stick form, easy to take on the train."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "fujibambi-kumamoto",
+              "name": {
+                "pt": "Fujibambi na estação Kumamoto",
+                "ja": "フジバンビ 熊本駅店",
+                "en": "Fujibambi at Kumamoto Station"
+              },
+              "description": {
+                "pt": "No Higo Yokamon Ichiba, junto da saída do Shinkansen.",
+                "ja": "新幹線口の肥後よかモン市場。",
+                "en": "At Higo Yokamon Ichiba on the Shinkansen side."
+              },
+              "addressJa": "熊本県熊本市西区春日3-15-30 肥後よかモン市場",
+              "url": "https://www.fujibambi.co.jp/stores/"
+            }
+          ]
+        },
+        {
+          "id": "jindaiko",
+          "kind": "sweet",
+          "name": {
+            "pt": "Homare no Jindaiko",
+            "ja": "誉の陣太鼓",
+            "en": "Homare no Jindaiko"
+          },
+          "description": {
+            "pt": "Doce de azuki firme por fora, com massa macia de arroz no centro.",
+            "ja": "寒天で固めた小豆餡の中に、やわらかい求肥が入ったお菓子。",
+            "en": "A firm red bean sweet with a soft rice-dough center."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "kobai-kumamoto",
+              "name": {
+                "pt": "Okashi no Kōbai na estação Kumamoto",
+                "ja": "お菓子の香梅 肥後よかモン市場店",
+                "en": "Okashi no Kōbai at Kumamoto Station"
+              },
+              "description": {
+                "pt": "No mesmo mercado da estação que os donuts.",
+                "ja": "ドーナツ棒と同じ駅の市場内。",
+                "en": "In the same station market as the doughnut sticks."
+              },
+              "addressJa": "熊本県熊本市西区春日3-15-30 肥後よかモン市場",
+              "url": "https://www.jrkumamotocity.com/floor/detail/?cd=000236"
+            }
+          ]
         }
       ],
       "shops": [
@@ -3455,6 +3965,86 @@
             }
           ],
           "photo": "jingisukan"
+        },
+        {
+          "id": "marusei-butter-sand",
+          "kind": "sweet",
+          "name": {
+            "pt": "Marusei Butter Sand da Rokkatei",
+            "ja": "六花亭 マルセイバターサンド",
+            "en": "Rokkatei Marusei Butter Sand"
+          },
+          "description": {
+            "pt": "Biscoito recheado com creme de manteiga e passas.",
+            "ja": "バタークリームとレーズンを挟んだビスケット。",
+            "en": "A biscuit sandwich filled with buttercream and raisins."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "jotetsu-chitose",
+              "name": {
+                "pt": "Jotetsu em New Chitose",
+                "ja": "じょうてつ 新千歳空港店",
+                "en": "Jotetsu at New Chitose"
+              },
+              "description": {
+                "pt": "No 2º andar do terminal doméstico. O aeroporto lista o produto, sujeito a estoque.",
+                "ja": "国内線2階。空港の取扱案内に掲載。在庫は店頭で確認。",
+                "en": "On the domestic terminal’s second floor. The airport lists the product, subject to stock."
+              },
+              "addressJa": "北海道千歳市美々 新千歳空港国内線ターミナルビル2F",
+              "url": "https://www.hokkaido-airports.com/en/new-chitose/special/column/hokkaido-butter-sand/"
+            }
+          ]
+        },
+        {
+          "id": "royce-chocolate",
+          "kind": "sweet",
+          "name": {
+            "pt": "Chocolate Royce’",
+            "ja": "ロイズのチョコレート",
+            "en": "Royce’ chocolate"
+          },
+          "description": {
+            "pt": "Escolha uma barra para levar ou um nama chocolate se puder mantê-lo refrigerado.",
+            "ja": "持ち歩くなら板チョコ、冷蔵できるなら生チョコレートを。",
+            "en": "Choose a bar to take with you, or nama chocolate if you can keep it chilled."
+          },
+          "done": false,
+          "venues": [
+            {
+              "id": "royce-chitose",
+              "name": {
+                "pt": "Royce’ em New Chitose",
+                "ja": "ロイズ 新千歳空港店",
+                "en": "Royce’ at New Chitose"
+              },
+              "description": {
+                "pt": "No 2º andar do terminal doméstico, antes da segurança.",
+                "ja": "国内線2階、保安検査前。",
+                "en": "On the domestic terminal’s second floor, before security."
+              },
+              "addressJa": "北海道千歳市美々 新千歳空港国内線ターミナルビル2F",
+              "url": "https://www.hokkaido-airports.com/en/new-chitose/special/column/hokkaido-chocolate/"
+            }
+          ]
+        },
+        {
+          "id": "bocca-yogurt",
+          "kind": "sweet",
+          "name": {
+            "pt": "Iogurte de beber da Bocca",
+            "ja": "牧家 飲むヨーグルト",
+            "en": "Bocca drinking yogurt"
+          },
+          "description": {
+            "pt": "Iogurte espesso de Hokkaido. Procure 牧家 飲むヨーグルト no refrigerador de lojas de produtos locais. A disponibilidade depende da loja.",
+            "ja": "北海道のとろっとした飲むヨーグルト。道産品を扱う店の冷蔵棚で「牧家 飲むヨーグルト」を探そう。品ぞろえは店舗次第。",
+            "en": "A thick drinking yogurt from Hokkaido. Look for 牧家 飲むヨーグルト in the refrigerated section of local-product shops. Stock varies by shop."
+          },
+          "done": false,
+          "venues": []
         }
       ],
       "shops": []
@@ -3736,30 +4326,12 @@
       "number": 2,
       "date": "2027-01-09",
       "title": {
-        "pt": "Ueno e Asakusa",
-        "ja": "上野と浅草",
-        "en": "Ueno and Asakusa"
+        "pt": "Asakusa cedo e uma tarde em Ueno",
+        "ja": "朝の浅草と午後の上野",
+        "en": "Early Asakusa and an afternoon in Ueno"
       },
       "photo": "asakusa",
       "stops": [
-        {
-          "id": "ueno-park",
-          "name": {
-            "pt": "Parque de Ueno e lago Shinobazu",
-            "ja": "上野公園と不忍池",
-            "en": "Ueno Park and Shinobazu Pond"
-          },
-          "done": false,
-          "minutes": 100,
-          "mapQuery": "上野東照宮 上野恩賜公園",
-          "description": {
-            "pt": "Comece pela alameda do parque e veja o portão dourado do Tōshō-gū. Desça ao lago Shinobazu para ver o Bentendō antes de seguir a Asakusa.",
-            "ja": "朝は上野公園の並木道から、上野東照宮の金色の門へ。不忍池まで下りて弁天堂を見てから浅草へ行こう。",
-            "en": "Start on the park's main avenue and see the gilded gate at Tōshō-gū. Walk down to Shinobazu Pond and Bentendō before heading to Asakusa."
-          },
-          "source": "https://www.uenotoshogu.com/spot/",
-          "photo": "stop-ueno-park"
-        },
         {
           "id": "sensoji",
           "name": {
@@ -3772,26 +4344,11 @@
           "addressJa": "東京都台東区浅草2-3-1",
           "mapQuery": "浅草寺 雷門 浅草",
           "description": {
-            "pt": "Passe pelo Kaminarimon e pela Nakamise até o salão principal do Sensō-ji. Vale parar no pátio e olhar a pagoda.",
-            "ja": "雷門から仲見世を抜けて浅草寺の本堂へ。境内で五重塔も眺めよう。",
-            "en": "Walk from Kaminarimon through Nakamise to Sensō-ji’s main hall. Pause in the grounds for a view of the five-story pagoda."
+            "pt": "No sábado, comece pelo Sensō-ji por volta das 8h, se o cansaço da chegada permitir. Passe pelo Kaminarimon e pelo salão principal. Volte pela Nakamise quando as lojas começarem a abrir.",
+            "ja": "土曜は、到着翌日の疲れがなければ朝8時ごろ浅草寺へ。雷門から本堂へお参りし、店が開き始めたら仲見世へ戻ろう。",
+            "en": "On Saturday, aim for Sensō-ji around 8 a.m. if you feel up to it after arriving. See Kaminarimon and the main hall, then return to Nakamise as shops start to open."
           },
-          "source": "https://www.senso-ji.jp/",
-          "travelFrom": {
-            "stopId": "ueno-park",
-            "mode": "metro",
-            "minutes": 25,
-            "line": {
-              "pt": "Linha Ginza",
-              "ja": "銀座線",
-              "en": "Ginza Line"
-            },
-            "note": {
-              "pt": "Do lago, caminhe até o metrô Ueno ou Ueno-hirokoji. Desça em Asakusa e siga as placas para Kaminarimon.",
-              "ja": "不忍池から地下鉄の上野駅か上野広小路駅へ。浅草で降りて雷門の案内へ。",
-              "en": "Walk from the pond to Ueno or Ueno-hirokoji metro station. At Asakusa, follow signs for Kaminarimon."
-            }
-          }
+          "source": "https://www.senso-ji.jp/"
         },
         {
           "id": "nishi-sando",
@@ -3816,47 +4373,31 @@
           "photo": "stop-nishi-sando"
         },
         {
-          "id": "sumida-river",
+          "id": "ueno-park",
           "name": {
-            "pt": "Orla do Sumida e ponte Azumabashi",
-            "ja": "隅田川沿いと吾妻橋",
-            "en": "Sumida waterfront and Azumabashi Bridge"
+            "pt": "Parque de Ueno e lago Shinobazu",
+            "ja": "上野公園と不忍池",
+            "en": "Ueno Park and Shinobazu Pond"
           },
           "done": false,
-          "minutes": 55,
-          "mapQuery": "隅田公園 浅草 吾妻橋",
+          "minutes": 100,
+          "mapQuery": "上野東照宮 上野恩賜公園",
           "description": {
-            "pt": "Caminhe pelo Parque Sumida e veja a Skytree da margem de Asakusa. A ponte Azumabashi dá outra perspectiva do rio. Se ventar, faça um trecho curto e volte para uma pausa em lugar fechado.",
-            "ja": "隅田公園の浅草側を歩き、川越しにスカイツリーを眺めよう。吾妻橋からも別の角度で。風が強ければ短めにして屋内でひと休み。",
-            "en": "Walk through Sumida Park on the Asakusa bank for a view of the Skytree. Azumabashi Bridge gives you another angle. In strong wind, shorten the walk and take a warm break indoors."
+            "pt": "À tarde, escolha o portão dourado do Tōshō-gū e o lago Shinobazu. Para visitar o Museu Nacional, encurte o parque e guarde tempo para uma galeria.",
+            "ja": "午後は上野東照宮の金色の唐門と不忍池へ。博物館に行くなら公園の散歩を短くして、展示室一つ分の時間を取ろう。",
+            "en": "In the afternoon, see the gilded gate at Ueno Tōshō-gū and Shinobazu Pond. If you want to visit the National Museum, shorten the park walk and allow time for one gallery."
           },
+          "source": "https://www.uenotoshogu.com/spot/",
+          "photo": "stop-ueno-park",
           "travelFrom": {
             "stopId": "nishi-sando",
-            "mode": "walk",
-            "minutes": 15
-          },
-          "source": "https://www.gotokyo.org/en/spot/506/index.html",
-          "photo": "stop-sumida-river"
-        },
-        {
-          "id": "asakusa-evening",
-          "name": {
-            "pt": "Asakusa ao anoitecer e jantar",
-            "ja": "夕暮れの浅草と晩ご飯",
-            "en": "Asakusa at dusk and dinner"
-          },
-          "done": false,
-          "minutes": 90,
-          "mapQuery": "浅草 雷門",
-          "description": {
-            "pt": "Faça uma pausa e passe pelo Kaminarimon iluminado no começo da noite. Jante por ali ou volte para Ueno pela linha Ginza.",
-            "ja": "ひと息ついたら、日が暮れるころにライトアップされた雷門へ。近くで夕食か、銀座線で上野に戻ろう。",
-            "en": "Take a break, then see Kaminarimon lit up after dusk. Have dinner nearby or take the Ginza Line back to Ueno."
-          },
-          "travelFrom": {
-            "stopId": "sumida-river",
-            "mode": "walk",
-            "minutes": 12
+            "mode": "metro",
+            "minutes": 30,
+            "line": {
+              "pt": "Linha Ginza",
+              "ja": "銀座線",
+              "en": "Ginza Line"
+            }
           }
         },
         {
@@ -3870,9 +4411,9 @@
           "minutes": 75,
           "mapQuery": "東京国立博物館 本館",
           "description": {
-            "pt": "Se começar cedo em Ueno, escolha uma galeria de arte japonesa no edifício Honkan. Conte com uma chegada mais tarde a Asakusa e deixe a Skytree para outro momento se ficar apertado.",
-            "ja": "上野で早く動けたら、本館で日本美術の展示をひとつ。浅草への到着が遅くなるので、時間が足りなければスカイツリーは別の機会に。",
-            "en": "With an early start in Ueno, pick one Japanese art gallery in the Honkan building. Asakusa will start later, so skip the Skytree if the day gets tight."
+            "pt": "Se ainda houver tempo antes da última entrada, escolha uma galeria do Honkan. Outra janela é 12/1, depois do almoço, se estiver descansado.",
+            "ja": "最終入館に間に合えば、本館で展示室を一つ選ぼう。疲れが取れていたら、1月12日の昼食後に回してもいい。",
+            "en": "If you can make last admission, pick one gallery in the Honkan. January 12 after lunch is another option if you feel rested."
           },
           "travelFrom": {
             "stopId": "ueno-park",
@@ -3882,6 +4423,30 @@
           "source": "https://www.tnm.jp/modules/r_free_page/index.php?id=113-0",
           "optional": true,
           "photo": "stop-ueno-national-museum"
+        },
+        {
+          "id": "sumida-river",
+          "name": {
+            "pt": "Orla do Sumida e ponte Azumabashi",
+            "ja": "隅田川沿いと吾妻橋",
+            "en": "Sumida waterfront and Azumabashi Bridge"
+          },
+          "done": false,
+          "minutes": 35,
+          "mapQuery": "隅田公園 浅草 吾妻橋",
+          "description": {
+            "pt": "Caminhe pelo Parque Sumida e veja a Skytree da margem de Asakusa. A ponte Azumabashi dá outra perspectiva do rio. Se ventar, faça um trecho curto e volte para uma pausa em lugar fechado.",
+            "ja": "隅田公園の浅草側を歩き、川越しにスカイツリーを眺めよう。吾妻橋からも別の角度で。風が強ければ短めにして屋内でひと休み。",
+            "en": "Walk through Sumida Park on the Asakusa bank for a view of the Skytree. Azumabashi Bridge gives you another angle. In strong wind, shorten the walk and take a warm break indoors."
+          },
+          "travelFrom": {
+            "stopId": "nishi-sando",
+            "mode": "walk",
+            "minutes": 15
+          },
+          "source": "https://www.gotokyo.org/en/spot/506/index.html",
+          "photo": "stop-sumida-river",
+          "optional": true
         },
         {
           "id": "skytree-town",
@@ -3906,6 +4471,28 @@
           "source": "https://www.tokyo-skytree.jp/en/",
           "optional": true,
           "photo": "stop-skytree-town"
+        },
+        {
+          "id": "asakusa-evening",
+          "name": {
+            "pt": "Asakusa ao anoitecer e jantar",
+            "ja": "夕暮れの浅草と晩ご飯",
+            "en": "Asakusa at dusk and dinner"
+          },
+          "done": false,
+          "minutes": 90,
+          "mapQuery": "浅草 雷門",
+          "description": {
+            "pt": "Se quiser ver o Kaminarimon iluminado, use esta parada como alternativa à tarde em Ueno. Jante em Asakusa e volte de Ginza quando quiser.",
+            "ja": "ライトアップされた雷門が見たければ、午後の上野の代わりに浅草に残ろう。夕食のあと、銀座線で上野へ。",
+            "en": "If you want to see Kaminarimon lit up, stay in Asakusa in place of the Ueno afternoon. Have dinner there and take the Ginza Line back when ready."
+          },
+          "travelFrom": {
+            "stopId": "nishi-sando",
+            "mode": "walk",
+            "minutes": 10
+          },
+          "optional": true
         }
       ],
       "foodIds": [
@@ -5295,9 +5882,9 @@
           "minutes": 25,
           "mapQuery": "JR名古屋駅",
           "description": {
-            "pt": "Com a mala enviada direto a Quioto, siga para o castelo. Use armário ou balcão na estação só se tiver trazido bagagem grande; anote onde deixou.",
-            "ja": "京都の宿へ荷物を送ったならそのままお城へ。大きな荷物を持参した場合だけ、駅のロッカーや預かり所を使い、場所を控えよう。",
-            "en": "If your bag went straight to Kyoto, continue to the castle. Use a station locker or baggage counter only if carrying a large bag; make a note of the location."
+            "pt": "Com a mala enviada direto a Quioto, siga para o castelo. Se precisar, use um armário e anote onde deixou a mala. Se chegar cedo e estiver com fome, peça uma torrada ogura perto da estação.",
+            "ja": "荷物を京都に送っていればそのままお城へ。ロッカーを使うなら場所をメモ。早く着いて小腹が空いたら駅周辺で小倉トーストを。",
+            "en": "Head to the castle if your luggage is going straight to Kyoto. If you use a locker, note its location. If you arrive early and hungry, get ogura toast near the station."
           },
           "source": "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/6074/"
         },
@@ -5345,9 +5932,9 @@
           "minutes": 95,
           "mapQuery": "大須観音",
           "description": {
-            "pt": "Visite o templo, atravesse a galeria comercial e pare para miso katsu se estiver com fome. A livraria fica a poucos minutos da entrada.",
-            "ja": "大須観音から商店街へ。お腹が空いたら味噌かつでお昼。本屋は入口から数分。",
-            "en": "See Ōsu Kannon, walk through the shopping arcade and try miso katsu if hungry. The bookstore is a few minutes away."
+            "pt": "Visite o templo, almoce miso katsu no Yabaton e passe na Aoyagi para comprar uirō. Se quiser guardar apetite para a estação, faça um almoço leve em Ōsu.",
+            "ja": "大須観音にお参りしたら、矢場とんで味噌カツ、青柳総本家でういろう。駅でしっかり食べるなら、大須では軽めに。",
+            "en": "Visit the temple, have miso katsu at Yabaton, and pick up uirō at Aoyagi. Go for a lighter lunch in Ōsu if you want a bigger meal at the station."
           },
           "travelFrom": {
             "stopId": "nagoya-castle",
@@ -5365,6 +5952,38 @@
             }
           },
           "source": "https://www.osu-kannon.jp/"
+        },
+        {
+          "id": "nagoya-retrieve",
+          "name": {
+            "pt": "Sabores na estação e trem para Quioto",
+            "ja": "名古屋駅で名物を食べて京都へ",
+            "en": "Station specialties and train to Kyoto"
+          },
+          "done": false,
+          "minutes": 85,
+          "mapQuery": "JR名古屋駅 名古屋うまいもん通り 太閤通口",
+          "description": {
+            "pt": "Escolha um jantar perto do trem. Experimente o Taiwan ramen picante no Misen, hitsumabushi no Maruya ou uma opção mais rápida como kishimen. Com folga, procure Tabimakura e tente o Piyorin na fornada que couber. Recupere a mala, se guardou, e preserve o horário da partida.",
+            "ja": "新幹線に近い店で夕食を一つ。味仙の辛い台湾ラーメン、まるやのひつまぶし、さっと食べるならきしめん。時間に余裕があれば旅まくらを買い、ぴよりんの販売時間が合えば寄ろう。荷物を預けたら回収して、列車に間に合うように。",
+            "en": "Choose one dinner near the train: spicy Taiwan ramen at Misen, hitsumabushi at Maruya, or a quicker bowl of kishimen. With time to spare, pick up Tabimakura and try for a Piyorin release that fits. Collect any stored luggage and protect your departure time."
+          },
+          "travelFrom": {
+            "stopId": "osu-kannon",
+            "mode": "metro",
+            "minutes": 28,
+            "line": {
+              "pt": "Tsurumai + Higashiyama",
+              "ja": "鶴舞線＋東山線",
+              "en": "Tsurumai and Higashiyama"
+            },
+            "note": {
+              "pt": "De Ōsu Kannon, troque em Fushimi para Nagoya.",
+              "ja": "大須観音から伏見経由で名古屋へ。",
+              "en": "From Ōsu Kannon, change at Fushimi for Nagoya."
+            }
+          },
+          "source": "https://www.nsk-eki.com/nagoya/"
         },
         {
           "id": "osu-mystery",
@@ -5387,44 +6006,21 @@
             "mode": "walk",
             "minutes": 6
           },
-          "source": "https://www.wakasa.jp/np/mystery_letter/"
-        },
-        {
-          "id": "nagoya-retrieve",
-          "name": {
-            "pt": "Hitsumabushi e trem para Quioto",
-            "ja": "ひつまぶしを食べて京都へ",
-            "en": "Hitsumabushi and train to Kyoto"
-          },
-          "done": false,
-          "minutes": 85,
-          "mapQuery": "まるや本店 JR名古屋駅店",
-          "description": {
-            "pt": "Na estação, prove a enguia ao estilo de Nagoya se houver tempo para a fila. Recupere a mala só se usou armário. Siga a Quioto para check-in e descanso.",
-            "ja": "駅で待ち時間に余裕があれば名古屋のひつまぶしを。預けた荷物があれば回収して、京都でチェックイン。",
-            "en": "If the wait fits, try Nagoya-style eel at the station. Pick up bags only if you used a locker, then take the train to Kyoto and check in."
-          },
-          "travelFrom": {
-            "stopId": "osu-mystery",
-            "mode": "metro",
-            "minutes": 28,
-            "line": {
-              "pt": "Tsurumai + Higashiyama",
-              "ja": "鶴舞線＋東山線",
-              "en": "Tsurumai and Higashiyama"
-            },
-            "note": {
-              "pt": "De Ōsu Kannon, troque em Fushimi para Nagoya.",
-              "ja": "大須観音から伏見経由で名古屋へ。",
-              "en": "From Ōsu Kannon, change at Fushimi for Nagoya."
-            }
-          },
-          "source": "https://www.maruya-honten.com/shop/nagoya-jrmeieki/"
+          "source": "https://www.wakasa.jp/np/mystery_letter/",
+          "optional": true
         }
       ],
       "foodIds": [
         "miso-katsu",
+        "taiwan-ramen",
         "hitsumabushi",
+        "kishimen",
+        "miso-nikomi-udon",
+        "miso-oden",
+        "ogura-toast",
+        "aoyagi-uiro",
+        "tabimakura",
+        "piyorin",
         "kaeru-manju"
       ],
       "shopIds": [
@@ -5479,13 +6075,13 @@
             "en": "Fushimi Inari and the red torii gates"
           },
           "done": false,
-          "minutes": 85,
+          "minutes": 55,
           "addressJa": "京都府京都市伏見区深草薮之内町68",
           "mapQuery": "伏見稲荷大社 表参道",
           "description": {
-            "pt": "Mire chegar por volta das 8h. Da estação de Quioto, pegue um JR local da linha Nara até Inari. Atravesse os Senbon Torii até o santuário interno Okusha e volte dali para chegar ao Kiyomizu ainda de manhã.",
-            "ja": "8時ごろ着くつもりで、京都駅からJR奈良線の普通で稲荷へ。千本鳥居を通って奥社奉拝所まで行ったら折り返し、午前のうちに清水寺へ向かおか。",
-            "en": "Aim to arrive around 8:00. From Kyoto Station, take a local JR Nara Line train to Inari. Go through Senbon Torii to the Okusha inner shrine, then turn back to reach Kiyomizu-dera in the morning."
+            "pt": "Mire chegar às 7h30. Pegue um JR local da estação de Quioto até Inari, atravesse os Senbon Torii e vire de volta no Okusha. Se sair tarde, vá direto ao Kiyomizu-dera e deixe os portais curtos para outro horário.",
+            "ja": "朝7時半を目安に京都駅からJR奈良線の普通で稲荷へ。千本鳥居をくぐり、奥社奉拝所で折り返そ。出発が遅れたら清水寺を先にして、鳥居は別の時間に。",
+            "en": "Aim to arrive at 7:30 a.m. on a local JR train from Kyoto Station to Inari. Walk through Senbon Torii and turn around at Okusha. If you start late, go straight to Kiyomizu-dera and save the short torii walk for another time."
           },
           "source": "https://inari.jp/trip/map01/"
         },
@@ -5501,9 +6097,9 @@
           "addressJa": "京都府京都市東山区清水1-294",
           "mapQuery": "清水寺 仁王門",
           "description": {
-            "pt": "Chegue no fim da manhã para ver o portão Niōmon, a varanda de madeira e a encosta. Se a fila estiver curta, desça até a fonte Otowa na saída.",
-            "ja": "午前のうちに仁王門をくぐって、清水の舞台から山の景色を見よか。列が短ければ、帰りに音羽の滝にも寄ってみて。",
-            "en": "Arrive in the late morning to see the Niōmon gate, the wooden terrace and the hillside. If the line is short, visit Otowa Waterfall on the way out."
+            "pt": "Mire chegar até 10h e preserve a visita antes do meio-dia. Veja o portão Niōmon e a varanda de madeira. Desça à fonte Otowa se a fila estiver curta.",
+            "ja": "10時ごろまでを目安に、午前中に清水寺へ。仁王門と清水の舞台を見て、列が短ければ音羽の滝にも寄ろう。",
+            "en": "Aim to arrive by 10 a.m. and protect your visit before noon. See Niōmon Gate and the wooden terrace. Visit Otowa Falls if the line is short."
           },
           "travelFrom": {
             "stopId": "fushimi-inari",
@@ -5520,7 +6116,7 @@
               "en": "Walk from the shrine to Keihan Fushimi-inari Station. Get off at Kiyomizu-Gojō and allow about 25 minutes on foot, uphill toward the end."
             }
           },
-          "source": "https://www.kiyomizudera.or.jp/access/index.html"
+          "source": "https://www.kiyomizudera.or.jp/en/location/"
         },
         {
           "id": "ninenzaka",
@@ -5552,12 +6148,12 @@
             "en": "Yasaka Shrine and Maruyama Park"
           },
           "done": false,
-          "minutes": 70,
+          "minutes": 45,
           "mapQuery": "八坂神社 円山公園",
           "description": {
-            "pt": "Siga pela Nene-no-Michi até o Parque Maruyama. Atravesse o parque e veja o pátio e as lanternas do santuário Yasaka antes de descer para Gion.",
-            "ja": "ねねの道を通って円山公園へ。公園を抜けたら八坂神社の境内と提灯を見て、祇園へ下りよか。",
-            "en": "Follow Nene-no-Michi to Maruyama Park. Cross the park to see the courtyard and lanterns of Yasaka Shrine before heading down to Gion."
+            "pt": "Passe pelo pátio e pelas lanternas de Yasaka a caminho de Gion. Faça a volta pelo Parque Maruyama se a manhã tiver corrido bem.",
+            "ja": "祇園への途中で八坂神社の境内と提灯を見よう。午前が順調なら円山公園にも寄ってこ。",
+            "en": "See Yasaka Shrine’s courtyard and lanterns on the way to Gion. Add Maruyama Park if the morning went smoothly."
           },
           "travelFrom": {
             "stopId": "ninenzaka",
@@ -6450,11 +7046,11 @@
           },
           "done": false,
           "minutes": 70,
-          "mapQuery": "梅田駅 大阪駅",
+          "mapQuery": "新梅田食道街 大阪 梅田",
           "description": {
-            "pt": "Faça uma pausa para kitsune udon ou outro almoço quente perto da estação. Depois, passe pela região de Umekita antes de subir ao mirante.",
-            "ja": "駅の近くできつねうどんなど温かい昼ご飯を。食べたあとは展望台へ行く前にうめきたを歩こう。",
-            "en": "Take a break for kitsune udon or another warm lunch near the station. Explore Umekita before heading to the observatory."
+            "pt": "Passe na Shin-Umeda Shokudōgai para provar takoyaki no Hanadako e alguns espetinhos no Matsuba. Os dois ficam na mesma galeria. Se quiser sentar para comer, guarde um deles para depois e almoce udon.",
+            "ja": "新梅田食道街で、はなだこのたこ焼きと松葉の串カツを少しずつ。座って食べたいなら、どちらかを後に回してうどんにしよう。",
+            "en": "Stop at Shin-Umeda Shokudōgai for Hanadako’s takoyaki and a few Matsuba skewers. Both are in the same arcade. If you’d prefer a sit-down meal, get udon and save one of the snacks for later."
           },
           "travelFrom": {
             "stopId": "nakanoshima-evening",
@@ -6466,7 +7062,7 @@
               "en": "Walk toward Osaka Station. For a shorter walk, take the Midōsuji Line from Yodoyabashi to Umeda."
             }
           },
-          "source": "https://www.d-imai.com/shops/hankyuumeda/"
+          "source": "https://metronine.osaka/en/spot-details/?spot_id=15609370653683"
         },
         {
           "id": "umeda-sky-evening",
@@ -6512,6 +7108,8 @@
         }
       ],
       "foodIds": [
+        "takoyaki",
+        "kushikatsu",
         "kitsune-udon",
         "butaman"
       ],
@@ -6559,9 +7157,9 @@
           "addressJa": "大阪府大阪市此花区桜島2-1-33",
           "mapQuery": "ユニバーサル・スタジオ・ジャパン 入場ゲート",
           "description": {
-            "pt": "Compre Studio Pass para 25/1 e confira os fechamentos. Para Super Nintendo World, cadastre o ingresso no app e verifique acesso com horário após entrar. Express Pass só se o tempo de fila justificar o preço.",
-            "ja": "1/25のスタジオ・パスと運休情報を確認。スーパー・ニンテンドー・ワールドは入場券を公式アプリに登録し、入園後の整理券をチェック。エクスプレス・パスは待ち時間と予算で。",
-            "en": "Buy a Jan 25 Studio Pass and check ride closures. Register the ticket in the official app and check timed entry for Super Nintendo World after entering. Consider Express Pass only if the time saved is worth the cost."
+            "pt": "Antes de sair do hotel, baixe o app oficial da USJ e cadastre o Studio Pass. Depois de passar pela catraca, confira no app se o Super Nintendo World exige entrada com horário e solicite a vaga se necessário. Consulte os horários e fechamentos do parque para 25/1.",
+            "ja": "ホテルを出る前にUSJ公式アプリを入れてスタジオ・パスを登録。入園後にスーパー・ニンテンドー・ワールドの整理券が必要か確認し、必要ならアプリで取得しよう。1月25日の営業時間と休止情報も確認。",
+            "en": "Download the official USJ app and register your Studio Pass before leaving the hotel. After entering the park, check whether Super Nintendo World needs a timed ticket and request one in the app if needed. Check park hours and closures for January 25."
           },
           "travelFrom": {
             "stopId": "universal-city",
@@ -6573,7 +7171,7 @@
               "en": "Walk through CityWalk to the entrance; allow extra time for the queue."
             }
           },
-          "source": "https://www.usj.co.jp/web/en/us/park-guide/schedule/park-hour/"
+          "source": "https://www.usj.co.jp/web/en/us/enjoy/numbered-ticket"
         },
         {
           "id": "ucw",
@@ -6672,70 +7270,21 @@
           "minutes": 95,
           "mapQuery": "神戸 南京町 広場",
           "description": {
-            "pt": "Chegue no meio da tarde e prove um butaman ou o cheesecake quente. Se a caminhada atrasar, fique só na Chinatown.",
-            "ja": "午後半ばに着いて豚饅か熱々チーズケーキ。遅くなったら南京町だけでも。",
-            "en": "Arrive mid-afternoon for a pork bun or hot cheesecake. If running late, keep it to Chinatown."
+            "pt": "Depois do castelo, pegue o Special Rapid até Sannomiya e caminhe até Motomachi. Faça de Nankinmachi o único bairro da tarde. Prove um butaman ou cheesecake quente. Se o castelo atrasar muito ou faltar energia, volte direto a Osaka.",
+            "ja": "お城のあとは新快速で三ノ宮へ。元町まで歩いて、午後は南京町を中心に。豚まんか温かいチーズケーキを。姫路で時間がかかったり疲れたりしたら、そのまま大阪へ戻ってもいい。",
+            "en": "After the castle, take the Special Rapid to Sannomiya and walk to Motomachi. Keep the afternoon centered on Nankinmachi and try a pork bun or warm cheesecake. If Himeji runs late or you are tired, head straight back to Osaka."
           },
           "travelFrom": {
             "stopId": "himeji-jo",
             "mode": "train",
             "minutes": 100,
             "line": {
-              "pt": "JR Kobe Line Special Rapid",
-              "ja": "JR神戸線 新快速",
-              "en": "JR Kobe Line Special Rapid"
-            },
-            "note": {
-              "pt": "Volte a pé para JR Himeji, pegue o Special Rapid até Sannomiya e caminhe a Motomachi ou troque para o local.",
-              "ja": "姫路駅まで歩き、新快速で三ノ宮へ。元町までは徒歩か普通に乗り換え。",
-              "en": "Walk back to JR Himeji, take the Special Rapid to Sannomiya and walk or transfer to a local for Motomachi."
+              "pt": "Linha JR Kobe · Special Rapid até Sannomiya",
+              "ja": "JR神戸線 新快速で三ノ宮へ",
+              "en": "JR Kobe Line Special Rapid to Sannomiya"
             }
           },
           "source": "https://www.nankinmachi.or.jp/"
-        },
-        {
-          "id": "meriken",
-          "name": {
-            "pt": "Meriken Park",
-            "ja": "メリケンパーク",
-            "en": "Meriken Park"
-          },
-          "done": false,
-          "minutes": 65,
-          "mapQuery": "神戸 メリケンパーク",
-          "description": {
-            "pt": "Caminhe pela orla ainda com luz e veja a Port Tower por fora. Se o vento estiver forte, encurte a parada e siga para o jantar.",
-            "ja": "明るいうちに港を歩き、ポートタワーを外から。風が強ければ短めにして夕食へ。",
-            "en": "Walk the waterfront in daylight and see the Port Tower from outside. In strong wind, shorten the stop and head for dinner."
-          },
-          "travelFrom": {
-            "stopId": "nankinmachi",
-            "mode": "walk",
-            "minutes": 17
-          },
-          "source": "https://www.feel-kobe.jp/facilities/00000000014/"
-        },
-        {
-          "id": "sannomiya-dinner",
-          "name": {
-            "pt": "Sannomiya: jantar e volta a Osaka",
-            "ja": "三宮で夕食、大阪へ",
-            "en": "Dinner in Sannomiya and return to Osaka"
-          },
-          "done": false,
-          "minutes": 90,
-          "mapQuery": "三宮駅 ステーキランド神戸館",
-          "description": {
-            "pt": "Se quiser provar carne Kobe, esta é a melhor janela para jantar; um lanche em Nankinmachi também funciona. Volte pela JR ou pela Hanshin para Namba.",
-            "ja": "神戸牛を味わうならここで晩ご飯。南京町で軽めに食べるのもよし。JRか阪神で大阪へ。",
-            "en": "This is the dinner window if you want Kobe beef; a lighter Chinatown meal also works. Return by JR or Hanshin to Namba."
-          },
-          "travelFrom": {
-            "stopId": "meriken",
-            "mode": "walk",
-            "minutes": 26
-          },
-          "source": "https://steakland.jp/content/"
         },
         {
           "id": "kokoen",
@@ -6760,6 +7309,52 @@
           "source": "https://www.himeji-machishin.jp/ryokka/kokoen/",
           "optional": true,
           "photo": "stop-kokoen"
+        },
+        {
+          "id": "meriken",
+          "name": {
+            "pt": "Meriken Park",
+            "ja": "メリケンパーク",
+            "en": "Meriken Park"
+          },
+          "done": false,
+          "minutes": 35,
+          "mapQuery": "神戸 メリケンパーク",
+          "description": {
+            "pt": "Se ainda houver luz e vontade de caminhar, estenda de Nankinmachi até a orla para ver a Port Tower por fora. Volte por Motomachi ou siga para Sannomiya se tiver jantar marcado.",
+            "ja": "まだ明るくて歩けそうなら、南京町から海辺へ出てポートタワーを外から見よう。元町へ戻るか、夕食の予定があれば三宮へ。",
+            "en": "If daylight and energy remain, walk from Nankinmachi to the waterfront to see Port Tower from outside. Return via Motomachi or continue to Sannomiya if you have dinner plans."
+          },
+          "travelFrom": {
+            "stopId": "nankinmachi",
+            "mode": "walk",
+            "minutes": 17
+          },
+          "source": "https://www.feel-kobe.jp/facilities/00000000014/",
+          "optional": true
+        },
+        {
+          "id": "sannomiya-dinner",
+          "name": {
+            "pt": "Sannomiya: jantar e volta a Osaka",
+            "ja": "三宮で夕食、大阪へ",
+            "en": "Dinner in Sannomiya and return to Osaka"
+          },
+          "done": false,
+          "minutes": 90,
+          "mapQuery": "三宮駅 ステーキランド神戸館",
+          "description": {
+            "pt": "Caminhe até Sannomiya para jantar carne Kobe se estiver com fome e quiser estender o dia. Se já comeu em Nankinmachi, pode voltar direto a Namba pela Hanshin de Motomachi em um serviço direto ou com conexão.",
+            "ja": "夕食も神戸で食べるなら三宮まで歩いて神戸牛を。南京町で済ませたら、阪神元町から直通または乗り継ぎで大阪難波へ戻ろう。",
+            "en": "Walk to Sannomiya for Kobe beef if you're hungry and want to extend the day. If you already ate in Nankinmachi, take Hanshin from Motomachi to Osaka-Namba, changing trains if needed."
+          },
+          "travelFrom": {
+            "stopId": "nankinmachi",
+            "mode": "walk",
+            "minutes": 20
+          },
+          "source": "https://steakland.jp/content/",
+          "optional": true
         }
       ],
       "foodIds": [
@@ -7023,9 +7618,9 @@
           "minutes": 95,
           "mapQuery": "宮島 表参道商店街",
           "description": {
-            "pt": "Escolha anago-meshi ou ostras grelhadas e prove um momiji manjū quente. Se chegar muito cedo para a maré, caminhe um pouco pela galeria antes do santuário.",
-            "ja": "あなごめしか焼きがきを選んで、揚げたてもみじも。潮まで時間があれば先に表参道を少し歩こう。",
-            "en": "Choose anago rice or grilled oysters, then try a hot momiji manjū. If early for the tide, browse Omotesandō before visiting the shrine."
+            "pt": "Para o almoço, escolha anago-don no Umeyama ou anago-meshi no Hayashi. Pare no Momijidō para um age momiji frito na hora. Se quiser onigiri de ostra, compre no etto depois do ferry de volta a Miyajimaguchi.",
+            "ja": "お昼は梅山のあなご丼か、はやしのあなごめし。紅葉堂で揚げたての揚げもみじを。牡蠣のおむすびは帰りのフェリーを降りてから宮島口のettoで。",
+            "en": "For lunch, choose anago-don at Umeyama or anago-meshi at Hayashi. Stop at Momijidō for a freshly fried age momiji. For an oyster rice ball, stop at etto after taking the ferry back to Miyajimaguchi."
           },
           "travelFrom": {
             "stopId": "itsukushima",
@@ -7114,8 +7709,9 @@
       ],
       "foodIds": [
         "anago-meshi",
-        "yakigaki",
-        "momiji-manju"
+        "momiji-manju",
+        "oyster-onigiri",
+        "yakigaki"
       ]
     },
     {
@@ -7368,9 +7964,9 @@
           "minutes": 95,
           "mapQuery": "桜の馬場 城彩苑",
           "description": {
-            "pt": "Volte do porto para Kumamoto na hora do almoço. Prove um lámen com alho tostado pelo centro e siga para Jōsaien, aos pés do castelo. Se chegar mais tarde, encurte o almoço e coma um ikinari dango no caminho.",
-            "ja": "お昼ごろ港を出て熊本市内へ。焦がしにんにくがきいた熊本ラーメンを食べたら、城彩苑へ。到着が遅くなったら昼食は短めにして、いきなり団子をつまもう。",
-            "en": "Leave the port around lunchtime for downtown Kumamoto. Try roasted-garlic ramen, then visit Jōsaien at the foot of the castle. If running late, keep lunch short and grab an ikinari dango on the way."
+            "pt": "Depois do porto, almoce em Jōsaien para ficar perto do castelo. Escolha uma tigela de akaushi e, se quiser, prove karashi renkon. Se chegar tarde, faça um lanche e vá direto ao castelo. Deixe o lámen ou o taipien para depois, se der tempo.",
+            "ja": "港から戻ったらお城に近い城彩苑で昼食。あか牛丼やからし蓮根を。到着が遅れたら軽く食べて先にお城へ。ラーメンや太平燕は時間があればそのあとで。",
+            "en": "After the port, have lunch in Jōsaien to stay close to the castle. Try an akaushi beef bowl and, if you like, mustard lotus root. If you arrive late, have a snack and go straight to the castle. Save ramen or taipien for later if time allows."
           },
           "travelFrom": {
             "stopId": "kumamon-port-yatsushiro",
@@ -7422,9 +8018,9 @@
           "minutes": 15,
           "mapQuery": "博多駅",
           "description": {
-            "pt": "Volte de bonde à JR Kumamoto e pegue um Shinkansen para Hakata no fim da tarde ou depois do jantar.",
-            "ja": "市電で熊本駅へ戻り、夕方か晩ご飯のあとに新幹線で博多へ。",
-            "en": "Take the tram back to JR Kumamoto and catch a Shinkansen to Hakata in the late afternoon or after dinner."
+            "pt": "Na volta, passe no Higo Yokamon Ichiba, na estação JR Kumamoto, para comprar os donuts de açúcar mascavo e o Jindaiko. Se quiser jantar antes do trem, lámen na estação é a opção mais simples.",
+            "ja": "JR熊本駅の肥後よかモン市場で黒糖ドーナツ棒と陣太鼓を。新幹線の前に夕食を取るなら、駅のラーメンが手軽。",
+            "en": "At JR Kumamoto Station, pick up brown-sugar doughnut sticks and Jindaiko at Higo Yokamon Ichiba. If you want dinner before the train, ramen at the station is the simplest option."
           },
           "travelFrom": {
             "stopId": "kumamoto-castle",
@@ -7469,8 +8065,13 @@
         }
       ],
       "foodIds": [
+        "akaushi",
+        "karashi-renkon",
         "kumamoto-ramen",
-        "ikinari-dango"
+        "taipien",
+        "ikinari-dango",
+        "kokuto-donut-bo",
+        "jindaiko"
       ],
       "shopIds": [
         "kumamon-village"
@@ -7669,9 +8270,9 @@
           "minutes": 75,
           "mapQuery": "長崎新地中華街",
           "description": {
-            "pt": "Passe pelas portas do bairro. Faça uma refeição simples aqui ou deixe o champon para o Shikairō, aos pés de Glover. A edição de 2027 do festival só começa em 5/2.",
-            "ja": "中華街の門をひと回り。ここで気軽に食べるか、グラバー園下の四海樓へ。2027年のランタンフェスティバルは2/5から。",
-            "en": "Walk between the neighborhood gates. Eat here or save champon for Shikairō below Glover Garden. The 2027 Lantern Festival starts Feb 5."
+            "pt": "Em Shinchi, escolha champon ou sara udon. Se estiver acompanhado, peça um de cada para dividir. Compre castella na Fukusaya antes de seguir para a ladeira de Glover. Se preferir almoçar no Shikairō, aos pés da ladeira, confira a fila e a hora da última entrada.",
+            "ja": "新地でちゃんぽんか皿うどんを。二人なら一皿ずつ頼んで分けよう。グラバー園へ向かう前に福砂屋でカステラを。坂の下の四海樓でお昼にするなら、行列と最終入店の時間を確認。",
+            "en": "In Shinchi, pick champon or sara udon. If you’re with someone, order one of each to share. Pick up castella at Fukusaya before heading uphill to Glover Garden. If you’d rather have lunch at Shikairō at the foot of the hill, check the queue and last admission time."
           },
           "travelFrom": {
             "stopId": "dejima",
@@ -7787,9 +8388,9 @@
           "minutes": 45,
           "mapQuery": "かさの家 太宰府 宰府2-7-24",
           "description": {
-            "pt": "Volte pelas lojinhas da rua principal e pare na Kasanoya para comer um mochi quente com recheio de azuki.",
-            "ja": "参道のお店をのぞきながら駅の方へ。かさの家で、あんの入った熱々の梅ヶ枝餅を食べよう。",
-            "en": "Browse the shops on the way back to the station and stop at Kasanoya for a warm red-bean rice cake."
+            "pt": "Prove um umegae mochi quente com azuki na Kasanoya. Se escolher o Museu Nacional de Kyushu, visite-o logo depois do santuário e faça esta parada no caminho de volta.",
+            "ja": "かさの家であん入りの焼きたて梅ヶ枝餅を。九州国立博物館に行くなら、天満宮のあとに寄ってから参道に戻ろう。",
+            "en": "Try a hot umegae mochi filled with red bean paste at Kasanoya. If you choose the Kyushu National Museum, visit it right after the shrine and stop here on your way back."
           },
           "travelFrom": {
             "stopId": "dazaifu-tenmangu",
@@ -7862,6 +8463,30 @@
             }
           },
           "source": "https://rx93ff-gundam-statue.jp/en/"
+        },
+        {
+          "id": "kyushu-national-museum",
+          "name": {
+            "pt": "Museu Nacional de Kyushu",
+            "ja": "九州国立博物館",
+            "en": "Kyushu National Museum"
+          },
+          "description": {
+            "pt": "Se tiver mais uma hora em Dazaifu, passe pelo túnel junto ao Tenmangū e visite a exposição de intercâmbio cultural no 4º andar. Escolha o museu no lugar de Ōhori e Maizuru ou do passeio em Tenjin. Confira os avisos de funcionamento.",
+            "ja": "太宰府でもう1時間取れそうなら、天満宮そばのトンネルを通って4階の文化交流展へ。大濠・舞鶴や天神の散策と入れ替えて、開館情報を確認しよう。",
+            "en": "If you have another hour in Dazaifu, take the tunnel by Tenmangū to the Cultural Exchange Exhibition on the fourth floor. Swap it in for Ōhori and Maizuru or the Tenjin stroll. Check opening notices."
+          },
+          "done": false,
+          "minutes": 60,
+          "addressJa": "福岡県太宰府市石坂4-7-2",
+          "mapQuery": "九州国立博物館 太宰府",
+          "source": "https://www.kyuhaku.jp/exhibition/exhibition_info01.html",
+          "optional": true,
+          "travelFrom": {
+            "stopId": "dazaifu-tenmangu",
+            "mode": "walk",
+            "minutes": 12
+          }
         },
         {
           "id": "ohori",
@@ -8086,9 +8711,9 @@
           "minutes": 50,
           "mapQuery": "新千歳空港駅 国内線",
           "description": {
-            "pt": "Ao pousar, retire as malas e confira avisos de neve antes de ir à estação no subsolo. Se o trem estiver suspenso, verifique o ônibus do aeroporto e o tempo de estrada.",
-            "ja": "荷物を受け取ったら雪の運行情報を確認し、地下のJR駅へ。運休なら空港バスの運行と道路状況を確認。",
-            "en": "Collect your bags and check snow disruption before heading to the basement JR station. If trains are suspended, check airport buses and road conditions."
+            "pt": "Retire a mala e confira a operação da JR. Se pousar cedo e as lojas estiverem abertas, procure Marusei Butter Sand e chocolate Royce’ no 2º andar do terminal doméstico. Deixe as compras para Sapporo ou a volta se pousar tarde ou se a neve atrapalhar o transporte.",
+            "ja": "荷物を受け取ったらJRの運行を確認。早く着いて店が開いていれば、国内線2階でマルセイバターサンドとロイズのチョコを。夜着や雪で移動が乱れたら、買い物は札幌か帰りに。",
+            "en": "Collect your luggage and check JR service. If you land early and shops are open, look for Marusei Butter Sand and Royce’ chocolate on the domestic terminal’s second floor. Save shopping for Sapporo or the return flight if you land late or snow disrupts transport."
           },
           "source": "https://www.jrhokkaido.co.jp/airport/index.html"
         },
@@ -8153,7 +8778,10 @@
         }
       ],
       "foodIds": [
-        "sapporo-miso-ramen"
+        "sapporo-miso-ramen",
+        "marusei-butter-sand",
+        "royce-chocolate",
+        "bocca-yogurt"
       ],
       "photo": "sapporo-miso-ramen"
     },

@@ -8,7 +8,7 @@ Run `npx -y inspo-mcp install --dry-run` to preview supported clients, then run 
 
 ## Tailwind CSS
 
-Use a documentation MCP such as Context7 for Tailwind CSS. Query `tailwindcss` for the version in the target package and the specific topic, such as theme variables or responsive utilities. Use the official Tailwind docs when the MCP is unavailable. [Context7 setup](https://context7.com/docs/installation) · [Tailwind CSS installation](https://tailwindcss.com/docs/installation)
+Use the official Tailwind CSS documentation for the version installed in the target package. [Tailwind CSS documentation](https://tailwindcss.com/docs)
 
 ## shadcn and Magic UI
 

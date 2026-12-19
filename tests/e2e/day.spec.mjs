@@ -64,7 +64,7 @@ test('stamps survive reload and can be undone without losing the description', a
 test('the mobile map is above the photograph and visible without scrolling', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('./#/pt/dia/asakusa');
-  const map = page.getByRole('link', { name: /Abrir mapa.*Parque/ });
+  const map = page.getByRole('link', { name: 'Abrir mapa · ' + day.stops[0].name.pt });
   await expect(map).toBeInViewport();
   const photo = page.locator('.day-feature > figure img');
   expect((await map.boundingBox()).y).toBeLessThan((await photo.boundingBox()).y);
@@ -86,6 +86,11 @@ test('Kamakura photos appear with their stops and enlarge by keyboard', async ({
 
 test('Ueno stop photos stay compact and follow the main photo on mobile', async ({ page }) => {
   await page.goto('./#/en/dia/asakusa');
+  await page.getByRole('button', { name: 'Enable stamps on this device' }).click();
+  const park = day.stops.find(stop => stop.id === 'ueno-park');
+  for (const stop of day.stops.slice(0, day.stops.indexOf(park))) {
+    await page.getByRole('button', { name: 'Stamp visit · ' + stop.name.en }).click();
+  }
   const main = page.locator('.day-feature > .photo img');
   const stops = page.locator('.day-feature .day-stop-photos img');
   await expect(stops).toHaveCount(2);
