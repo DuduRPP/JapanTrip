@@ -136,3 +136,6 @@ h1.directory-tabs { display: flex; gap: 1.3rem; font: 400 clamp(2.2rem,5vw,3.8re
 .timeline-panel .rail-city-tools:not(.rail-city-tools-compact) :is(.rail-city-link,.rail-shortcut) { font-size: .8rem; }
 .timeline-panel .rail-city-tools:not(.rail-city-tools-compact) .rail-shortcut svg { display: none; }
 .timeline-disclosures { min-height: 44px; padding-inline: .35rem; color: var(--accent); cursor: pointer; font-size: .82rem; font-weight: 700; }
+
+.timeline-city summary > span { min-width: 0; }
+.timeline-city .rail-booking { overflow-wrap: anywhere; }

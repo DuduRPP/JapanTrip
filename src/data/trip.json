@@ -4284,17 +4284,17 @@
         {
           "id": "ueno-checkin",
           "name": {
-            "pt": "Check-in no bairro de Ueno",
-            "ja": "上野・御徒町でチェックイン",
-            "en": "Check in around Ueno"
+            "pt": "Check-in no KOKO HOTEL Ueno Station",
+            "ja": "KOKO HOTEL 上野駅前にチェックイン",
+            "en": "Check in at KOKO HOTEL Ueno Station"
           },
           "done": false,
           "minutes": 45,
-          "mapQuery": "京成上野駅",
+          "mapQuery": "KOKO HOTEL 上野駅前 東京都台東区東上野2丁目18-4",
           "description": {
-            "pt": "Deixe a mala e jante perto do hotel. Se escolher Tawaramachi, compare o Access Express direto a Asakusa e o trecho final a pé.",
-            "ja": "荷物を置いて宿の近くで晩ご飯。田原町泊なら浅草までのアクセス特急と最後の徒歩も比較。",
-            "en": "Drop your bag and eat near the hotel. If staying around Tawaramachi, compare the direct Access Express to Asakusa plus the walk."
+            "pt": "Em Narita, pegue o Skyliner até Keisei-Ueno e caminhe até o KOKO em Higashi-Ueno. Deixe a mala e faça uma refeição perto do hotel.",
+            "ja": "成田空港からスカイライナーで京成上野へ。東上野のKOKO HOTELまで歩き、荷物を置いて近くで食事を。",
+            "en": "Take the Skyliner from Narita to Keisei-Ueno, then walk to KOKO in Higashi-Ueno. Drop your bags and eat near the hotel."
           },
           "travelFrom": {
             "stopId": "nrt-arrival",
@@ -4311,7 +4311,8 @@
               "en": "Follow signs for Keisei. The reserved-seat Skyliner to Keisei Ueno was ¥2,580 when checked; allow waiting and walking time."
             }
           },
-          "source": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/skyliner_fare.php"
+          "source": "https://koko-hotels.com/ueno_station/",
+          "addressJa": "東京都台東区東上野2丁目18-4"
         }
       ],
       "foodIds": [
@@ -4344,9 +4345,9 @@
           "addressJa": "東京都台東区浅草2-3-1",
           "mapQuery": "浅草寺 雷門 浅草",
           "description": {
-            "pt": "No sábado, comece pelo Sensō-ji por volta das 8h, se o cansaço da chegada permitir. Passe pelo Kaminarimon e pelo salão principal. Volte pela Nakamise quando as lojas começarem a abrir.",
-            "ja": "土曜は、到着翌日の疲れがなければ朝8時ごろ浅草寺へ。雷門から本堂へお参りし、店が開き始めたら仲見世へ戻ろう。",
-            "en": "On Saturday, aim for Sensō-ji around 8 a.m. if you feel up to it after arriving. See Kaminarimon and the main hall, then return to Nakamise as shops start to open."
+            "pt": "Da saída 3 do metrô de Ueno, siga pela linha Ginza até Asakusa. No sábado, comece pelo Sensō-ji por volta das 8h, se o cansaço da chegada permitir. Passe pelo Kaminarimon e pelo salão principal. Volte pela Nakamise quando as lojas começarem a abrir.",
+            "ja": "ホテルから地下鉄上野駅3番出入口へ。銀座線で浅草に向かいます。土曜は、到着翌日の疲れがなければ朝8時ごろ浅草寺へ。雷門から本堂へお参りし、店が開き始めたら仲見世へ戻ろう。",
+            "en": "From the hotel, use Ueno subway Exit 3 and take the Ginza Line to Asakusa. On Saturday, aim for Sensō-ji around 8 a.m. if you feel up to it after arriving. See Kaminarimon and the main hall, then return to Nakamise as shops start to open."
           },
           "source": "https://www.senso-ji.jp/"
         },
@@ -4411,9 +4412,9 @@
           "minutes": 75,
           "mapQuery": "東京国立博物館 本館",
           "description": {
-            "pt": "Se ainda houver tempo antes da última entrada, escolha uma galeria do Honkan. Outra janela é 12/1, depois do almoço, se estiver descansado.",
-            "ja": "最終入館に間に合えば、本館で展示室を一つ選ぼう。疲れが取れていたら、1月12日の昼食後に回してもいい。",
-            "en": "If you can make last admission, pick one gallery in the Honkan. January 12 after lunch is another option if you feel rested."
+            "pt": "Se ainda houver tempo antes da última entrada, escolha uma galeria do Honkan. Outra janela é 12/1, depois do almoço, se estiver descansado. Se tiver tempo na volta a pé ao hotel, passe pela Ameyoko.",
+            "ja": "最終入館に間に合えば、本館で展示室を一つ選ぼう。疲れが取れていたら、1月12日の昼食後に回してもいい。 ホテルへ歩いて戻る途中、時間があればアメ横へ。",
+            "en": "If you can make last admission, pick one gallery in the Honkan. January 12 after lunch is another option if you feel rested. If there’s time on the walk back to the hotel, stop by Ameyoko."
           },
           "travelFrom": {
             "stopId": "ueno-park",
@@ -4522,18 +4523,19 @@
         {
           "id": "bag-drop",
           "name": {
-            "pt": "Check-out e guarda da mala",
-            "ja": "チェックアウトと荷物預け",
-            "en": "Check out and store your suitcase"
+            "pt": "Check-out em Ueno e guarda da mala em Yaesu",
+            "ja": "上野でチェックアウトし、八重洲で荷物を預ける",
+            "en": "Check out in Ueno and store the suitcase in Yaesu"
           },
           "done": false,
-          "minutes": 40,
+          "minutes": 55,
           "description": {
-            "pt": "Combine com o hotel a guarda entre 10 e 12/1. Se não aceitar, reserve guarda por duas noites perto da hospedagem; leve só a mochila para Osaka.",
-            "ja": "1/10〜12に宿でスーツケースを預かれるか事前に確認。不可なら近くで2泊分の預かり先を予約し、大阪へはリュックだけ。",
-            "en": "Ask whether the hotel can hold your suitcase Jan 10–12. If not, book two nights of nearby storage and take only a backpack to Osaka."
+            "pt": "Saia do KOKO e leve a mala até a região de Tóquio/Yaesu. Reserve um guarda-volumes que aceite 10–12/1 e confirme a retirada na manhã do dia 12. Fique só com a mochila para Osaka. Se o KOKO confirmar guarda por duas noites, o hotel é a alternativa.",
+            "ja": "KOKOをチェックアウトして東京駅・八重洲へ。1月10〜12日の預かりと12日朝の受け取りが可能な荷物預かりを予約し、大阪にはリュックだけで。KOKOで2泊分預けられる場合はホテルも候補です。",
+            "en": "Check out of KOKO and take your suitcase to the Tokyo Station/Yaesu area. Reserve storage that accepts Jan 10–12 and confirm morning pickup on the 12th. Take just a backpack to Osaka. Keeping the suitcase at KOKO is a fallback if the hotel confirms two-night storage."
           },
-          "source": "https://cloak.ecbo.io/en"
+          "source": "https://cloak.ecbo.io/en",
+          "mapQuery": "東京駅 八重洲口"
         },
         {
           "id": "palace-garden",
@@ -4552,17 +4554,12 @@
           },
           "travelFrom": {
             "stopId": "bag-drop",
-            "mode": "train",
-            "minutes": 30,
-            "line": {
-              "pt": "JR até Tokyo",
-              "ja": "JRで東京駅へ",
-              "en": "JR to Tokyo Station"
-            },
+            "minutes": 23,
+            "mode": "walk",
             "note": {
-              "pt": "De Ueno ou Okachimachi, vá de JR a Tokyo e saia pelo lado Marunouchi. De Tawaramachi, compare a linha Ginza até Nihombashi.",
-              "ja": "上野か御徒町からJRで東京駅へ。丸の内側から出よう。田原町からなら銀座線で日本橋経由も候補。",
-              "en": "From Ueno or Okachimachi, take JR to Tokyo Station and leave on the Marunouchi side. From Tawaramachi, compare the Ginza Line via Nihombashi."
+              "pt": "De Yaesu, atravesse a estação para o lado Marunouchi e siga a pé para Ōtemon.",
+              "ja": "八重洲側から東京駅を抜けて丸の内側へ出て、大手門まで歩きます。",
+              "en": "Cross Tokyo Station from Yaesu to Marunouchi and walk to Ōtemon."
             }
           },
           "source": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
@@ -4823,26 +4820,73 @@
       "number": 5,
       "date": "2027-01-12",
       "title": {
-        "pt": "Ameyoko e uma tarde tranquila",
-        "ja": "アメ横とゆっくり過ごす午後",
-        "en": "Ameyoko and an easy afternoon"
+        "pt": "Bakurochō, Hamachō e uma tarde leve",
+        "ja": "馬喰町・浜町でのんびり過ごす午後",
+        "en": "Bakurochō, Hamachō and an easy afternoon"
       },
       "stops": [
         {
           "id": "bag-recovery",
           "name": {
-            "pt": "Recupere a mala e confirme o check-in",
-            "ja": "荷物の受取とチェックイン確認",
-            "en": "Pick up the suitcase and confirm check-in"
+            "pt": "Retirada da mala e chegada a Bakurochō",
+            "ja": "荷物を受け取り、馬喰町へ",
+            "en": "Pick up your suitcase and head to Bakurochō"
           },
           "done": false,
           "minutes": 85,
-          "mapQuery": "上野駅",
+          "mapQuery": "アパホテル〈日本橋 馬喰町駅北〉 東京都千代田区東神田1丁目14-1",
           "description": {
-            "pt": "Depois do ônibus, tome café, recupere a mala e pergunte se pode deixá-la antes do check-in. Se voltar de trem de Osaka, comece pelo almoço na hora em que chegar.",
-            "ja": "夜行バスのあとは朝ご飯と荷物の受け取り。チェックイン前に宿へ預けられるか聞こう。大阪から新幹線で帰るなら、着いた時間に合わせてお昼から。",
-            "en": "After the bus, have breakfast, collect your luggage and ask if the hotel can hold it before check-in. If returning by train from Osaka, start with lunch whenever you arrive."
+            "pt": "Depois do ônibus, retire a mala em Yaesu no horário combinado. Em Tóquio, pegue a JR Sōbu Rapid por uma estação até Bakurochō e use a saída 2. Pergunte se o APA Ekikita pode guardar a mala até o check-in. Se a mala ficou no KOKO, passe por Ueno primeiro.",
+            "ja": "夜行バスの後、約束した時間に八重洲で荷物を受け取ります。東京駅からJR総武快速線で一駅、馬喰町駅2番出口へ。APAのフロントでチェックインまで預けられるか確認。KOKOで預けた場合は先に上野へ。",
+            "en": "After the bus, pick up your suitcase in Yaesu at the agreed time. From Tokyo Station take the JR Sōbu Rapid one stop to Bakurochō and use Exit 2. Ask APA Ekikita to hold your bag until check-in. If you left the suitcase at KOKO, collect it in Ueno first."
+          },
+          "addressJa": "東京都千代田区東神田1丁目14-1",
+          "source": "https://www3.apahotel.com/en/hotel/syutoken/tokyo/nihombashi_bakurocho-ekikita/"
+        },
+        {
+          "id": "hamacho-ningyocho",
+          "name": {
+            "pt": "Passeio leve por Hamachō e Ningyōchō",
+            "ja": "浜町と人形町をのんびり散策",
+            "en": "An easy walk through Hamachō and Ningyōchō"
+          },
+          "done": false,
+          "minutes": 65,
+          "mapQuery": "浜町公園 中央区 日本橋浜町",
+          "description": {
+            "pt": "Depois de largar a mala, caminhe até o parque de Hamachō e siga para Ningyōchō para almoçar e provar um doce. É um circuito curto perto da nova base. Se preferir rever Ueno, troque por Ameyoko.",
+            "ja": "荷物を預けたら浜町公園へ歩き、人形町で昼食と甘味を。新しい宿の近くを回る短いコースです。上野を再訪したいならアメ横に変更できます。",
+            "en": "After dropping your suitcase, walk to Hamachō Park and continue to Ningyōchō for lunch and a sweet. This is a short loop near the new base. Choose Ameyoko instead if you’d rather revisit Ueno."
+          },
+          "source": "https://www.gotokyo.org/en/destinations/central-tokyo/nihombashi/index.html",
+          "travelFrom": {
+            "stopId": "bag-recovery",
+            "minutes": 17,
+            "mode": "walk"
           }
+        },
+        {
+          "id": "ueno-evening",
+          "name": {
+            "pt": "Check-in e jantar perto de Bakurochō",
+            "ja": "馬喰町でチェックインと夕食",
+            "en": "Check in and have dinner near Bakurochō"
+          },
+          "done": false,
+          "minutes": 120,
+          "mapQuery": "アパホテル〈日本橋 馬喰町駅北〉 東京都千代田区東神田1丁目14-1",
+          "description": {
+            "pt": "Volte a pé ao APA Nihombashi Bakurocho Ekikita assim que o quarto estiver disponível. Deixe a noite livre para jantar em Higashi-Kanda ou Asakusabashi e descansar depois do ônibus.",
+            "ja": "部屋の準備ができたらAPA日本橋 馬喰町駅北へ徒歩で戻ります。夜は東神田や浅草橋で夕食を取り、夜行バスの疲れを癒やしましょう。",
+            "en": "Walk back to APA Nihombashi Bakurocho Ekikita when your room is ready. Keep the evening free for dinner in Higashi-Kanda or Asakusabashi and rest after the bus."
+          },
+          "travelFrom": {
+            "stopId": "hamacho-ningyocho",
+            "minutes": 20,
+            "mode": "walk"
+          },
+          "addressJa": "東京都千代田区東神田1丁目14-1",
+          "source": "https://www3.apahotel.com/en/hotel/syutoken/tokyo/nihombashi_bakurocho-ekikita/"
         },
         {
           "id": "ueno-ameyoko",
@@ -4861,32 +4905,17 @@
           },
           "travelFrom": {
             "stopId": "bag-recovery",
-            "mode": "walk",
-            "minutes": 12
+            "minutes": 25,
+            "mode": "train",
+            "note": {
+              "pt": "Se preferir Ueno ao passeio perto do hotel, vá de Asakusabashi até Akihabara e troque para a JR rumo a Okachimachi.",
+              "ja": "ホテル周辺の散歩の代わりに上野へ行くなら、JR浅草橋から秋葉原で乗り換え、御徒町へ。",
+              "en": "If you prefer Ueno to the walk near the hotel, take JR from Asakusabashi to Akihabara and change for Okachimachi."
+            }
           },
           "source": "https://www.ameyoko.net/",
-          "photo": "stop-ueno-ameyoko"
-        },
-        {
-          "id": "ueno-evening",
-          "name": {
-            "pt": "Check-in, descanso e jantar no bairro",
-            "ja": "チェックイン、休憩と近所で晩ご飯",
-            "en": "Check-in, rest and dinner in the neighborhood"
-          },
-          "done": false,
-          "minutes": 120,
-          "mapQuery": "御徒町駅 上野広小路",
-          "description": {
-            "pt": "Volte quando o quarto estiver pronto para tomar banho e descansar. À noite, escolha algo simples a pé do hotel, conforme a energia depois da viagem.",
-            "ja": "部屋に入れる時間になったら宿に戻って、シャワーと休憩。夜は旅の疲れ具合に合わせて、宿から歩けるところで軽く。",
-            "en": "Return when your room is ready for a shower and a rest. Keep dinner within walking distance of the hotel, depending on how you feel after the trip."
-          },
-          "travelFrom": {
-            "stopId": "ueno-ameyoko",
-            "mode": "walk",
-            "minutes": 12
-          }
+          "photo": "stop-ueno-ameyoko",
+          "optional": true
         },
         {
           "id": "yanaka",
@@ -4899,9 +4928,9 @@
           "minutes": 50,
           "mapQuery": "谷中銀座 夕やけだんだん",
           "description": {
-            "pt": "Se chegar cedo e quiser caminhar mais, vá a Yanaka antes do check-in. Saia de Nippori para a escadaria Yūyake Dandan, explore as ruelas ainda com luz e volte quando cansar.",
-            "ja": "早く着いてまだ歩けそうなら、チェックイン前に谷中へ。日暮里から夕やけだんだんへ出て、明るいうちに路地を歩こう。",
-            "en": "If you arrive early and feel like walking a little more, go to Yanaka before check-in. From Nippori, head to the Yūyake Dandan steps and wander the lanes while it is still light."
+            "pt": "Combine Yanaka com a opção de Ueno se ainda houver luz e disposição. Do lado de Nippori, comece pela escadaria Yūyake Dandan. Se o ônibus cansou, deixe para outra visita.",
+            "ja": "日中に余裕があれば、上野と合わせて谷中へ。日暮里側の夕やけだんだんから歩きます。夜行バスで疲れていれば別の機会に。",
+            "en": "Pair Yanaka with the Ueno option if you still have daylight and energy. From Nippori, start at the Yūyake Dandan steps. Skip it if you need rest after the overnight bus."
           },
           "travelFrom": {
             "stopId": "ueno-ameyoko",
@@ -4949,10 +4978,11 @@
           "minutes": 15,
           "mapQuery": "鎌倉駅 江ノ電",
           "description": {
-            "pt": "Da estação de Tóquio, pegue JR Yokosuka Line até Kamakura, cerca de 55–65 min de trem. Em Kamakura, siga as placas verdes da Enoden.",
-            "ja": "東京駅からJR横須賀線で鎌倉へ、乗車約55〜65分。着いたら緑の江ノ電案内へ。",
-            "en": "From Tokyo Station take the JR Yokosuka Line, about 55–65 min on the train. In Kamakura, follow green Enoden signs."
-          }
+            "pt": "Em Bakurochō, procure um Sōbu Rapid que siga pela linha Yokosuka e pare em Kamakura. Se o serviço terminar em Tóquio, troque ali para a Yokosuka. Em Kamakura, siga a sinalização do Enoden pela saída oeste.",
+            "ja": "馬喰町から横須賀線直通で鎌倉に停まる総武快速に乗ります。東京止まりなら東京駅で横須賀線に乗り換え。鎌倉駅西口から江ノ電の案内へ。",
+            "en": "From Bakurochō, look for a Sōbu Rapid service that continues onto the Yokosuka Line and stops at Kamakura. If the train terminates at Tokyo, change there for the Yokosuka Line. Follow Enoden signs at Kamakura’s west exit."
+          },
+          "source": "https://timetables.jreast.co.jp/en/2701/train/110/114951.html"
         },
         {
           "id": "kotoku-in",
@@ -4998,9 +5028,9 @@
           "minutes": 130,
           "mapQuery": "江の島弁天橋 江島神社",
           "description": {
-            "pt": "Almoce shirasu cozido, passe pela ladeira do santuário e caminhe na ilha no seu ritmo. Se não ficar para as luzes, volte pela Enoden via Fujisawa para jantar em Tóquio.",
-            "ja": "釜揚げしらすでお昼。神社の坂から島をゆっくり歩こう。点灯を待たないなら江ノ電で藤沢経由、東京で夕食。",
-            "en": "Have cooked whitebait for lunch and explore the shrine approach at your pace. If skipping the lights, return via Fujisawa for dinner in Tokyo."
+            "pt": "Almoce shirasu cozido, passe pela ladeira do santuário e caminhe na ilha no seu ritmo. Se não ficar para as luzes, volte pela Enoden via Fujisawa para jantar em Tóquio. Para voltar a Bakurochō sem passar por Shinjuku, considere o monotrilho de Shōnan-Enoshima até Ōfuna e a Yokosuka/Sōbu Rapid a partir dali.",
+            "ja": "釜揚げしらすでお昼。神社の坂から島をゆっくり歩こう。点灯を待たないなら江ノ電で藤沢経由、東京で夕食。 馬喰町へは、湘南江の島駅から湘南モノレールで大船に出て、横須賀線・総武快速線を利用するルートもあります。",
+            "en": "Have cooked whitebait for lunch and explore the shrine approach at your pace. If skipping the lights, return via Fujisawa for dinner in Tokyo. To return to Bakurochō without crossing Shinjuku, consider the monorail from Shōnan-Enoshima to Ōfuna and the Yokosuka/Sōbu Rapid from there."
           },
           "travelFrom": {
             "stopId": "kotoku-in",
@@ -5137,9 +5167,9 @@
           "minutes": 115,
           "mapQuery": "神保町交差点 靖国通り",
           "description": {
-            "pt": "Comece no fim da manhã pela Yasukuni-dōri. Reserve cerca de uma hora para ver livros e mangás e almoce curry. As sugestões de livrarias ficam na seção de lojas do dia.",
-            "ja": "午前の遅めに靖国通りから。古本や漫画を見て回るのに1時間ほど取り、お昼はカレー。書店の候補は今日の買い物欄へ。",
-            "en": "Start on Yasukuni-dōri in the late morning. Give yourself about an hour for books and manga, then have curry for lunch. Bookshop suggestions are in the day's shopping section."
+            "pt": "Em Bakuroyokoyama, pegue a linha Toei Shinjuku direto a Jimbōchō. Comece no fim da manhã pela Yasukuni-dōri. Reserve cerca de uma hora para ver livros e mangás e almoce curry. As sugestões de livrarias ficam na seção de lojas do dia.",
+            "ja": "馬喰横山から都営新宿線で神保町へ直行。午前の遅めに靖国通りから。古本や漫画を見て回るのに1時間ほど取り、お昼はカレー。書店の候補は今日の買い物欄へ。",
+            "en": "Take the Toei Shinjuku Line directly from Bakuroyokoyama to Jimbōchō. Start on Yasukuni-dōri in the late morning. Give yourself about an hour for books and manga, then have curry for lunch. Bookshop suggestions are in the day's shopping section."
           },
           "source": "https://www.gotokyo.org/en/destinations/central-tokyo/kanda-and-jimbocho/index.html"
         },
@@ -5198,9 +5228,9 @@
           "minutes": 75,
           "mapQuery": "万世橋 神田川 旧万世橋駅",
           "description": {
-            "pt": "Vá à ponte para ver o rio e os arcos de tijolo da antiga estação. Depois jante em Akihabara ou em Kanda antes de voltar de JR.",
-            "ja": "万世橋から川と旧駅のレンガのアーチを眺めよう。そのあと秋葉原か神田で夕食をとって、JRで戻る。",
-            "en": "See the river and the former station's brick arches from Manseibashi Bridge. Have dinner in Akihabara or Kanda before taking JR back."
+            "pt": "Vá à ponte para ver o rio e os arcos de tijolo da antiga estação. Depois jante em Akihabara ou em Kanda antes de voltar de JR. Depois, volte a pé para Higashi-Kanda se ainda tiver disposição.",
+            "ja": "万世橋から川と旧駅のレンガのアーチを眺めよう。そのあと秋葉原か神田で夕食をとって、JRで戻る。 夕食後、余裕があれば東神田まで歩いて戻ります。",
+            "en": "See the river and the former station's brick arches from Manseibashi Bridge. Have dinner in Akihabara or Kanda before taking JR back. After dinner, walk back to Higashi-Kanda if you feel like it."
           },
           "travelFrom": {
             "stopId": "akihabara",
@@ -5247,11 +5277,11 @@
           "minutes": 20,
           "mapQuery": "東武日光駅",
           "description": {
-            "pt": "De Asakusa, o expresso limitado Tōbu é a opção rápida com assento reservado. Compare bilhetes com o passe de patrimônio; o expresso exige suplemento.",
-            "ja": "浅草からは座席指定の東武特急が早い。世界遺産フリーパスと普通運賃を比較。特急は追加料金。",
-            "en": "Take a reserved-seat Tōbu limited express from Asakusa for speed. Compare regular fares with the World Heritage pass; the express costs extra."
+            "pt": "Pegue a linha Toei Asakusa de Higashi-Nihombashi a Asakusa e siga a pé até a estação da Tōbu. De Asakusa, o expresso limitado Tōbu é a opção rápida com assento reservado. Compare bilhetes com o passe de patrimônio; o expresso exige suplemento.",
+            "ja": "東日本橋から都営浅草線で浅草へ行き、東武浅草駅まで歩きます。浅草からは座席指定の東武特急が早い。世界遺産フリーパスと普通運賃を比較。特急は追加料金。",
+            "en": "Take the Toei Asakusa Line from Higashi-Nihombashi to Asakusa and walk to the separate Tōbu station. Take a reserved-seat Tōbu limited express from Asakusa for speed. Compare regular fares with the World Heritage pass; the express costs extra."
           },
-          "source": "https://www.tobu-maas.jp/lp/nikko-maas"
+          "source": "https://www.tobu.co.jp/en/access/nikko/index.html?version=en"
         },
         {
           "id": "toshogu",
@@ -5408,13 +5438,14 @@
           },
           "done": false,
           "minutes": 30,
-          "mapQuery": null,
+          "mapQuery": "アパホテル〈日本橋 馬喰町駅北〉 東京都千代田区東神田1丁目14-1",
           "description": {
-            "pt": "Antes de sair, combine o takkyūbin com o hotel. Se a recepção de Quioto aceitar, programe a entrega para 17/1, na véspera do check-in. Leve na mochila o necessário até recebê-la.",
-            "ja": "出かける前にホテルで宅急便を手配。京都の宿が受け取れるなら、チェックイン前日の1/17着を指定。手元に届くまでの必需品はリュックに。",
-            "en": "Arrange TA-Q-BIN before leaving. If the Kyoto hotel can receive it, aim for Jan 17, the day before check-in. Keep essentials in your backpack until you have the bag."
+            "pt": "Confirme antes se o APA Bakurocho Ekikita despacha a mala e se o Hearton Kyoto pode recebê-la em 17/1, um dia antes do check-in. Se os prazos não servirem, leve a mala e use guarda-volumes em Nagoya. Mantenha o essencial na mochila.",
+            "ja": "APA馬喰町駅北で発送できるか、ハートンホテル京都がチェックイン前日の1月17日に受け取れるかを事前に確認。難しければ持参して名古屋で預けます。必需品はリュックへ。",
+            "en": "Ask APA Bakurocho Ekikita about sending your suitcase and Hearton Kyoto about receiving it on Jan 17, one day before check-in. If they cannot meet the timing, take your suitcase and store it in Nagoya. Keep essentials in your backpack."
           },
-          "source": "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/6074/"
+          "source": "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/6074/",
+          "addressJa": "東京都千代田区東神田1丁目14-1"
         },
         {
           "id": "meiji-jingu",
@@ -5433,12 +5464,17 @@
           },
           "travelFrom": {
             "stopId": "forward-bag",
-            "mode": "train",
-            "minutes": 45,
+            "minutes": 40,
+            "mode": "metro",
             "line": {
-              "pt": "JR Yamanote até Harajuku",
-              "ja": "JR山手線で原宿",
-              "en": "JR Yamanote Line to Harajuku"
+              "pt": "Toei Shinjuku → Fukutoshin",
+              "ja": "都営新宿線 → 副都心線",
+              "en": "Toei Shinjuku → Fukutoshin"
+            },
+            "note": {
+              "pt": "De Bakuroyokoyama, troque em Shinjuku-sanchōme e desça em Meiji-jingūmae.",
+              "ja": "馬喰横山から新宿三丁目で乗り換え、明治神宮前で下車。",
+              "en": "From Bakuroyokoyama, change at Shinjuku-sanchōme and get off at Meiji-jingūmae."
             }
           },
           "source": "https://www.meijijingu.or.jp/en/opening/"
@@ -5652,6 +5688,42 @@
       "to": "hakone",
       "options": [
         {
+          "id": "jr-bakurocho-odawara",
+          "name": {
+            "pt": "JR e Hakone Tozan · Bakurochō → Tóquio → Odawara → Hakone-Yumoto",
+            "ja": "JR・箱根登山線・馬喰町 → 東京 → 小田原 → 箱根湯本",
+            "en": "JR and Hakone Tozan · Bakurochō → Tokyo → Odawara → Hakone-Yumoto"
+          },
+          "minutes": 120,
+          "yen": 2000,
+          "description": {
+            "pt": "Saia pelo JR Bakurochō e troque em Tóquio para a linha Tōkaidō convencional. Em Odawara, troque para Hakone-Yumoto. Reserva de tempo e valor aproximados, com as conexões, até Yumoto.",
+            "ja": "JR馬喰町から東京駅へ。東海道線の普通列車で小田原へ行き、箱根湯本行きに乗り換え。表示の時間・運賃は湯本までの乗り継ぎを含む目安です。",
+            "en": "Start at JR Bakurochō and change at Tokyo for the conventional Tōkaidō Line. In Odawara, change for Hakone-Yumoto. Allow the estimated time and budget for the connections as far as Yumoto."
+          },
+          "url": "https://www.hakonenavi.jp/international/en/station/odawara",
+          "priceSource": "https://www.jreast.co.jp/ko/2026unchin-kaitei/assets/pdf/pamphlet.pdf#page=20",
+          "estimated": true
+        },
+        {
+          "id": "shinkansen-tokyo-odawara",
+          "name": {
+            "pt": "Mais rápido · Shinkansen Tóquio → Odawara e Hakone Tozan",
+            "ja": "速達・東京 → 小田原の新幹線と箱根登山線",
+            "en": "Faster · Tokyo → Odawara Shinkansen and Hakone Tozan"
+          },
+          "minutes": 80,
+          "yen": 4350,
+          "description": {
+            "pt": "Se quiser chegar cedo ao lago, ligue Bakurochō a Tóquio pela JR e pegue um Kodama ou um Hikari que pare em Odawara. Inclua o trem local a Hakone-Yumoto na comparação. A tarifa varia pelo assento e pela data.",
+            "ja": "芦ノ湖で時間を取りたい場合は、馬喰町からJRで東京へ出て、小田原に停まるこだま・ひかりに乗ります。箱根湯本までの普通列車も比較に含めます。運賃は座席や日付で変動します。",
+            "en": "For more time at the lake, take JR from Bakurochō to Tokyo and a Kodama or a Hikari that stops at Odawara. Include the local train to Hakone-Yumoto when comparing. The fare varies by seat and date."
+          },
+          "url": "https://smart-ex.jp/en/",
+          "priceSource": "https://odakyu-global.com/blog/12456/",
+          "estimated": true
+        },
+        {
           "id": "odakyu-regular",
           "name": {
             "pt": "Odakyu comum · Shinjuku → Odawara → Hakone-Yumoto",
@@ -5662,9 +5734,9 @@
           "yen": 1270,
           "url": "https://odakyu-global.com/",
           "description": {
-            "pt": "A opção econômica. Troque em Odawara; inclui a tarifa de trem comum até Yumoto. O tempo depende da conexão.",
-            "ja": "節約案。小田原で乗り換え、湯本までの普通運賃。所要時間は接続次第。",
-            "en": "Budget option. Change at Odawara; price covers regular trains through to Yumoto. Travel time depends on the connection."
+            "pt": "A opção econômica. Troque em Odawara; inclui a tarifa de trem comum até Yumoto. O tempo depende da conexão. Do hotel, pegue a Toei Shinjuku em Bakuroyokoyama até Shinjuku. Metrô à parte.",
+            "ja": "節約案。小田原で乗り換え、湯本までの普通運賃。所要時間は接続次第。 ホテルから馬喰横山駅へ。都営新宿線で新宿まで。地下鉄運賃は別です。",
+            "en": "Budget option. Change at Odawara; price covers regular trains through to Yumoto. Travel time depends on the connection. From the hotel, take the Toei Shinjuku Line from Bakuroyokoyama to Shinjuku. The subway is extra."
           },
           "priceSource": "https://odakyu-global.com/passes/romancecar/",
           "priceCheckedOn": "2026-11-14"
@@ -5680,9 +5752,9 @@
           "yen": 2470,
           "url": "https://odakyu-global.com/passes/romancecar/",
           "description": {
-            "pt": "Assento reservado. Referência do bilhete em papel (¥1.270 de tarifa + ¥1.200 de suplemento); a compra digital do suplemento pode sair um pouco mais barata.",
-            "ja": "全席指定。紙のきっぷの参考額（運賃1,270円＋特急券1,200円）。特急券のネット購入は少し安い場合あり。",
-            "en": "Reserved seat. Paper-ticket reference: ¥1,270 base plus ¥1,200 supplement. The online supplement can be slightly cheaper."
+            "pt": "Assento reservado. Referência do bilhete em papel (¥1.270 de tarifa + ¥1.200 de suplemento); a compra digital do suplemento pode sair um pouco mais barata. Do hotel, pegue a Toei Shinjuku em Bakuroyokoyama até Shinjuku. Metrô à parte.",
+            "ja": "全席指定。紙のきっぷの参考額（運賃1,270円＋特急券1,200円）。特急券のネット購入は少し安い場合あり。 ホテルから馬喰横山駅へ。都営新宿線で新宿まで。地下鉄運賃は別です。",
+            "en": "Reserved seat. Paper-ticket reference: ¥1,270 base plus ¥1,200 supplement. The online supplement can be slightly cheaper. From the hotel, take the Toei Shinjuku Line from Bakuroyokoyama to Shinjuku. The subway is extra."
           },
           "priceSource": "https://www.odakyu.jp/romancecar/navi/tickets/",
           "priceCheckedOn": "2026-11-14"
@@ -5713,11 +5785,11 @@
           "minutes": 65,
           "mapQuery": "箱根湯本駅",
           "description": {
-            "pt": "Se despachou a mala, siga só com a mochila. Almoce soba e confira transporte, clima e o horário do ryokan antes de decidir se vai ao lago.",
-            "ja": "荷物を送ったならリュックだけで。そばでお昼をとり、天気とバス、旅館への到着時刻で湖に行くか決めよう。",
-            "en": "If your suitcase was forwarded, continue with just your backpack. Have soba and check weather, buses and ryokan check-in before deciding on the lake."
+            "pt": "Chegue por Odawara. Se ainda estiver com a mala grande, veja a guarda na estação antes de pegar o ônibus para o lago. Se o tempo piorar ou a chegada atrasar, faça uma pausa em Yumoto e siga ao ryokan.",
+            "ja": "小田原経由で到着。大きな荷物があれば芦ノ湖行きバスの前に駅で預ける方法を確認。天候や到着が遅れた場合は湯本で休憩し、そのまま宿へ。",
+            "en": "Arrive via Odawara. If you still have your suitcase, check storage at the station before taking the lake bus. If the weather turns or you arrive late, take a break in Yumoto and go to the ryokan."
           },
-          "source": "https://www.hakonenavi.jp/"
+          "source": "https://www.hakonenavi.jp/international/en/station/yumoto"
         },
         {
           "id": "ashi",
@@ -5730,57 +5802,49 @@
           "minutes": 55,
           "mapQuery": "元箱根港",
           "description": {
-            "pt": "Passeie pela margem de Moto-Hakone e veja o torii de longe. Se houver chuva, suspensão do ônibus ou chegada tarde, encurte a visita e siga para o ryokan.",
-            "ja": "元箱根の湖畔から鳥居を眺めよう。雨や運休、到着の遅れがあれば短めにして旅館へ。",
-            "en": "Walk the Moto-Hakone shore and see the torii from a distance. Shorten the lake visit and head to the ryokan if weather, bus disruption or a late arrival intervenes."
+            "pt": "Passeie pela margem de Moto-Hakone e veja o torii de longe. Se houver chuva, suspensão do ônibus ou chegada tarde, encurte a visita e siga para o ryokan. Concentre o passeio em Moto-Hakone e deixe a volta completa do lago para outra viagem.",
+            "ja": "元箱根の湖畔から鳥居を眺めよう。雨や運休、到着の遅れがあれば短めにして旅館へ。 元箱根周辺に絞り、周遊コースは別の機会に。",
+            "en": "Walk the Moto-Hakone shore and see the torii from a distance. Shorten the lake visit and head to the ryokan if weather, bus disruption or a late arrival intervenes. Keep the walk around Moto-Hakone and save the full loop for another trip."
           },
           "travelFrom": {
             "stopId": "yumoto",
-            "mode": "bus",
             "minutes": 55,
+            "mode": "bus",
             "line": {
-              "pt": "Hakone Tozan Bus H",
+              "pt": "Hakone Tozan H",
               "ja": "箱根登山バス H線",
-              "en": "Hakone Tozan Bus H"
-            },
-            "note": {
-              "pt": "Embarque junto à estação Yumoto rumo a Hakone-machi-kō e desça em Moto-Hakone-kō.",
-              "ja": "湯本駅前で箱根町港行きに乗り、元箱根港で下車。",
-              "en": "Board at Yumoto Station toward Hakone-machi Port and get off at Moto-Hakone Port."
+              "en": "Hakone Tozan H"
             }
-          }
+          },
+          "source": "https://www.hakonenavi.jp/transportation/station/motohakone/"
         },
         {
           "id": "hakone-bath",
           "name": {
-            "pt": "Ryokan: check-in, onsen e jantar",
-            "ja": "旅館でチェックイン・温泉・夕食",
-            "en": "Ryokan check-in, onsen and dinner"
+            "pt": "Check-in e onsen no Hidamari Ichinoyu",
+            "ja": "陽だまり 一の湯にチェックイン、温泉",
+            "en": "Check-in and onsen at Hidamari Ichinoyu"
           },
           "done": false,
           "minutes": 175,
-          "mapQuery": "箱根湯本温泉",
+          "mapQuery": "陽だまり 一の湯 神奈川県足柄下郡箱根町塔之澤54-1",
           "description": {
-            "pt": "Chegue no meio da tarde com tempo para o banho. Escolha a meia pensão ao reservar e confirme a hora do jantar e o café antes de sair para Odawara na manhã seguinte.",
-            "ja": "午後の早めに着いてお風呂へ。予約で夕朝食付きを選び、夕食と翌朝小田原へ出る前の朝食の時間を確認。",
-            "en": "Arrive in mid-afternoon for a soak. Book half board and check dinner time and breakfast before leaving for Odawara the next morning."
+            "pt": "Mire chegar no meio da tarde para ter tempo de banho e descanso. Se a reserva incluir jantar, o ryokan pede check-in até 18h. Confira o horário na reserva e combine a saída para Odawara na manhã seguinte.",
+            "ja": "入浴と休憩のため、午後の早めの到着を目指します。夕食付きプランは18時までにチェックイン。予約の案内を確認し、翌朝の小田原への移動を決めておきます。",
+            "en": "Aim for mid-afternoon so there is time to soak and rest. If dinner is included, the ryokan asks guests to check in by 6 p.m. Check your booking and plan the next morning’s ride to Odawara."
           },
           "travelFrom": {
             "stopId": "ashi",
+            "minutes": 75,
             "mode": "bus",
-            "minutes": 60,
-            "line": {
-              "pt": "Hakone Tozan Bus H + trecho até a hospedagem",
-              "ja": "箱根登山バスH線＋宿まで",
-              "en": "Hakone Tozan Bus H and onward to lodging"
-            },
             "note": {
-              "pt": "Retire a mala em Yumoto se ficou na estação; para Tōnosawa some o trecho local.",
-              "ja": "駅に荷物を預けたら湯本で回収。塔之沢泊ならその先の移動も。",
-              "en": "Collect any bags stored in Yumoto; add the final local leg if staying in Tōnosawa."
+              "pt": "Volte a Hakone-Yumoto e pegue o transporte gratuito para Hakone Yuryō. De lá, caminhe cerca de 1 min.",
+              "ja": "箱根湯本に戻り、箱根湯寮行き無料送迎バスに乗車。終点から徒歩約1分。",
+              "en": "Return to Hakone-Yumoto and take the free shuttle to Hakone Yuryō. Walk about 1 minute from the stop."
             }
           },
-          "source": "https://www.ichinoyu.co.jp/facilities/honkan/honkan-guide/"
+          "source": "https://www.ichinoyu.co.jp/facilities/shinkan/shinkan-guide/",
+          "addressJa": "神奈川県足柄下郡箱根町塔之澤54-1"
         },
         {
           "id": "sekisho",
@@ -5830,9 +5894,9 @@
           "yen": 8570,
           "url": "https://smart-ex.jp/en/",
           "description": {
-            "pt": "Assento comum livre, só Shinkansen. Antes, pegue o trem local Hakone-Yumoto → Odawara (cerca de 15 min); só alguns Hikari param em Odawara. Saia cedo para preservar castelo e livros.",
-            "ja": "新幹線普通車自由席のみ。先に箱根湯本から小田原へ普通で約15分。小田原停車のひかりは限られるので早めに。",
-            "en": "Shinkansen only, ordinary unreserved. First take a local train about 15 min from Hakone-Yumoto to Odawara. Few Hikari stop there; leave early for castle and books."
+            "pt": "Assento comum livre, só Shinkansen. Antes, pegue o trem local Hakone-Yumoto → Odawara (cerca de 15 min); só alguns Hikari param em Odawara. Saia cedo para preservar castelo e livros. Se o traslado de Hakone Yuryō ainda não estiver rodando, combine um táxi na véspera.",
+            "ja": "新幹線普通車自由席のみ。先に箱根湯本から小田原へ普通で約15分。小田原停車のひかりは限られるので早めに。 箱根湯寮の送迎開始前なら、前日にタクシーを手配しておきます。",
+            "en": "Shinkansen only, ordinary unreserved. First take a local train about 15 min from Hakone-Yumoto to Odawara. Few Hikari stop there; leave early for castle and books. If the Hakone Yuryō shuttle is not running that early, arrange a taxi the evening before."
           },
           "priceSource": "https://smart-ex.jp/en/product/plan/service/pdf/service_fares_non_reserved.pdf",
           "priceCheckedOn": "2026-11-14"
@@ -5964,9 +6028,9 @@
           "minutes": 85,
           "mapQuery": "JR名古屋駅 名古屋うまいもん通り 太閤通口",
           "description": {
-            "pt": "Escolha um jantar perto do trem. Experimente o Taiwan ramen picante no Misen, hitsumabushi no Maruya ou uma opção mais rápida como kishimen. Com folga, procure Tabimakura e tente o Piyorin na fornada que couber. Recupere a mala, se guardou, e preserve o horário da partida.",
-            "ja": "新幹線に近い店で夕食を一つ。味仙の辛い台湾ラーメン、まるやのひつまぶし、さっと食べるならきしめん。時間に余裕があれば旅まくらを買い、ぴよりんの販売時間が合えば寄ろう。荷物を預けたら回収して、列車に間に合うように。",
-            "en": "Choose one dinner near the train: spicy Taiwan ramen at Misen, hitsumabushi at Maruya, or a quicker bowl of kishimen. With time to spare, pick up Tabimakura and try for a Piyorin release that fits. Collect any stored luggage and protect your departure time."
+            "pt": "Escolha um jantar perto do trem. Experimente o Taiwan ramen picante no Misen, hitsumabushi no Maruya ou uma opção mais rápida como kishimen. Com folga, procure Tabimakura e tente o Piyorin na fornada que couber. Recupere a mala, se guardou, e preserve o horário da partida. Em Quioto, pegue a linha Karasuma até Karasuma Oike, saída 1, para fazer check-in no Hearton.",
+            "ja": "新幹線に近い店で夕食を一つ。味仙の辛い台湾ラーメン、まるやのひつまぶし、さっと食べるならきしめん。時間に余裕があれば旅まくらを買い、ぴよりんの販売時間が合えば寄ろう。荷物を預けたら回収して、列車に間に合うように。 京都駅到着後は地下鉄烏丸線で烏丸御池へ。1番出口からハートンホテル京都へ。",
+            "en": "Choose one dinner near the train: spicy Taiwan ramen at Misen, hitsumabushi at Maruya, or a quicker bowl of kishimen. With time to spare, pick up Tabimakura and try for a Piyorin release that fits. Collect any stored luggage and protect your departure time. In Kyoto, take the Karasuma subway to Karasuma Oike, Exit 1, and check in at Hearton."
           },
           "travelFrom": {
             "stopId": "osu-kannon",
@@ -6045,9 +6109,9 @@
           "yen": 5170,
           "url": "https://smart-ex.jp/en/",
           "description": {
-            "pt": "Preço de assento comum livre. Deixe margem depois do jantar e, se usou armário, para recuperar a mala. No hotel de Quioto, retire a bagagem enviada na recepção.",
-            "ja": "普通車自由席。夕食後に余裕を持って乗車し、ロッカーを使ったなら荷物を回収。京都の宿で送った荷物を受け取る。",
-            "en": "Ordinary unreserved fare. Allow time after dinner and for locker pickup if needed. Collect the forwarded suitcase at your Kyoto hotel."
+            "pt": "Tarifa de referência do carro comum sem reserva. Proteja o horário de saída depois de recolher a mala, se necessário. Em Quioto, troque para o metrô Karasuma até Karasuma Oike, saída 1, para chegar ao Hearton.",
+            "ja": "普通車自由席の参考額。荷物を預けた場合は受け取り時間を確保。京都駅では地下鉄烏丸線に乗り換え、烏丸御池駅1番出口からハートンへ。",
+            "en": "Ordinary unreserved fare reference. Leave enough time to collect stored bags if needed. In Kyoto, take the Karasuma subway to Karasuma Oike, Exit 1, for Hearton."
           },
           "priceSource": "https://smart-ex.jp/en/product/plan/service/pdf/service_fares_non_reserved.pdf",
           "priceCheckedOn": "2026-11-14"
@@ -6079,9 +6143,9 @@
           "addressJa": "京都府京都市伏見区深草薮之内町68",
           "mapQuery": "伏見稲荷大社 表参道",
           "description": {
-            "pt": "Mire chegar às 7h30. Pegue um JR local da estação de Quioto até Inari, atravesse os Senbon Torii e vire de volta no Okusha. Se sair tarde, vá direto ao Kiyomizu-dera e deixe os portais curtos para outro horário.",
-            "ja": "朝7時半を目安に京都駅からJR奈良線の普通で稲荷へ。千本鳥居をくぐり、奥社奉拝所で折り返そ。出発が遅れたら清水寺を先にして、鳥居は別の時間に。",
-            "en": "Aim to arrive at 7:30 a.m. on a local JR train from Kyoto Station to Inari. Walk through Senbon Torii and turn around at Okusha. If you start late, go straight to Kiyomizu-dera and save the short torii walk for another time."
+            "pt": "De Karasuma Oike, pegue a linha Karasuma até a estação de Quioto e troque para um JR Nara local até Inari. Mire chegar perto das 7h30. Passe pelos Senbon Torii e vire de volta no Okusha. Se sair tarde, vá direto ao Kiyomizu-dera e deixe o santuário para outro horário.",
+            "ja": "烏丸御池から地下鉄烏丸線で京都駅へ。JR奈良線の普通列車で稲荷まで行き、7時半頃の到着を目安にします。千本鳥居をくぐり、奥社奉拝所で折り返し。出発が遅れたら清水寺を先に。",
+            "en": "Take the Karasuma Line from Karasuma Oike to Kyoto Station, then a local JR Nara Line train to Inari. Aim to arrive around 7:30 a.m. Walk through Senbon Torii and turn around at Okusha. If you start late, go straight to Kiyomizu-dera and save the shrine for another time."
           },
           "source": "https://inari.jp/trip/map01/"
         },
@@ -6173,9 +6237,9 @@
           "minutes": 95,
           "mapQuery": "祇園白川 巽橋",
           "description": {
-            "pt": "No fim da tarde, caminhe pelas ruas públicas de Gion até o canal Shirakawa. Passe pelo teatro Minamiza e pela ponte Shijō antes de jantar perto do rio.",
-            "ja": "夕方は祇園の通れる道を白川までひと歩き。南座と四条大橋を通って、川の近くで晩ご飯にしよか。",
-            "en": "Late in the afternoon, follow Gion's public streets to Shirakawa Canal. See Minamiza Theatre and Shijō Bridge before dinner by the river."
+            "pt": "No fim da tarde, caminhe pelas ruas públicas de Gion até o canal Shirakawa. Passe pelo teatro Minamiza e pela ponte Shijō antes de jantar perto do rio. Ao terminar, caminhe de volta ao Hearton se o tempo estiver bom, ou use a linha Tōzai entre Sanjō Keihan e Karasuma Oike.",
+            "ja": "夕方は祇園の通れる道を白川までひと歩き。南座と四条大橋を通って、川の近くで晩ご飯にしよか。 天気がよければホテルまで徒歩で。地下鉄東西線なら三条京阪から烏丸御池へ。",
+            "en": "Late in the afternoon, follow Gion's public streets to Shirakawa Canal. See Minamiza Theatre and Shijō Bridge before dinner by the river. Walk back to Hearton if the weather is good, or use the Tōzai Line between Sanjō Keihan and Karasuma Oike."
           },
           "travelFrom": {
             "stopId": "yasaka-gion",
@@ -6224,9 +6288,9 @@
           "minutes": 15,
           "mapQuery": "JR大津京駅",
           "description": {
-            "pt": "Da estação de Quioto, use a JR Kosei Line até Ōtsukyō. Confira o destino no painel: não confunda Ōtsukyō com Ōtsu.",
-            "ja": "京都駅からJR湖西線で大津京へ。大津駅ではないので発車案内を確認。",
-            "en": "From Kyoto Station take the JR Kosei Line to Ōtsukyō. Check the board; Ōtsukyō and Ōtsu are different stations."
+            "pt": "De Karasuma Oike, pegue a linha Tōzai até Yamashina e troque pela JR Kosei até Ōtsukyō. Confira o nome no painel: Ōtsukyō e Ōtsu são estações diferentes.",
+            "ja": "烏丸御池から地下鉄東西線で山科へ。JR湖西線に乗り換え大津京で下車。大津京と大津は別の駅なので行先を確認します。",
+            "en": "Take the Tōzai Line from Karasuma Oike to Yamashina, then JR Kosei to Ōtsukyō. Check the departure board because Ōtsukyō and Ōtsu are different stations."
           }
         },
         {
@@ -6319,34 +6383,29 @@
         {
           "id": "kyoto-station-night",
           "name": {
-            "pt": "Volta a Quioto e jantar",
-            "ja": "京都に戻って晩ご飯",
-            "en": "Return to Kyoto for dinner"
+            "pt": "Volta a Karasuma Oike e jantar no centro",
+            "ja": "烏丸御池に戻り、中心部で夕食",
+            "en": "Return to Karasuma Oike and dinner downtown"
           },
           "done": false,
           "minutes": 90,
-          "mapQuery": "京都駅ビル 大階段",
+          "mapQuery": "烏丸御池駅 京都",
           "description": {
-            "pt": "Volte para a base à tarde. Se estiver disposto, suba à Grande Escadaria da estação e veja o átrio iluminado antes do jantar; se estiver cansado, vá direto ao hotel.",
-            "ja": "午後は京都に戻ろ。元気があれば京都駅の大階段と夜のアトリウムを見てから夕食。疲れたらそのまま宿へ。",
-            "en": "Return to Kyoto in the afternoon. If you feel like it, see the station’s Grand Staircase and lit atrium before dinner, or go straight to the hotel."
+            "pt": "Em Biwako-Hamaōtsu, procure um trem que siga pela Tōzai até Karasuma Oike. Se terminar em Kyoto Shiyakusho-mae, troque para mais uma estação ou caminhe. Jante perto do Hearton e deixe a estação JR de Quioto fora do retorno.",
+            "ja": "びわ湖浜大津から東西線直通で烏丸御池へ。京都市役所前止まりなら地下鉄で一駅乗り継ぐか徒歩で。JR京都駅を経由せず、ハートン近くで夕食を。",
+            "en": "At Biwako-Hamaōtsu, look for a service continuing onto the Tōzai Line to Karasuma Oike. If it ends at Kyoto Shiyakusho-mae, change for one stop or walk. Have dinner near Hearton and bypass JR Kyoto Station on the return."
           },
           "travelFrom": {
             "stopId": "hamaotsu",
+            "minutes": 45,
             "mode": "train",
-            "minutes": 48,
             "line": {
-              "pt": "JR Biwako Line a partir de Ōtsu",
-              "ja": "JR琵琶湖線 大津駅から",
-              "en": "JR Biwako Line from Ōtsu"
-            },
-            "note": {
-              "pt": "Caminhe do porto à estação JR Ōtsu e desembarque em Quioto. Se estiver chovendo, compare o trajeto da Keihan via Misasagi.",
-              "ja": "港からJR大津駅へ歩き、京都で下車。雨なら御陵経由の京阪・地下鉄も比較。",
-              "en": "Walk from the port to JR Ōtsu and get off at Kyoto. In rain, compare the Keihan/subway route via Misasagi."
+              "pt": "Keihan Keishin → metrô Tōzai",
+              "ja": "京阪京津線 → 地下鉄東西線",
+              "en": "Keihan Keishin → Tōzai subway"
             }
           },
-          "source": "https://ja.kyoto.travel/article/trail/news/format.php?id=363"
+          "source": "https://www.keihan.co.jp/traffic/station/611/info.html"
         },
         {
           "id": "otsu-history",
@@ -6406,9 +6465,9 @@
           "addressJa": "京都府京都市北区金閣寺町1",
           "mapQuery": "金閣寺 拝観入口",
           "description": {
-            "pt": "Prioridade do dia. Chegue para a abertura às 9h e faça o circuito do lago e do jardim. Da estação de Quioto, use o metrô Karasuma até Kitaōji e o ônibus 204 ou 205 até Kinkakuji-michi. Conte 35–50 min desde a estação.",
-            "ja": "この日の目当ては金閣寺。9時の開門に合わせて池と庭を回ろか。京都駅から地下鉄烏丸線で北大路へ。市バス204か205で金閣寺道下車、京都駅から35〜50分が目安。",
-            "en": "Make this the first visit of the day. Arrive for the 9:00 opening and follow the pond and garden circuit. From Kyoto Station take the Karasuma subway to Kitaōji, then bus 204 or 205 to Kinkakuji-michi. Allow 35–50 minutes from Kyoto Station."
+            "pt": "Chegue perto da abertura, às 9h, para fazer o circuito do lago e do jardim. Do Hearton, pegue o metrô Karasuma em Karasuma Oike até Kitaōji e um ônibus para Kinkakuji-michi. Reserve cerca de 30–45 min para o trajeto.",
+            "ja": "9時の開門に合わせて池と庭園へ。ホテルから烏丸御池へ歩き、烏丸線で北大路、バスで金閣寺道へ。移動は約30〜45分が目安。",
+            "en": "Aim for the 9 a.m. opening and follow the pond and garden path. From Hearton, take the Karasuma Line at Karasuma Oike to Kitaōji, then a bus to Kinkakuji-michi. Allow about 30–45 minutes for the trip."
           },
           "source": "https://www.shokoku-ji.jp/en/kinkakuji/access/"
         },
@@ -6507,9 +6566,9 @@
           "minutes": 95,
           "mapQuery": "先斗町 四条大橋",
           "description": {
-            "pt": "Vá ao rio no fim da tarde e caminhe entre Shijō e Sanjō. Jante em Pontochō ou perto de Kawaramachi e volte cedo se quiser descansar antes de Osaka.",
-            "ja": "夕方は鴨川へ。四条から三条まで歩いて、先斗町か河原町の近くで晩ご飯にしよか。大阪へ行く前に休みたければ早めに宿へ。",
-            "en": "Head to the river in the late afternoon and walk between Shijō and Sanjō. Have dinner in Pontochō or around Kawaramachi, then head back early if you want to rest before Osaka."
+            "pt": "Vá ao rio no fim da tarde e caminhe entre Shijō e Sanjō. Jante em Pontochō ou perto de Kawaramachi e volte cedo se quiser descansar antes de Osaka. Depois do jantar, volte a pé ao Hearton por Sanjō-dōri se estiver confortável.",
+            "ja": "夕方は鴨川へ。四条から三条まで歩いて、先斗町か河原町の近くで晩ご飯にしよか。大阪へ行く前に休みたければ早めに宿へ。 夕食後、歩きやすければ三条通を通ってホテルへ。",
+            "en": "Head to the river in the late afternoon and walk between Shijō and Sanjō. Have dinner in Pontochō or around Kawaramachi, then head back early if you want to rest before Osaka. After dinner, walk back to Hearton via Sanjō-dōri if conditions are comfortable."
           },
           "travelFrom": {
             "stopId": "nishiki",
@@ -6570,17 +6629,17 @@
         {
           "id": "jr-special-rapid",
           "name": {
-            "pt": "JR Special Rapid · Quioto → Osaka/Umeda",
-            "ja": "JR新快速 京都→大阪（梅田）",
-            "en": "JR Special Rapid · Kyoto → Osaka/Umeda"
+            "pt": "JR Special Rapid · Quioto → Shin-Osaka",
+            "ja": "JR新快速・京都 → 新大阪",
+            "en": "JR Special Rapid · Kyoto → Shin-Osaka"
           },
-          "minutes": 30,
+          "minutes": 27,
           "yen": 580,
           "url": "https://www.westjr.co.jp/global/en/",
           "description": {
-            "pt": "Trem comum, sem reserva. Em Umeda, troque para metrô Midōsuji se o hotel for em Namba; tarifa do metrô à parte.",
-            "ja": "新快速は予約不要。なんば泊なら梅田で御堂筋線に乗り換え、地下鉄運賃は別。",
-            "en": "No reservation. Change to the Midōsuji subway at Umeda for Namba; subway fare is extra."
+            "pt": "Do Hearton, vá de Karasuma Oike à estação de Quioto. Desça do Special Rapid em Shin-Osaka e pegue a Midōsuji direto a Namba, saída 30. Evita cruzar a estação de Umeda com mala. Os metrôs são cobrados à parte.",
+            "ja": "ホテルから烏丸御池経由で京都駅へ。新快速は新大阪で下車し、御堂筋線でなんば駅30番出口へ。荷物を持って梅田を横断せずに移動できます。地下鉄運賃は別です。",
+            "en": "From Hearton, take the subway from Karasuma Oike to Kyoto Station. Leave the Special Rapid at Shin-Osaka and take the Midōsuji Line directly to Namba, Exit 30. This avoids crossing the Umeda station complex with luggage. Subway fares are separate."
           },
           "priceSource": "https://www.westjr.co.jp/global/en/ir/library/fact-sheets/2026/pdf/fact2026.pdf",
           "priceCheckedOn": "2026-11-14"
@@ -6588,17 +6647,17 @@
         {
           "id": "hankyu-limited-express",
           "name": {
-            "pt": "Hankyu · Kyoto-Kawaramachi → Osaka-Umeda",
-            "ja": "阪急特急 京都河原町→大阪梅田",
-            "en": "Hankyu · Kyoto-Kawaramachi → Osaka-Umeda"
+            "pt": "Hankyu · Karasuma → Osaka-Umeda",
+            "ja": "阪急・烏丸 → 大阪梅田",
+            "en": "Hankyu · Karasuma → Osaka-Umeda"
           },
           "minutes": 45,
           "yen": 410,
           "url": "https://www.hankyu.co.jp/global/en/",
           "description": {
-            "pt": "Pode compensar se estiver perto de Shijō ou Kawaramachi. Use o carro comum; o assento PRiVACE tem suplemento.",
-            "ja": "四条や河原町泊なら便利。一般車へ。PRiVACEの座席は別料金。",
-            "en": "Handy from Shijō or Kawaramachi. Use a regular car; PRiVACE seating costs extra."
+            "pt": "A estação Hankyu Karasuma fica a uma caminhada ou uma parada de metrô do Hearton. Em Umeda, troque para a Midōsuji até Namba. Use o carro comum. O metrô e assentos PRiVACE são à parte.",
+            "ja": "ホテルから阪急烏丸駅へは徒歩または地下鉄で一駅。梅田で御堂筋線のなんば方面に乗り換えます。一般車を利用。地下鉄とPRiVACEは別料金。",
+            "en": "Hankyu Karasuma is a walk or one subway stop from Hearton. At Umeda, change to the Midōsuji Line for Namba. Use a regular car. Subway fares and PRiVACE seats cost extra."
           },
           "priceSource": "https://www.hankyu.co.jp/global/en/",
           "priceCheckedOn": "2026-11-14"
@@ -6621,18 +6680,20 @@
         {
           "id": "namba-bags",
           "name": {
-            "pt": "Deixe as malas em Namba",
-            "ja": "なんばで荷物を預ける",
-            "en": "Drop bags in Namba"
+            "pt": "Deixar a mala no APA Tower em Namba",
+            "ja": "大阪なんば駅タワーで荷物を預ける",
+            "en": "Drop bags at APA Tower in Namba"
           },
           "done": false,
-          "minutes": 40,
-          "mapQuery": "大阪メトロ なんば駅",
+          "minutes": 30,
+          "mapQuery": "アパホテル＆リゾート〈大阪なんば駅タワー〉 大阪府大阪市浪速区湊町1丁目2-13",
           "description": {
-            "pt": "A partir da estação JR Osaka, a linha Midōsuji liga Umeda e Namba. Se o quarto não abriu, deixe a mala e volte só para o check-in.",
-            "ja": "JR大阪駅から地下鉄梅田へ、御堂筋線でなんば。部屋がまだなら荷物だけ預けて出かけよう。",
-            "en": "From JR Osaka Station walk to Umeda subway and take the Midōsuji Line to Namba. If the room is not ready, leave your luggage and check in later."
-          }
+            "pt": "De Shin-Osaka, pegue a linha Midōsuji para Namba e siga para a saída 30 ou OCAT/JR Namba. Pergunte sobre guardar a mala no APA Tower até o check-in. Deixe o passeio a pé para depois de largar a bagagem.",
+            "ja": "新大阪から御堂筋線でなんばへ。30番出口またはOCAT・JR難波の案内に従い、APAタワーにチェックインまで荷物を預けられるか確認します。身軽になってから散策へ。",
+            "en": "From Shin-Osaka, take the Midōsuji Line to Namba and follow signs for Exit 30 or OCAT/JR Namba. Ask APA Tower to hold your bags until check-in. Start the walking loop only after dropping them."
+          },
+          "addressJa": "大阪府大阪市浪速区湊町1丁目2-13",
+          "source": "https://www3.apahotel.com/en/hotel/kansai/osaka/osaka-namba-ekimae-tower/pamphlet/"
         },
         {
           "id": "namba-yasaka",
@@ -6652,54 +6713,10 @@
           },
           "travelFrom": {
             "stopId": "namba-bags",
-            "mode": "walk",
-            "minutes": 15
+            "minutes": 12,
+            "mode": "walk"
           },
           "source": "https://osaka-info.jp/en/spot/nanbayasakajinja/"
-        },
-        {
-          "id": "kuromon",
-          "name": {
-            "pt": "Mercado Kuromon e almoço",
-            "ja": "黒門市場と昼ご飯",
-            "en": "Kuromon Market and lunch"
-          },
-          "done": false,
-          "minutes": 65,
-          "mapQuery": "黒門市場 日本橋",
-          "description": {
-            "pt": "Caminhe pela galeria do mercado e escolha um almoço simples. Compare os preços das porções e conte com os arredores de Nipponbashi se preferir um teishoku.",
-            "ja": "黒門市場のアーケードを歩いて昼ご飯を選ぼう。食べ歩きの値段を見比べて、定食なら日本橋の周りも候補に。",
-            "en": "Walk the covered market and pick a simple lunch. Compare the price of small portions or look around Nipponbashi for a set meal."
-          },
-          "travelFrom": {
-            "stopId": "namba-yasaka",
-            "mode": "walk",
-            "minutes": 20
-          },
-          "source": "https://kuromon.com/"
-        },
-        {
-          "id": "shitennoji",
-          "name": {
-            "pt": "Templo Shitennō-ji",
-            "ja": "四天王寺",
-            "en": "Shitennō-ji Temple"
-          },
-          "done": false,
-          "minutes": 60,
-          "mapQuery": "四天王寺 中心伽藍",
-          "description": {
-            "pt": "Veja a pagoda de cinco andares. Mire chegar até 15h para visitar o recinto central, que no inverno costuma fechar às 16h. Se chegar mais tarde, dá para ver o templo por fora antes de seguir a Shinsekai.",
-            "ja": "五重塔を見よう。冬は中心伽藍が通常16時までなので、15時ごろまでに着くとゆっくり回れる。遅くなったら外から眺めて新世界へ。",
-            "en": "See the five-storey pagoda. Aim to arrive by 15:00 for time inside the central precinct, which normally closes at 16:00 in winter. If you arrive later, see the temple from outside before continuing to Shinsekai."
-          },
-          "travelFrom": {
-            "stopId": "kuromon",
-            "mode": "walk",
-            "minutes": 27
-          },
-          "source": "https://www.shitennoji.or.jp/admission.html"
         },
         {
           "id": "shinsekai",
@@ -6712,16 +6729,60 @@
           "minutes": 85,
           "mapQuery": "通天閣 ジャンジャン横丁 新世界",
           "description": {
-            "pt": "Caminhe pelas ruas da torre e pela Janjan Yokocho. Se quiser, faça uma pausa para kushikatsu. Decida pela subida à torre conforme a fila e a visibilidade.",
-            "ja": "通天閣の周りとジャンジャン横丁を歩こう。小腹がすいたら串カツを。展望台は列と空模様を見て決めよう。",
-            "en": "Explore the streets around the tower and Janjan Yokocho. Stop for kushikatsu if you feel like a snack. Decide whether to go up the tower based on the queue and visibility."
+            "pt": "Caminhe pelas ruas da torre e pela Janjan Yokocho. Se quiser, faça uma pausa para kushikatsu. Decida pela subida à torre conforme a fila e a visibilidade. Faça uma passagem curta se quiser almoçar cedo no Kuromon.",
+            "ja": "通天閣の周りとジャンジャン横丁を歩こう。小腹がすいたら串カツを。展望台は列と空模様を見て決めよう。 黒門市場で早めに昼食を取るなら、新世界は短めに。",
+            "en": "Explore the streets around the tower and Janjan Yokocho. Stop for kushikatsu if you feel like a snack. Decide whether to go up the tower based on the queue and visibility. Keep this visit short if you want an early lunch at Kuromon."
+          },
+          "travelFrom": {
+            "stopId": "namba-yasaka",
+            "minutes": 24,
+            "mode": "walk"
+          },
+          "source": "https://www.osaka-info.jp/en/spot/shinsekai/"
+        },
+        {
+          "id": "shitennoji",
+          "name": {
+            "pt": "Templo Shitennō-ji",
+            "ja": "四天王寺",
+            "en": "Shitennō-ji Temple"
+          },
+          "done": false,
+          "minutes": 60,
+          "mapQuery": "四天王寺 中心伽藍",
+          "description": {
+            "pt": "Siga a leste de Shinsekai para ver o pagode de cinco andares antes de voltar ao norte. Se sair tarde do hotel, priorize a entrada no templo ou veja apenas o exterior. O recinto central costuma fechar às 16h no inverno.",
+            "ja": "新世界から東へ歩いて五重塔を見た後、北へ向かいます。出発が遅れたら拝観を優先するか、外から見学を。冬の中心伽藍は通常16時に閉まります。",
+            "en": "Walk east from Shinsekai to see the five-storey pagoda before turning north. If you start late, prioritize the temple interior or view it from outside. The central precinct normally closes at 4 p.m. in winter."
+          },
+          "travelFrom": {
+            "stopId": "shinsekai",
+            "minutes": 20,
+            "mode": "walk"
+          },
+          "source": "https://www.shitennoji.or.jp/admission.html"
+        },
+        {
+          "id": "kuromon",
+          "name": {
+            "pt": "Mercado Kuromon e almoço",
+            "ja": "黒門市場と昼ご飯",
+            "en": "Kuromon Market and lunch"
+          },
+          "done": false,
+          "minutes": 65,
+          "mapQuery": "黒門市場 日本橋",
+          "description": {
+            "pt": "Caminhe pela galeria do mercado e escolha um almoço simples. Compare os preços das porções e conte com os arredores de Nipponbashi se preferir um teishoku. Se chegar tarde, procure uma refeição em Nipponbashi ou Namba em vez de contar com as bancas abertas.",
+            "ja": "黒門市場のアーケードを歩いて昼ご飯を選ぼう。食べ歩きの値段を見比べて、定食なら日本橋の周りも候補に。 遅くなったら市場の閉店に備え、日本橋かなんばで食事を。",
+            "en": "Walk the covered market and pick a simple lunch. Compare the price of small portions or look around Nipponbashi for a set meal. If you arrive late, eat around Nipponbashi or Namba in case the stalls are closing."
           },
           "travelFrom": {
             "stopId": "shitennoji",
-            "mode": "walk",
-            "minutes": 20
+            "minutes": 24,
+            "mode": "walk"
           },
-          "source": "https://www.osaka-info.jp/en/spot/shinsekai/"
+          "source": "https://kuromon.com/"
         },
         {
           "id": "hozenji",
@@ -6734,19 +6795,14 @@
           "minutes": 25,
           "mapQuery": "法善寺 法善寺横丁",
           "description": {
-            "pt": "Volte a Namba no fim da tarde. Se precisar fazer check-in, pare no hotel e passe depois pelo pequeno templo e pela viela de pedra.",
-            "ja": "夕方に難波へ戻ろう。チェックインがまだなら先に宿へ寄ってから、小さな法善寺と石畳の横丁へ。",
-            "en": "Return to Namba in the late afternoon. Check in if you still need to, then see the small temple and its stone alley."
+            "pt": "Do Kuromon, atravesse a pé até o pequeno templo e o beco de pedra. Se o quarto já estiver disponível e quiser descansar, volte ao APA Tower antes de Dōtonbori.",
+            "ja": "黒門市場から法善寺と石畳の横丁へ。部屋の準備ができていれば、道頓堀の前にAPAタワーへ戻って休憩できます。",
+            "en": "From Kuromon, walk to the little temple and stone alley. If the room is ready and you want a rest, check in at APA Tower before Dōtonbori."
           },
           "travelFrom": {
-            "stopId": "shinsekai",
-            "mode": "walk",
-            "minutes": 30,
-            "note": {
-              "pt": "Se preferir poupar as pernas, use a Midōsuji de Dōbutsuen-mae até Namba e termine a pé.",
-              "ja": "足を休めたければ、動物園前から御堂筋線でなんばへ。駅からは歩いてすぐ。",
-              "en": "To save your legs, take the Midōsuji Line from Dōbutsuen-mae to Namba and walk the final stretch."
-            }
+            "stopId": "kuromon",
+            "minutes": 9,
+            "mode": "walk"
           }
         },
         {
@@ -6812,9 +6868,9 @@
           "minutes": 15,
           "mapQuery": "近鉄奈良駅 行基広場",
           "description": {
-            "pt": "Pegue o rápido expresso ou o expresso da Kintetsu em Osaka-Namba. Conte 40–50 min e tente chegar a Nara por volta das 10h. Até esse horário, o organizador publica a confirmação do festival conforme o tempo.",
-            "ja": "大阪難波から近鉄の快速急行か急行で約40〜50分。10時ごろの奈良到着が目安。天候による山焼きの開催可否は、当日10時までに公式サイトで発表されるよ。",
-            "en": "Take a Kintetsu rapid express or express from Osaka-Namba. Allow 40–50 minutes and aim to reach Nara around 10 a.m. By then the organizers will have posted their weather decision for the festival."
+            "pt": "Do APA Tower, siga a pé para a estação Osaka-Namba da Kintetsu, com destino a Nara. Pegue o rápido expresso ou o expresso da Kintetsu em Osaka-Namba. Conte 40–50 min e tente chegar a Nara por volta das 10h. Até esse horário, o organizador publica a confirmação do festival conforme o tempo.",
+            "ja": "APAタワーから近鉄大阪難波駅へ歩き、奈良方面へ。大阪難波から近鉄の快速急行か急行で約40〜50分。10時ごろの奈良到着が目安。天候による山焼きの開催可否は、当日10時までに公式サイトで発表されるよ。",
+            "en": "Walk from APA Tower to Kintetsu’s Osaka-Namba Station for Nara. Take a Kintetsu rapid express or express from Osaka-Namba. Allow 40–50 minutes and aim to reach Nara around 10 a.m. By then the organizers will have posted their weather decision for the festival."
           },
           "source": "https://www.kintetsu.co.jp/foreign/english/"
         },
@@ -6922,9 +6978,9 @@
           "minutes": 80,
           "mapQuery": "大阪難波駅",
           "description": {
-            "pt": "Depois de ver as chamas, volte a pé para Kintetsu-Nara e pegue o trem para Osaka-Namba. Deixe o jantar perto da hospedagem para ter flexibilidade na saída do festival.",
-            "ja": "山焼きを見たら近鉄奈良駅まで歩き、大阪難波行きの電車へ。帰りは混みやすいので、晩ご飯はなんばの宿の近くで。",
-            "en": "After watching the hillside burn, walk back to Kintetsu Nara and take the train to Osaka-Namba. Plan dinner near the hotel so you can take your time leaving the festival."
+            "pt": "Depois de ver as chamas, volte a pé para Kintetsu-Nara e pegue o trem para Osaka-Namba. Deixe o jantar perto da hospedagem para ter flexibilidade na saída do festival. Volte a pé ao APA Tower depois do jantar.",
+            "ja": "山焼きを見たら近鉄奈良駅まで歩き、大阪難波行きの電車へ。帰りは混みやすいので、晩ご飯はなんばの宿の近くで。 夕食後はAPAタワーまで歩いて戻ります。",
+            "en": "After watching the hillside burn, walk back to Kintetsu Nara and take the train to Osaka-Namba. Plan dinner near the hotel so you can take your time leaving the festival. Walk back to APA Tower after dinner."
           },
           "travelFrom": {
             "stopId": "wakakusa-yamayaki",
@@ -6999,9 +7055,9 @@
           "minutes": 120,
           "mapQuery": "大阪城 天守閣 大手門",
           "description": {
-            "pt": "Comece pelo castelo de manhã. De Namba, vá pela Midōsuji até Hommachi, troque para a Chūō e desça em Tanimachi 4-chōme. Entre pelo portão Ōtemon para ver fossos e muralhas. O museu e a vista da torre custam ¥1.200. A última entrada publicada é às 17h30 e a fila pode encerrar antes.",
-            "ja": "朝は大阪城から。なんばから御堂筋線で本町、中央線に乗り換えて谷町四丁目へ。大手門から堀と石垣を見よう。天守閣の展示と展望は大人1,200円。最終入館は17時30分やけど、混んでいると早めに列が締まることも。",
-            "en": "Start at Osaka Castle in the morning. From Namba take the Midōsuji Line to Hommachi, then the Chūō Line to Tanimachi 4-chōme. Enter at Ōtemon for the moats and walls. The museum and tower view cost ¥1,200. Posted last admission is 17:30 and the queue may close earlier."
+            "pt": "Saia de Namba pela linha Midōsuji, troque em Hommachi para a Chūō e desça em Tanimachi 4-chōme de manhã. Entre pelo portão Ōtemon para ver fossos e muralhas. O museu e a vista da torre custam ¥1.200. A última entrada publicada é às 17h30 e a fila pode encerrar antes.",
+            "ja": "なんばから御堂筋線、本町で中央線に乗り換えて谷町四丁目へ。大手門から入り、堀と石垣を見学します。天守閣の展示と展望は大人1,200円。最終入館は17時30分やけど、混んでいると早めに列が締まることも。",
+            "en": "Take the Midōsuji Line from Namba, change to the Chūō Line at Hommachi and get off at Tanimachi 4-chōme in the morning. Enter at Ōtemon for the moats and walls. The museum and tower view cost ¥1,200. Posted last admission is 17:30 and the queue may close earlier."
           },
           "source": "https://www.osakacastle.net/guide/?lang=ja"
         },
@@ -7140,10 +7196,11 @@
           "minutes": 55,
           "mapQuery": "ユニバーサルシティ駅",
           "description": {
-            "pt": "Saindo de Osaka-Namba, vá de Hanshin a Nishikujō e troque para JR Yumesaki Line. Tome café antes de entrar. Confira o horário do dia e programe margem antes da abertura.",
-            "ja": "大阪難波から阪神で西九条、JRゆめ咲線に乗り換え。朝食は入園前に。当日の開園時間を調べて早めに着こう。",
-            "en": "Take Hanshin from Osaka-Namba to Nishikujō and change to JR Yumesaki Line. Eat breakfast before entering. Check the day’s opening hours and arrive early."
-          }
+            "pt": "Do APA Tower, caminhe até Osaka-Namba. Pegue a Hanshin até Nishikujō e troque pela JR Yumesaki para Universal City. Volte pelo mesmo caminho. Confira a abertura do parque e chegue cedo.",
+            "ja": "APAタワーから大阪難波駅へ。阪神で西九条、JRゆめ咲線に乗り換えてユニバーサルシティへ。帰りも同じ経路。開園時間を確認し、早めの到着を。",
+            "en": "Walk from APA Tower to Osaka-Namba. Take Hanshin to Nishikujō and change to the JR Yumesaki Line for Universal City. Return the same way. Check park hours and arrive early."
+          },
+          "source": "https://www.hanshin.co.jp/global/en/timetable_gare/"
         },
         {
           "id": "usj-park",
@@ -7226,9 +7283,9 @@
           "minutes": 20,
           "mapQuery": "JR姫路駅 北口",
           "description": {
-            "pt": "Saia cedo. O JR Special Rapid leva cerca de 1h da estação Osaka até Himeji. Da saída norte já dá para ver a direção do castelo.",
-            "ja": "朝早く、JR大阪駅から新快速で姫路まで約1時間。北口を出ればお城の方角が見える。",
-            "en": "Start early. JR Special Rapid takes about an hour from Osaka Station to Himeji. The north exit faces the castle."
+            "pt": "Saia cedo. De Namba, pegue a Midōsuji para Umeda, caminhe até a JR Osaka e pegue um Special Rapid para Himeji. Reserve cerca de 1h25–1h45 desde o hotel. A saída norte de Himeji fica de frente para o castelo.",
+            "ja": "早めに出発。なんばから御堂筋線で梅田、JR大阪駅から新快速で姫路へ。ホテルから約1時間25分〜1時間45分。姫路駅北口は城の方向です。",
+            "en": "Start early. Take the Midōsuji Line from Namba to Umeda, walk to JR Osaka and board a Special Rapid to Himeji. Allow about 1 hr 25 min to 1 hr 45 min from the hotel. Himeji’s north exit faces the castle."
           }
         },
         {
@@ -7344,16 +7401,16 @@
           "minutes": 90,
           "mapQuery": "三宮駅 ステーキランド神戸館",
           "description": {
-            "pt": "Caminhe até Sannomiya para jantar carne Kobe se estiver com fome e quiser estender o dia. Se já comeu em Nankinmachi, pode voltar direto a Namba pela Hanshin de Motomachi em um serviço direto ou com conexão.",
-            "ja": "夕食も神戸で食べるなら三宮まで歩いて神戸牛を。南京町で済ませたら、阪神元町から直通または乗り継ぎで大阪難波へ戻ろう。",
-            "en": "Walk to Sannomiya for Kobe beef if you're hungry and want to extend the day. If you already ate in Nankinmachi, take Hanshin from Motomachi to Osaka-Namba, changing trains if needed."
+            "pt": "Caminhe até Sannomiya para jantar carne Kobe se estiver com fome e quiser estender o dia. Se já comeu em Nankinmachi, pode voltar direto a Namba pela Hanshin de Motomachi em um serviço direto ou com conexão. Para voltar, procure na Hanshin Kobe-Sannomiya um rápido com destino a Osaka-Namba ou faça a conexão em Amagasaki. Assim, você termina perto do APA Tower.",
+            "ja": "夕食も神戸で食べるなら三宮まで歩いて神戸牛を。南京町で済ませたら、阪神元町から直通または乗り継ぎで大阪難波へ戻ろう。 帰りは阪神神戸三宮から大阪難波方面の直通列車を探すか、尼崎で乗り換え。APAタワーの近くに着きます。",
+            "en": "Walk to Sannomiya for Kobe beef if you're hungry and want to extend the day. If you already ate in Nankinmachi, take Hanshin from Motomachi to Osaka-Namba, changing trains if needed. For the return, look for a Hanshin through service from Kobe-Sannomiya to Osaka-Namba or change at Amagasaki. That puts you close to APA Tower."
           },
           "travelFrom": {
             "stopId": "nankinmachi",
             "mode": "walk",
             "minutes": 20
           },
-          "source": "https://steakland.jp/content/",
+          "source": "https://www.hanshin.co.jp/global/en/timetable_gare/",
           "optional": true
         }
       ],
@@ -7381,9 +7438,9 @@
           "yen": 9890,
           "url": "https://smart-ex.jp/en/",
           "description": {
-            "pt": "Saia pela manhã. Preço da classe comum sem reserva; confirme o carro livre no dia e o transporte de Namba até Shin-Osaka.",
-            "ja": "朝の便へ。普通車自由席の額。自由席の号車と、なんばから新大阪への移動を確認。",
-            "en": "Leave in the morning. Ordinary unreserved fare; check unreserved cars and allow time from Namba to Shin-Osaka."
+            "pt": "Do APA Tower, entre no metrô pela saída 30 e pegue a Midōsuji até Shin-Osaka. Reserve folga para a troca ao Shinkansen. Ao chegar a Hiroshima, use o lado norte para caminhar ao APA Shinkansenguchi. A tarifa indicada é do Shinkansen sem reserva.",
+            "ja": "APAタワーからなんば駅30番出入口へ。御堂筋線で新大阪に向かい、新幹線への乗り換えに余裕を。広島では北口からAPA新幹線口まで徒歩。表示額は新幹線自由席の目安です。",
+            "en": "From APA Tower, enter Namba subway by Exit 30 and take the Midōsuji Line to Shin-Osaka. Allow time to find the Shinkansen. At Hiroshima use the north exit to walk to APA Shinkansenguchi. The listed fare covers the unreserved Shinkansen."
           },
           "priceSource": "https://smart-ex.jp/en/product/plan/service/pdf/service_fares_non_reserved.pdf",
           "priceCheckedOn": "2026-11-14"
@@ -7399,9 +7456,9 @@
           "yen": 10750,
           "url": "https://smart-ex.jp/en/",
           "description": {
-            "pt": "Referência para assento comum reservado na tabela da JR. Confira o valor do trem escolhido e reserve área para bagagem acima de 160 cm, se aplicável.",
-            "ja": "JR掲載の普通車指定席参考額。便ごとの価格を確認し、3辺計160cm超の荷物があれば対象席を予約。",
-            "en": "JR’s ordinary reserved-seat reference. Check the selected train and book a baggage seat if your bag exceeds 160 cm total dimensions."
+            "pt": "Referência para assento comum reservado na tabela da JR. Confira o valor do trem escolhido e reserve área para bagagem acima de 160 cm, se aplicável. Do APA Tower, use a Midōsuji de Namba a Shin-Osaka e saia pelo lado Shinkansen ao chegar a Hiroshima.",
+            "ja": "JR掲載の普通車指定席参考額。便ごとの価格を確認し、3辺計160cm超の荷物があれば対象席を予約。 APAタワーからなんば駅へ。御堂筋線で新大阪、広島到着後は新幹線口へ。",
+            "en": "JR’s ordinary reserved-seat reference. Check the selected train and book a baggage seat if your bag exceeds 160 cm total dimensions. From APA Tower take the Midōsuji Line from Namba to Shin-Osaka and use the Shinkansen exit at Hiroshima."
           },
           "priceSource": "https://tickets.jr-odekake.net/shohindb/view/consumer/tokutoku/detail.html?arrArea=08&depArea=05&shnId=126000198",
           "priceCheckedOn": "2026-11-14",
@@ -7425,19 +7482,20 @@
         {
           "id": "hiroshima-bags",
           "name": {
-            "pt": "Chegada e depósito das malas",
-            "ja": "広島に着いて荷物を預ける",
-            "en": "Arrive in Hiroshima and drop bags"
+            "pt": "Deixar a mala no APA da saída Shinkansen",
+            "ja": "新幹線口のAPAに荷物を預ける",
+            "en": "Drop bags at APA by the Shinkansen exit"
           },
           "done": false,
-          "minutes": 45,
-          "mapQuery": "広島駅 南口",
+          "minutes": 35,
+          "mapQuery": "アパホテル〈広島駅前新幹線口〉 広島県広島市東区上大須賀町2-29",
           "description": {
-            "pt": "Chegue de manhã e faça uma pausa para almoço. Se despachou a mala e a hospedagem aceitou receber, pode seguir direto ao parque e fazer check-in à noite.",
-            "ja": "午前のうちに到着して昼休憩。宿が荷物を受け取っているなら、公園へ直行して夜にチェックインしても。",
-            "en": "Arrive in the morning and pause for lunch. If the hotel accepted your forwarded bag, you can head for the park and check in that evening."
+            "pt": "Saia pelo lado norte da estação Hiroshima e caminhe cerca de 4 min até o hotel. Guarde a mala se o quarto ainda não estiver pronto. Volte à estação para pegar o bonde ao Memorial da Paz.",
+            "ja": "広島駅新幹線口（北口）からホテルまで徒歩約4分。部屋の準備前なら荷物を預け、駅へ戻って平和記念公園方面の広電に乗ります。",
+            "en": "Leave through Hiroshima Station’s north exit and walk about 4 minutes to the hotel. Drop bags if the room is not ready. Return to the station for the streetcar to the Peace Memorial."
           },
-          "source": "https://www.hiroden-hiroshima-st.jp/"
+          "source": "https://www3.apahotel.com/en/hotel/chushikoku/hiroshima/hiroshima-ekimae-shinkansenguchi/",
+          "addressJa": "広島県広島市東区上大須賀町2-29"
         },
         {
           "id": "peace-park",
@@ -7456,17 +7514,17 @@
           },
           "travelFrom": {
             "stopId": "hiroshima-bags",
-            "mode": "train",
             "minutes": 30,
+            "mode": "train",
             "line": {
-              "pt": "Bonde Hiroden 2 ou 6",
-              "ja": "広電2・6号線",
-              "en": "Hiroden streetcar 2 or 6"
+              "pt": "Hiroden 2 ou 6",
+              "ja": "広電 2号線・6号線",
+              "en": "Hiroden 2 or 6"
             },
             "note": {
-              "pt": "Confira a linha no painel e desça em Genbaku Dome-mae.",
-              "ja": "行先表示を見て原爆ドーム前で下車。",
-              "en": "Check the route board and get off at Genbaku Dome-mae."
+              "pt": "Da estação Hiroshima, desça em Genbaku Dome-mae.",
+              "ja": "広島駅から原爆ドーム前で下車。",
+              "en": "From Hiroshima Station, get off at Genbaku Dome-mae."
             }
           },
           "source": "https://dive-hiroshima.com/explore/2730/"
@@ -7569,9 +7627,9 @@
           "minutes": 25,
           "mapQuery": "JR西日本宮島フェリー 宮島口",
           "description": {
-            "pt": "Pegue a JR Sanyō Line desde Hiroshima, cerca de 30 min de trem, e caminhe até o cais. O ferry JR custa ¥200 por sentido, mais ¥100 de taxa ao entrar na ilha.",
-            "ja": "広島からJR山陽本線で約30分、駅から桟橋へ。JRフェリーは片道200円、入島時に訪問税100円。",
-            "en": "Take the JR Sanyō Line about 30 min from Hiroshima and walk to the pier. The JR ferry is ¥200 each way plus ¥100 island visitor tax on entry."
+            "pt": "Do hotel, entre na estação de Hiroshima pela saída norte. Pegue a JR Sanyō Line desde Hiroshima, cerca de 30 min de trem, e caminhe até o cais. O ferry JR custa ¥200 por sentido, mais ¥100 de taxa ao entrar na ilha.",
+            "ja": "ホテルから広島駅北口へ。広島からJR山陽本線で約30分、駅から桟橋へ。JRフェリーは片道200円、入島時に訪問税100円。",
+            "en": "Enter Hiroshima Station through the north entrance from the hotel. Take the JR Sanyō Line about 30 min from Hiroshima and walk to the pier. The JR ferry is ¥200 each way plus ¥100 island visitor tax on entry."
           },
           "source": "https://jr-miyajimaferry.co.jp/fare/"
         },
@@ -7731,9 +7789,9 @@
           "yen": 9430,
           "url": "https://smart-ex.jp/en/",
           "description": {
-            "pt": "Referência SmartEX na classe comum reservada; compare com assento livre no horário desejado. Este trecho não entra no passe Northern Kyushu.",
-            "ja": "スマートEXの普通車指定席参考額。希望の便で自由席とも比較。北部九州レールパス対象外。",
-            "en": "SmartEX ordinary reserved reference; compare with an unreserved seat at your chosen time. Not covered by the Northern Kyushu Rail Pass."
+            "pt": "Referência SmartEX na classe comum reservada; compare com assento livre no horário desejado. Este trecho não entra no passe Northern Kyushu. Saia do hotel a pé para o portão norte da estação. Em Hakata, use a saída Hakata e caminhe até o Smile Hotel.",
+            "ja": "スマートEXの普通車指定席参考額。希望の便で自由席とも比較。北部九州レールパス対象外。 ホテルから広島駅北口へ徒歩で。博多到着後は博多口からスマイルホテルへ。",
+            "en": "SmartEX ordinary reserved reference; compare with an unreserved seat at your chosen time. Not covered by the Northern Kyushu Rail Pass. Walk to Hiroshima Station’s north entrance from the hotel. In Hakata, use the Hakata Exit and walk to Smile Hotel."
           },
           "priceSource": "https://tickets.jr-odekake.net/shohindb/view/consumer/tokutoku/detail.html?arrArea=08&depArea=05&shnId=126000198",
           "priceCheckedOn": "2026-11-14",
@@ -7756,19 +7814,20 @@
         {
           "id": "hakata-hotel",
           "name": {
-            "pt": "Hakata · deixe a mala e confira os trens",
-            "ja": "博多で荷物預けと特急の確認",
-            "en": "Drop bags in Hakata and check the trains"
+            "pt": "Deixar a mala no Smile Hotel Hakata Ekimae",
+            "ja": "スマイルホテル博多駅前で荷物を預ける",
+            "en": "Drop bags at Smile Hotel Hakata Ekimae"
           },
           "done": false,
           "minutes": 50,
-          "mapQuery": "JR博多駅 博多口",
+          "mapQuery": "スマイルホテル博多駅前 福岡県福岡市博多区博多駅前3丁目8-18",
           "description": {
-            "pt": "Deixe a mala perto da saída Hakata. Organize os trens dos três bate-voltas de 30/1 a 1/2 e confira os bilhetes do trecho de Kumamoto a Shin-Yatsushiro se for usar o passe regional.",
-            "ja": "博多口の近くで荷物を預けよう。1月30日〜2月1日の日帰り列車を確認。レールパスを使うなら熊本〜新八代のきっぷも手配しよう。",
-            "en": "Drop off your luggage near the Hakata Exit. Line up the three day trips from January 30 to February 1 and check the tickets for Kumamoto to Shin-Yatsushiro if using the regional pass."
+            "pt": "Use a saída Hakata da estação e caminhe cerca de 6 min até o Smile Hotel. Se chegar antes do horário, pergunte se a recepção pode guardar a mala. Depois siga a pé para Tōchō-ji ou volte à estação para conferir os bilhetes dos bate-voltas.",
+            "ja": "博多口からホテルへ徒歩約6分。早く着いたらフロントに荷物を預けられるか確認します。その後は徒歩で東長寺へ。日帰りの切符を確認するなら駅へ戻ります。",
+            "en": "Use the Hakata Exit and walk about 6 minutes to Smile Hotel. If you arrive early, ask whether the front desk can hold your bags. Walk to Tōchō-ji next or return to the station to check your day-trip tickets."
           },
-          "source": "https://www.jrkyushu.co.jp/yoyaku/"
+          "source": "https://smile-hotels.com/hotels/hakataekimae/",
+          "addressJa": "福岡県福岡市博多区博多駅前3丁目8-18"
         },
         {
           "id": "tochoji",
@@ -8339,9 +8398,9 @@
           "minutes": 15,
           "mapQuery": "博多バスターミナル 太宰府ライナーバス 旅人",
           "description": {
-            "pt": "Pegue o Tabito direto para Dazaifu. Confira os horários de volta antes de embarcar.",
-            "ja": "太宰府行きの直行バス「旅人」へ。乗る前に帰りの便も見ておこう。",
-            "en": "Take the direct Tabito bus to Dazaifu. Check the return departures before boarding."
+            "pt": "Do Smile Hotel, caminhe pelo lado Hakata da estação até o terminal de ônibus. Pegue o Tabito direto para Dazaifu. Confira os horários de volta antes de embarcar.",
+            "ja": "スマイルホテルから博多口側のバスターミナルまで歩きます。太宰府行きの直行バス「旅人」へ。乗る前に帰りの便も見ておこう。",
+            "en": "Walk from Smile Hotel to the bus terminal on the Hakata side of the station. Take the direct Tabito bus to Dazaifu. Check the return departures before boarding."
           },
           "source": "https://nishitetsu.jp/bus/rosen/dazaihu_liner/"
         },
@@ -8659,9 +8718,9 @@
           "yen": 13500,
           "url": "https://www.flypeach.com/application/files/4817/9245/8562/20261021_W26_20261025-20270327_dom_JP.pdf",
           "description": {
-            "pt": "Minha sugestão para 3/2 é o MM455, das 11h10 às 13h30. Chegar de dia deixa a tarde livre para o trem e o hotel. O valor é uma meta para a tarifa básica. Some mala e assento ao comparar.",
-            "ja": "2月3日は福岡11:10発、新千歳13:30着のMM455がおすすめ。明るいうちに着いて、午後はJR移動とチェックインに使える。金額は基本運賃の目安。預け手荷物と座席指定を足して比べよう。",
-            "en": "For Feb 3, I’d take MM455 from 11:10 to 13:30. Arriving by day leaves the afternoon for the train and hotel. The budget is for the base fare. Add bags and seat selection when comparing."
+            "pt": "Minha sugestão para 3/2 é o MM455, das 11h10 às 13h30. Chegar de dia deixa a tarde livre para o trem e o hotel. O valor é uma meta para a tarifa básica. Some mala e assento ao comparar. Do Smile Hotel, caminhe a Hakata e pegue a linha Kūkō do metrô para o terminal doméstico de Fukuoka.",
+            "ja": "2月3日は福岡11:10発、新千歳13:30着のMM455がおすすめ。明るいうちに着いて、午後はJR移動とチェックインに使える。金額は基本運賃の目安。預け手荷物と座席指定を足して比べよう。 スマイルホテルから博多駅へ歩き、地下鉄空港線で福岡空港国内線へ。",
+            "en": "For Feb 3, I’d take MM455 from 11:10 to 13:30. Arriving by day leaves the afternoon for the train and hotel. The budget is for the base fare. Add bags and seat selection when comparing. From Smile Hotel, walk to Hakata and take the Kūkō subway to Fukuoka’s domestic terminal."
           },
           "priceSource": "https://www.flypeach.com/lm/fares/fare_type",
           "priceCheckedOn": "2026-11-14",
@@ -8678,9 +8737,9 @@
           "yen": 18000,
           "url": "https://www.skymark.co.jp/ja/campaign/hokkaido_hajimete/",
           "description": {
-            "pt": "Em 3/2, o SKY777 sai de Fukuoka às 18h05 e pousa às 20h20. O voo serve para passar a tarde em Hakata. Confira o jantar e o check-in tardio. A meta inclui a franquia normal de até 20 kg despachados.",
-            "ja": "2月3日のSKY777は福岡18:05発、新千歳20:20着。午後を博多で過ごせる便。夕食と遅いチェックインを確認しよう。予算は通常の預け手荷物20kg込みの目安。",
-            "en": "On Feb 3, SKY777 leaves Fukuoka at 18:05 and lands at 20:20, leaving the afternoon free in Hakata. Plan dinner and check late arrival with the hotel. The budget includes the usual 20 kg checked allowance."
+            "pt": "Em 3/2, o SKY777 sai de Fukuoka às 18h05 e pousa às 20h20. O voo serve para passar a tarde em Hakata. Confira o jantar e o check-in tardio. A meta inclui a franquia normal de até 20 kg despachados. Confira se o Super Hotel de Susukino pode receber o check-in no horário previsto, contando a viagem desde New Chitose.",
+            "ja": "2月3日のSKY777は福岡18:05発、新千歳20:20着。午後を博多で過ごせる便。夕食と遅いチェックインを確認しよう。予算は通常の預け手荷物20kg込みの目安。 新千歳からの移動も見込み、すすきののスーパーホテルに到着予定時刻を確認します。",
+            "en": "On Feb 3, SKY777 leaves Fukuoka at 18:05 and lands at 20:20, leaving the afternoon free in Hakata. Plan dinner and check late arrival with the hotel. The budget includes the usual 20 kg checked allowance. Confirm that Super Hotel in Susukino can accommodate your expected check-in time, including the trip from New Chitose."
           },
           "priceSource": "https://www.skymark.co.jp/ja/timetabeleandfares/",
           "priceCheckedOn": "2026-11-14",
@@ -8720,33 +8779,35 @@
         {
           "id": "sapporo-checkin",
           "name": {
-            "pt": "Check-in em Sapporo e jantar quente",
-            "ja": "札幌でチェックインと温かい晩ご飯",
-            "en": "Sapporo check-in and a hot dinner"
+            "pt": "Check-in no Super Hotel Sapporo Susukino",
+            "ja": "スーパーホテル札幌・すすきのにチェックイン",
+            "en": "Check in at Super Hotel Sapporo Susukino"
           },
           "done": false,
           "minutes": 100,
-          "mapQuery": "JR札幌駅 南口",
+          "mapQuery": "スーパーホテル札幌・すすきの 北海道札幌市中央区南6条西2丁目8-1",
           "description": {
-            "pt": "Deixe a mala e procure uma tigela de lámen de missô perto do hotel. Se vier no voo da noite, vale jantar antes de embarcar e ir direto descansar.",
-            "ja": "荷物を置いたら、宿の近くで味噌ラーメンを一杯。夜の便なら、福岡で夕食を済ませて宿に直行するのもいい。",
-            "en": "Drop your bags and look for a bowl of miso ramen near the hotel. If you take the evening flight, have dinner before boarding and head straight to bed."
+            "pt": "Deixe a mala e jante perto do hotel. Se o voo chegar à noite ou a neve atrasar a JR, siga direto a Susukino e deixe a iluminação para outro dia.",
+            "ja": "荷物を置いてホテル周辺で夕食。夜遅い到着や雪によるJRの遅れがあれば、すすきのへ直行し、イルミネーションは別の日に。",
+            "en": "Drop your bags and eat near the hotel. If the flight lands late or snow delays JR, head straight to Susukino and save the lights for another day."
           },
           "travelFrom": {
             "stopId": "cts-airport",
+            "minutes": 75,
             "mode": "train",
-            "minutes": 60,
             "line": {
-              "pt": "JR Rapid Airport",
-              "ja": "JR快速エアポート",
-              "en": "JR Rapid Airport"
+              "pt": "JR Airport → metrô Tōhō",
+              "ja": "JRエアポート → 地下鉄東豊線",
+              "en": "JR Airport → Tōhō subway"
             },
             "note": {
-              "pt": "A operadora informa 33–43 min nos serviços rápidos até JR Sapporo e ¥1.230 em assento livre. Some espera e a caminhada final.",
-              "ja": "快速系は札幌まで約33〜43分、自由席で1,230円。待ち時間と駅からの徒歩も含めよう。",
-              "en": "Fast services take roughly 33–43 min to JR Sapporo, ¥1,230 unreserved. Allow the wait and final walk."
+              "pt": "Troque em Sapporo para Hōsui-Susukino e use a saída 7. A linha Namboku até Susukino é alternativa.",
+              "ja": "札幌で東豊線に乗り換え、豊水すすきの駅7番出口へ。南北線すすきの駅も利用できます。",
+              "en": "At Sapporo, change for Hōsui-Susukino and use Exit 7. The Namboku Line to Susukino is an alternative."
             }
-          }
+          },
+          "addressJa": "北海道札幌市中央区南6条西2丁目8-1",
+          "source": "https://www.superhotel.co.jp/s_hotels/susukino/"
         },
         {
           "id": "akapla-luzes",
@@ -8765,12 +8826,12 @@
           },
           "travelFrom": {
             "stopId": "sapporo-checkin",
+            "minutes": 23,
             "mode": "walk",
-            "minutes": 12,
             "note": {
-              "pt": "Estimativa a partir da saída sul da estação JR Sapporo. Ajuste conforme o hotel.",
-              "ja": "JR札幌駅南口からの目安。宿の場所に合わせて調整しよう。",
-              "en": "Estimate from JR Sapporo’s south exit. Adjust for your hotel location."
+              "pt": "Se estiver nevando, use Pole Town até Ōdōri e Chi-Ka-Ho para o trecho ao norte.",
+              "ja": "雪のときはポールタウンで大通へ、北側はチ・カ・ホを利用します。",
+              "en": "In snow, use Pole Town to Ōdōri and Chi-Ka-Ho for the stretch farther north."
             }
           },
           "source": "https://www.sapporo.travel/white-illumination/event/illumination/akapla/",
@@ -8809,9 +8870,9 @@
           "minutes": 130,
           "mapQuery": "さっぽろ雪まつり 大通会場",
           "description": {
-            "pt": "A edição de 2027 começa hoje, 4/2. Veja as esculturas grandes entre os blocos 4 e 10; caminhe só até onde o frio permitir. Consulte iluminação e programação do dia.",
-            "ja": "2027年は今日2/4開幕。4〜10丁目の大雪像を、寒さに合わせて回ろう。当日の点灯や催しを確認。",
-            "en": "The 2027 festival opens today, Feb 4. See the large sculptures between blocks 4 and 10; walk only as far as the cold allows. Check that day’s lighting and program."
+            "pt": "Saia de Susukino para Ōdōri a pé pela passagem Pole Town ou uma estação pela linha Namboku. A edição de 2027 começa hoje, 4/2. Veja as esculturas grandes entre os blocos 4 e 10; caminhe só até onde o frio permitir. Consulte iluminação e programação do dia.",
+            "ja": "すすきのから大通へはポールタウンを歩くか、南北線で一駅。2027年は今日2/4開幕。4〜10丁目の大雪像を、寒さに合わせて回ろう。当日の点灯や催しを確認。",
+            "en": "From Susukino, walk to Ōdōri through Pole Town or ride one stop on the Namboku Line. The 2027 festival opens today, Feb 4. See the large sculptures between blocks 4 and 10; walk only as far as the cold allows. Check that day’s lighting and program."
           },
           "source": "https://www.snowfes.com/news/948.html"
         },
@@ -8847,9 +8908,9 @@
           "minutes": 100,
           "mapQuery": "さっぽろ雪まつり すすきの会場",
           "description": {
-            "pt": "Veja as esculturas de gelo no começo da noite e siga a pé até o Daruma para jantar jingisukan. Se a fila estiver longa, há lámen de missô e soup curry no bairro. Com vento forte, deixe o gelo para sexta.",
-            "ja": "夕方に氷像を見て、歩いてだるまへ行きジンギスカンを焼こう。行列が長ければ近くで味噌ラーメンかスープカレーに。風が強ければ氷像は金曜に回そう。",
-            "en": "See the ice sculptures in the early evening, then walk to Daruma for jingisukan. If the line is long, try miso ramen or soup curry nearby. Save the ice for Friday if it’s windy."
+            "pt": "Veja as esculturas de gelo no começo da noite e siga a pé até o Daruma para jantar jingisukan. Se a fila estiver longa, há lámen de missô e soup curry no bairro. Com vento forte, deixe o gelo para sexta. De lá, o Super Hotel fica a poucos minutos a pé.",
+            "ja": "夕方に氷像を見て、歩いてだるまへ行きジンギスカンを焼こう。行列が長ければ近くで味噌ラーメンかスープカレーに。風が強ければ氷像は金曜に回そう。 氷像会場からホテルまでは徒歩数分です。",
+            "en": "See the ice sculptures in the early evening, then walk to Daruma for jingisukan. If the line is long, try miso ramen or soup curry nearby. Save the ice for Friday if it’s windy. The Super Hotel is a short walk from the ice sculptures."
           },
           "travelFrom": {
             "stopId": "chikaho-break",
@@ -9141,9 +9202,9 @@
           "minutes": 20,
           "mapQuery": "JR小樽駅",
           "description": {
-            "pt": "Volte à estação cedo o suficiente para ter mais de um trem possível. Termine de arrumar a mala ao chegar a Sapporo.",
-            "ja": "最終一本に頼らないよう早めに駅へ。札幌に着いたら荷造りを仕上げよう。",
-            "en": "Get to the station early enough to have more than one train option. Finish packing back in Sapporo."
+            "pt": "Volte pela estação JR Otaru, perto do canal e do mercado. Escolha um trem que deixe outra opção depois e, em Sapporo, siga de metrô para Susukino. Termine de arrumar a mala para o voo do dia seguinte.",
+            "ja": "運河と市場に近いJR小樽駅から帰ります。後続便が残る列車を選び、札幌駅から地下鉄ですすきのへ。翌日の飛行機に備えて荷造りを済ませます。",
+            "en": "Return from JR Otaru Station, near the canal and market. Choose a train with a later backup and take the subway to Susukino from Sapporo. Finish packing for the next day’s flight."
           },
           "travelFrom": {
             "stopId": "otaru-canal",
@@ -9154,7 +9215,8 @@
               "ja": "駅まではゆるい上り。凍結に気をつけて。",
               "en": "Allow for ice and a gradual uphill walk to the station."
             }
-          }
+          },
+          "source": "https://www.jrhokkaido.co.jp/global/english/travel/airport.html"
         }
       ],
       "foodIds": [
@@ -9185,9 +9247,9 @@
           "yen": 16000,
           "url": "https://www.skymark.co.jp/ja/campaign/hokkaido_hajimete/",
           "description": {
-            "pt": "Para 7/2, o SKY712 sai de New Chitose às 11h35 e chega a Haneda às 13h20. Dá para chegar a Ueno de tarde. Saia cedo do hotel e confira a JR antes de ir à estação, pois a neve pode atrasar o trem. O valor é uma meta de orçamento.",
-            "ja": "2月7日は新千歳11:35発、羽田13:20着のSKY712なら午後に上野へ。雪による遅れを見込み、JRの運行を確認して早めに宿を出よう。金額は予算の目安。",
-            "en": "On Feb 7, SKY712 leaves New Chitose at 11:35 and reaches Haneda at 13:20, leaving the afternoon for Ueno. Leave the hotel early and check JR services for snow delays. The fare shown is a budget target."
+            "pt": "Para 7/2, o SKY712 sai de New Chitose às 11h35 e chega a Haneda às 13h20. Dá para chegar a Ueno de tarde. Saia cedo do hotel e confira a JR antes de ir à estação, pois a neve pode atrasar o trem. O valor é uma meta de orçamento. Da estação Hōsui-Susukino, pegue o metrô para Sapporo e depois o JR Airport. Em Tóquio, o hotel fica em Keisei-Ueno.",
+            "ja": "2月7日は新千歳11:35発、羽田13:20着のSKY712なら午後に上野へ。雪による遅れを見込み、JRの運行を確認して早めに宿を出よう。金額は予算の目安。 豊水すすきのから地下鉄でさっぽろへ、JRエアポートに乗り換え。東京の宿は京成上野の隣です。",
+            "en": "On Feb 7, SKY712 leaves New Chitose at 11:35 and reaches Haneda at 13:20, leaving the afternoon for Ueno. Leave the hotel early and check JR services for snow delays. The fare shown is a budget target. Take the subway from Hōsui-Susukino to Sapporo, then the JR Airport train. The hotel in Tokyo is beside Keisei-Ueno."
           },
           "priceSource": "https://www.skymark.co.jp/ja/timetabeleandfares/",
           "priceCheckedOn": "2026-11-14",
@@ -9204,9 +9266,9 @@
           "yen": 12000,
           "url": "https://www.flypeach.com/application/files/4817/9245/8562/20261021_W26_20261025-20270327_dom_JP.pdf",
           "description": {
-            "pt": "Meta sem bagagem despachada incluída. Compare com Haneda após somar malas e o trem de Narita. Ambas as alternativas deixam duas noites em Tóquio.",
-            "ja": "預け荷物なしの予算目安。荷物代と成田からの電車を足して羽田便と比較。どちらでも東京に2泊する。",
-            "en": "Budget target without checked bags. Add bags and the Narita train before comparing with Haneda. Either option leaves two nights in Tokyo."
+            "pt": "Meta sem bagagem despachada incluída. Compare com Haneda após somar malas e o trem de Narita. Ambas as alternativas deixam duas noites em Tóquio. De Narita, o Skyliner deixa você em frente ao APA Keisei Ueno Ekimae, a cerca de 1 min da saída Ikenohata.",
+            "ja": "預け荷物なしの予算目安。荷物代と成田からの電車を足して羽田便と比較。どちらでも東京に2泊する。 成田からはスカイライナーで京成上野へ。池の端口からAPA京成上野駅前まで徒歩約1分です。",
+            "en": "Budget target without checked bags. Add bags and the Narita train before comparing with Haneda. Either option leaves two nights in Tokyo. From Narita, the Skyliner drops you by APA Hotel Keisei Ueno Ekimae, about a 1-minute walk from the Ikenohata Exit."
           },
           "priceSource": "https://www.flypeach.com/lm/fares/fare_type",
           "priceCheckedOn": "2026-11-14",
@@ -9244,17 +9306,17 @@
         {
           "id": "last-checkin",
           "name": {
-            "pt": "Último check-in em Ueno",
-            "ja": "上野の宿にチェックイン",
-            "en": "Last check-in in Ueno"
+            "pt": "Check-in no APA Keisei Ueno Ekimae",
+            "ja": "アパホテル〈京成上野駅前〉にチェックイン",
+            "en": "Check in at APA Keisei Ueno Ekimae"
           },
           "done": false,
           "minutes": 100,
-          "mapQuery": "上野駅",
+          "mapQuery": "アパホテル〈京成上野駅前〉 東京都台東区上野2丁目14-26",
           "description": {
-            "pt": "De Haneda, use Keikyu até Shinagawa e JR até Ueno. De Narita, use Keisei. Conte 55–95 min com esperas e caminhada. Depois de deixar a mala, faça uma pausa e escolha onde jantar a pé do hotel.",
-            "ja": "羽田なら京急で品川、JRで上野。成田なら京成。待ち時間と徒歩を入れて55〜95分。荷物を置いて休んだら、宿から歩けるところで夕食を。",
-            "en": "From Haneda take Keikyu to Shinagawa and JR to Ueno. From Narita take Keisei. Allow 55–95 min with waits and walking. Drop your luggage, take a break and pick a dinner spot near the hotel."
+            "pt": "De Haneda, pegue Keikyu até Shinagawa e JR para Ueno. De Narita, vá de Skyliner até Keisei-Ueno e use a saída Ikenohata. O APA fica do outro lado da rua. Deixe Yushima como opção se ainda houver luz e disposição.",
+            "ja": "羽田からは京急で品川、JRで上野へ。成田からはスカイライナーで京成上野の池の端口へ。道路の向かい側がAPAです。湯島は明るいうちに余裕があれば。",
+            "en": "From Haneda take Keikyu to Shinagawa and JR to Ueno. From Narita take the Skyliner to Keisei-Ueno and use the Ikenohata Exit. APA is across the street. Keep Yushima optional if there’s still daylight and energy."
           },
           "travelFrom": {
             "stopId": "tokyo-airport-domestic",
@@ -9265,7 +9327,9 @@
               "ja": "京急＋JR または京成",
               "en": "Keikyu and JR, or Keisei"
             }
-          }
+          },
+          "addressJa": "東京都台東区上野2丁目14-26",
+          "source": "https://www3.apahotel.com/en/hotel/syutoken/tokyo/keiseiueno-ekimae/"
         },
         {
           "id": "yushima-tenjin",
@@ -9322,9 +9386,9 @@
           "minutes": 40,
           "mapQuery": "歌舞伎座 正面入口 東銀座",
           "description": {
-            "pt": "Veja a fachada do teatro Kabukiza em Higashi-ginza e caminhe pela Harumi-dōri até o relógio no cruzamento de Ginza 4-chōme.",
-            "ja": "東銀座で歌舞伎座の外観を見て、晴海通りを銀座四丁目の時計塔まで歩こう。",
-            "en": "See the Kabukiza theater facade in Higashi-ginza and walk along Harumi-dōri to the clock tower at the Ginza 4-chōme crossing."
+            "pt": "Do hotel, caminhe até o metrô de Ueno e pegue a linha Ginza direto para Ginza. Veja a fachada do teatro Kabukiza em Higashi-ginza e caminhe pela Harumi-dōri até o relógio no cruzamento de Ginza 4-chōme.",
+            "ja": "ホテルから地下鉄上野駅へ歩き、銀座線で銀座へ直行します。東銀座で歌舞伎座の外観を見て、晴海通りを銀座四丁目の時計塔まで歩こう。",
+            "en": "Walk from the hotel to Ueno subway and take the Ginza Line directly to Ginza. See the Kabukiza theater facade in Higashi-ginza and walk along Harumi-dōri to the clock tower at the Ginza 4-chōme crossing."
           },
           "source": "https://www.gotokyo.org/en/spot/29/index.html"
         },
@@ -9385,11 +9449,11 @@
           },
           "done": false,
           "minutes": 105,
-          "mapQuery": "上野駅",
+          "mapQuery": "アパホテル〈京成上野駅前〉 東京都台東区上野2丁目14-26",
           "description": {
-            "pt": "Volte no fim da tarde para separar os presentes, acertar o peso da mala e confirmar o trem e o terminal de Narita. Jante perto do hotel.",
-            "ja": "夕方には宿へ戻り、お土産を分けて荷物の重さを確認。成田行きの電車とターミナルを確認して、近くで晩ご飯。",
-            "en": "Return in the late afternoon to sort gifts, check suitcase weight, and confirm your Narita train and terminal. Have dinner near the hotel."
+            "pt": "Volte no fim da tarde para separar os presentes, acertar o peso da mala e confirmar o trem e o terminal de Narita. Jante perto do hotel. O embarque do dia seguinte é em Keisei-Ueno, junto ao hotel.",
+            "ja": "夕方には宿へ戻り、お土産を分けて荷物の重さを確認。成田行きの電車とターミナルを確認して、近くで晩ご飯。 翌日の列車はホテル横の京成上野駅から。",
+            "en": "Return in the late afternoon to sort gifts, check suitcase weight, and confirm your Narita train and terminal. Have dinner near the hotel. The next day’s train leaves from Keisei-Ueno beside the hotel."
           },
           "travelFrom": {
             "stopId": "forum-marunouchi",
@@ -9405,7 +9469,9 @@
               "ja": "散歩のあと東京駅からJRへ。宿に合わせて上野か御徒町で下車。",
               "en": "Take JR from Tokyo Station after the walk. Get off at Ueno or Okachimachi depending on your hotel."
             }
-          }
+          },
+          "addressJa": "東京都台東区上野2丁目14-26",
+          "source": "https://www3.apahotel.com/en/hotel/syutoken/tokyo/keiseiueno-ekimae/"
         }
       ],
       "foodIds": [
@@ -9436,19 +9502,19 @@
         {
           "id": "ueno-departure",
           "name": {
-            "pt": "Café simples e saída de Ueno",
-            "ja": "上野で朝ご飯、成田へ出発",
-            "en": "A quick breakfast and departure from Ueno"
+            "pt": "Check-out e Skyliner em Keisei-Ueno",
+            "ja": "チェックアウト後、京成上野からスカイライナー",
+            "en": "Check out and board the Skyliner at Keisei-Ueno"
           },
           "done": false,
           "minutes": 70,
           "mapQuery": "京成上野駅",
           "description": {
-            "pt": "Faça check-out e siga ao trem sem passeio longo. Organize documentos, estude o terminal e deixe folga para bagagem e possíveis atrasos.",
-            "ja": "チェックアウトしたら寄り道せず駅へ。書類とターミナルを確認し、荷物や遅れに備えて早めに。",
-            "en": "Check out and go to the train without a long outing. Check documents and terminal and allow extra time for bags or delays."
+            "pt": "Faça check-out no APA e caminhe cerca de 1 min até a entrada Ikenohata de Keisei-Ueno. Embarque no Skyliner com destino ao terminal certo em Narita. Para o voo das 16h55, mire chegar perto de 13h30 e confirme a antecedência da companhia.",
+            "ja": "APAをチェックアウトし、徒歩約1分の京成上野駅池の端口へ。スカイライナーで成田の該当ターミナルまで。16:55発の便なら13:30前後に空港到着を目安に、航空会社の案内も確認します。",
+            "en": "Check out of APA and walk about 1 minute to Keisei-Ueno’s Ikenohata entrance. Take the Skyliner to the right Narita terminal. For the 4:55 p.m. flight, aim to reach Narita around 1:30 p.m. and check your airline’s recommended arrival time."
           },
-          "source": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/"
+          "source": "https://www.keisei.co.jp/keisei/tetudou/skyliner/us/traffic/skyliner_1123.php"
         },
         {
           "id": "nrt-departure",

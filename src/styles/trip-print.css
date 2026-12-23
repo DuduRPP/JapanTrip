@@ -63,3 +63,8 @@ ul.print-list { list-style: disc; }
   .print-book.print-compact .city-seal { width: 12mm; font-size: 7pt; }
   .print-book.print-compact .chapter { font-size: 9pt; }
 }
+
+.print-booking-changes {
+  margin-block: .2em .5em;
+  break-inside: avoid;
+}
