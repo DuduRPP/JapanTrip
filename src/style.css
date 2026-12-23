@@ -259,3 +259,10 @@ p { line-height: 1.55; }
   .print-book .venue-row { display: block; padding-block: .25rem; }
   .print-book .venue-links, .print-book .stop-actions { display: none; }
 }
+
+.booking-dates time { white-space: nowrap; }
+.booked-hotels h3 { margin: 0; }
+.booked-hotels { overflow-wrap: anywhere; }
+.booking-access p { margin-block: .3rem; }
+.booking-links { display: flex; flex-wrap: wrap; gap: .3rem .9rem; }
+.booking-links a { display: inline-flex; align-items: center; min-height: 44px; }

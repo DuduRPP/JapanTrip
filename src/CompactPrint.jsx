@@ -2,11 +2,11 @@ import { Icon } from './Icons';
 
 export const printEditions = {
   pt: { label: 'Formato do PDF', compact: 'Roteiro diário compacto', full: 'Diário completo',
-    mapHint: 'Os links de paradas e locais para comer abrem no Google Maps.' },
+    mapHint: 'Os links de paradas, hotéis reservados e locais para comer abrem no Google Maps.' },
   en: { label: 'PDF format', compact: 'Compact daily itinerary', full: 'Full diary',
-    mapHint: 'Linked stops and food venues open in Google Maps.' },
+    mapHint: 'Linked stops, booked hotels and food venues open in Google Maps.' },
   ja: { label: 'PDFの形式', compact: '日別の簡易旅程', full: '旅日記の完全版',
-    mapHint: '立ち寄り先やお店のリンクはGoogle マップで開きます。' },
+    mapHint: '立ち寄り先、予約済みの宿、お店のリンクはGoogle マップで開きます。' },
 };
 
 function MapLink({ query, children }) {

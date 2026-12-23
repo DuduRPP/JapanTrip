@@ -5,6 +5,7 @@ import { Photo, Status } from './TripContent';
 import { localDateKey } from './Timeline';
 import CitySeal from './CitySeal';
 import { Icon } from './Icons';
+import { DayBookings } from './StayCards';
 import { nextStop, saveVisits, toggleVisit, useVisits, visited } from './visits';
 import './styles/day.css';
 
@@ -28,6 +29,7 @@ type Day = {
   date: string;
   title: Text;
   number: number;
+  city: string;
   base?: string | null;
   photo?: string;
   extraPhotos?: string[];
@@ -204,6 +206,7 @@ export default function DiaryDay({ day, city, cityHref, nextDayHref, display, fo
       </div>
       <CitySeal id={city.id} className="day-seal" />
     </header>
+    <DayBookings day={day} display={display} />
     {visits.failed && <p role="alert">{copy.error}</p>}
     <div role="status" className="day-confirmation" tabIndex={-1} ref={confirmationStatus}>{confirmation && <>
       <CitySeal id={city.id} /> <Icon name="check" /> {copy.stamped} · {confirmation}

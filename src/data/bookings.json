@@ -1,0 +1,164 @@
+[
+  {
+    "id": "koko-ueno-station",
+    "city": "tokyo",
+    "name": {
+      "pt": "KOKO HOTEL Ueno Station",
+      "ja": "KOKO HOTEL 上野駅前",
+      "en": "KOKO HOTEL Ueno Station"
+    },
+    "checkIn": "2027-01-08",
+    "checkOut": "2027-01-10",
+    "addressJa": "東京都台東区東上野2丁目18-4",
+    "url": "https://koko-hotels.com/ueno_station/",
+    "access": {
+      "pt": "Em Higashi-Ueno, a cerca de 1 min a pé da saída 3 do metrô de Ueno. De Narita, o Skyliner chega a Keisei-Ueno, uma estação diferente a poucos minutos a pé.",
+      "ja": "上野駅の地下鉄3番出口から徒歩約1分。成田空港からのスカイライナーは、徒歩圏内の別駅・京成上野に到着します。",
+      "en": "In Higashi-Ueno, about a 1-minute walk from Ueno subway Exit 3. The Narita Skyliner arrives at the separate Keisei-Ueno Station, a short walk away."
+    }
+  },
+  {
+    "id": "apa-bakurocho-ekikita",
+    "city": "tokyo",
+    "name": {
+      "pt": "APA Hotel Nihombashi Bakurocho Ekikita",
+      "ja": "アパホテル〈日本橋 馬喰町駅北〉",
+      "en": "APA Hotel Nihombashi Bakurocho Ekikita"
+    },
+    "checkIn": "2027-01-12",
+    "checkOut": "2027-01-17",
+    "addressJa": "東京都千代田区東神田1丁目14-1",
+    "url": "https://www3.apahotel.com/en/hotel/syutoken/tokyo/nihombashi_bakurocho-ekikita/",
+    "access": {
+      "pt": "A cerca de 1 min da saída 2 da JR Bakurochō. Use Bakuroyokoyama para a linha Shinjuku e Higashi-Nihombashi para a linha Asakusa.",
+      "ja": "JR馬喰町駅2番出口から徒歩約1分。都営新宿線は馬喰横山駅、浅草線は東日本橋駅を利用できます。",
+      "en": "About a 1-minute walk from JR Bakurochō Exit 2. Use Bakuroyokoyama for the Shinjuku Line and Higashi-Nihombashi for the Asakusa Line."
+    }
+  },
+  {
+    "id": "hidamari-ichinoyu",
+    "city": "hakone",
+    "name": {
+      "pt": "Hidamari Ichinoyu",
+      "ja": "陽だまり 一の湯",
+      "en": "Hidamari Ichinoyu"
+    },
+    "checkIn": "2027-01-17",
+    "checkOut": "2027-01-18",
+    "addressJa": "神奈川県足柄下郡箱根町塔之澤54-1",
+    "url": "https://www.ichinoyu.co.jp/facilities/shinkan/shinkan-access/",
+    "access": {
+      "pt": "Em Tōnosawa. Na estação Hakone-Yumoto, pegue o transporte gratuito para Hakone Yuryō. O ryokan fica a cerca de 1 min a pé do ponto final.",
+      "ja": "塔ノ沢の宿。箱根湯本駅から箱根湯寮行きの無料送迎バスに乗車し、終点から徒歩約1分です。",
+      "en": "In Tōnosawa. At Hakone-Yumoto Station, take the free Hakone Yuryō shuttle. The ryokan is about a 1-minute walk from its stop."
+    }
+  },
+  {
+    "id": "hearton-kyoto",
+    "city": "kyoto",
+    "name": {
+      "pt": "Hearton Hotel Kyoto",
+      "ja": "ハートンホテル京都",
+      "en": "Hearton Hotel Kyoto"
+    },
+    "checkIn": "2027-01-18",
+    "checkOut": "2027-01-22",
+    "addressJa": "京都府京都市中京区船屋町405",
+    "url": "https://www.hearton.co.jp/en/kyoto/access.html",
+    "access": {
+      "pt": "A cerca de 2 min da saída 1 de Karasuma Oike. Da estação de Quioto, pegue o metrô da linha Karasuma. A linha Tōzai também passa na estação do hotel.",
+      "ja": "烏丸御池駅1番出口から徒歩約2分。京都駅からは地下鉄烏丸線。烏丸御池には地下鉄東西線も停まります。",
+      "en": "About a 2-minute walk from Karasuma Oike Exit 1. Take the Karasuma subway line from Kyoto Station. The Tōzai Line also serves the hotel’s station."
+    }
+  },
+  {
+    "id": "apa-namba-ekimae-tower",
+    "city": "osaka",
+    "name": {
+      "pt": "APA Hotel & Resort Osaka Namba Ekimae Tower",
+      "ja": "アパホテル＆リゾート〈大阪なんば駅タワー〉",
+      "en": "APA Hotel & Resort Osaka Namba Ekimae Tower"
+    },
+    "checkIn": "2027-01-22",
+    "checkOut": "2027-01-27",
+    "addressJa": "大阪府大阪市浪速区湊町1丁目2-13",
+    "url": "https://www3.apahotel.com/en/hotel/kansai/osaka/osaka-namba-ekimae-tower/pamphlet/",
+    "access": {
+      "pt": "Fica ao lado da JR Namba e do terminal OCAT. No metrô, use a saída 30 de Namba. A estação Osaka-Namba da Kintetsu fica no mesmo conjunto de estações.",
+      "ja": "JR難波駅とOCATの隣。Osaka Metroなんば駅は30番出口。近鉄の大阪難波駅も同じ駅エリアです。",
+      "en": "Beside JR Namba and the OCAT terminal. From the metro, use Namba Exit 30. Kintetsu’s Osaka-Namba Station is in the same station complex."
+    }
+  },
+  {
+    "id": "apa-hiroshima-shinkansenguchi",
+    "city": "hiroshima",
+    "name": {
+      "pt": "APA Hotel Hiroshima Ekimae Shinkansenguchi",
+      "ja": "アパホテル〈広島駅前新幹線口〉",
+      "en": "APA Hotel Hiroshima Ekimae Shinkansenguchi"
+    },
+    "checkIn": "2027-01-27",
+    "checkOut": "2027-01-29",
+    "addressJa": "広島県広島市東区上大須賀町2-29",
+    "url": "https://www3.apahotel.com/en/hotel/chushikoku/hiroshima/hiroshima-ekimae-shinkansenguchi/",
+    "access": {
+      "pt": "A cerca de 4 min a pé da saída norte (Shinkansen) da estação Hiroshima. Volte pela mesma saída para acessar os trens.",
+      "ja": "JR広島駅の新幹線口（北口）から徒歩約4分。列車に乗る際も同じ出入口が便利です。",
+      "en": "About a 4-minute walk from Hiroshima Station’s north Shinkansen exit. Use the same exit to return to the station for trains."
+    }
+  },
+  {
+    "id": "smile-hakata-ekimae",
+    "city": "fukuoka",
+    "name": {
+      "pt": "Smile Hotel Hakata Ekimae",
+      "ja": "スマイルホテル博多駅前",
+      "en": "Smile Hotel Hakata Ekimae"
+    },
+    "checkIn": "2027-01-29",
+    "checkOut": "2027-02-03",
+    "addressJa": "福岡県福岡市博多区博多駅前3丁目8-18",
+    "url": "https://smile-hotels.com/hotels/hakataekimae/",
+    "access": {
+      "pt": "Saia pelo lado Hakata da estação de Hakata e caminhe cerca de 6 min até o hotel. Use a estação para os bate-voltas e o metrô ao aeroporto.",
+      "ja": "JR博多駅の博多口から徒歩約6分。日帰りの列車や空港行き地下鉄も博多駅から利用できます。",
+      "en": "Use Hakata Station’s Hakata Exit and walk about 6 minutes. The station serves the rail day trips and the subway to the airport."
+    }
+  },
+  {
+    "id": "super-hotel-susukino",
+    "city": "sapporo",
+    "name": {
+      "pt": "Super Hotel Sapporo Susukino",
+      "ja": "スーパーホテル札幌・すすきの",
+      "en": "Super Hotel Sapporo Susukino"
+    },
+    "checkIn": "2027-02-03",
+    "checkOut": "2027-02-07",
+    "addressJa": "北海道札幌市中央区南6条西2丁目8-1",
+    "url": "https://www.superhotel.co.jp/s_hotels/susukino/",
+    "access": {
+      "pt": "Perto de Hōsui-Susukino, saída 7 da linha Tōhō. A estação Susukino da linha Namboku também fica a poucos minutos a pé.",
+      "ja": "地下鉄東豊線の豊水すすきの駅7番出口が最寄り。南北線すすきの駅も徒歩圏内です。",
+      "en": "Near Hōsui-Susukino Exit 7 on the Tōhō Line. Susukino Station on the Namboku Line is also a short walk away."
+    }
+  },
+  {
+    "id": "apa-keisei-ueno-ekimae",
+    "city": "tokyo",
+    "name": {
+      "pt": "APA Hotel Keisei Ueno Ekimae",
+      "ja": "アパホテル〈京成上野駅前〉",
+      "en": "APA Hotel Keisei Ueno Ekimae"
+    },
+    "checkIn": "2027-02-07",
+    "checkOut": "2027-02-09",
+    "addressJa": "東京都台東区上野2丁目14-26",
+    "url": "https://www3.apahotel.com/en/hotel/syutoken/tokyo/keiseiueno-ekimae/",
+    "access": {
+      "pt": "A cerca de 1 min da saída Ikenohata da estação Keisei-Ueno. Para Narita, embarque em Keisei-Ueno, separada da estação JR Ueno.",
+      "ja": "京成上野駅の池の端口から徒歩約1分。成田空港行きはJR上野駅ではなく京成上野駅から乗車します。",
+      "en": "About a 1-minute walk from Keisei-Ueno’s Ikenohata Exit. For Narita, board at Keisei-Ueno, which is separate from JR Ueno Station."
+    }
+  }
+]
