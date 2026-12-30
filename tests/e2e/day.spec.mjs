@@ -162,3 +162,22 @@ test('the mobile viewer grows the main photo and supports a pannable second zoom
   await viewer.getByRole('button', { name: 'Fit photo to screen' }).press('Enter');
   await expect(viewer.getByRole('button', { name: 'Enlarge photo' })).toBeVisible();
 });
+
+test('hotel changes open by keyboard while the next-stop map stays in view', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 844 });
+  await page.goto('./#/en/dia/nagoya-castelo-livraria');
+  const changes = page.locator('.day-bookings');
+  await expect(changes.locator('summary')).toHaveCount(2);
+  await expect(changes.locator('summary').first()).toContainText('Check-out · Hidamari Ichinoyu');
+  const arrival = changes.locator('details').filter({ hasText: 'Check-in · Hearton Hotel Kyoto' });
+  await expect(page.getByRole('link', { name: 'Open map · Arrive in Nagoya', exact: true })).toBeInViewport();
+  const summary = arrival.locator('summary');
+  await summary.focus();
+  await summary.press('Enter');
+  await expect(arrival.getByText(/Karasuma Oike Exit 1/)).toBeVisible();
+  await expect(arrival.getByRole('link', { name: 'Map · Hearton Hotel Kyoto' }))
+    .toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\//);
+  await expect(arrival.getByRole('link', { name: 'Official access guide · Hearton Hotel Kyoto' })).toBeVisible();
+  expect(await changes.evaluate(list => list.scrollWidth)).toBeLessThanOrEqual(
+    await changes.evaluate(list => list.clientWidth));
+});

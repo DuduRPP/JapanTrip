@@ -5,6 +5,7 @@ The published diary follows a winter trip from 8 January to 9 February 2027. One
 | Source | What to find |
 | --- | --- |
 | [Trip data](../src/data/trip.json) | 33 days, 10 transfers and 18 cities. Journey order, lodging base, aliases, optional stops, addresses, maps, sources, price units and shared visit status. |
+| [Booked stays](../src/data/bookings.json) | Confirmed hotel, city, check-in and checkout dates, address, official source and local access in three languages. Existing city stay suggestions remain in the trip data. |
 | [Image catalogue](../src/data/photos.json) | Local images with translated alt text. Photographs include creator, source and license. Original food illustrations carry `illustration: true` so the website and PDF label them in the reader's language. |
 | [V1 product context](../CONTEXTO.md) | Existing routes, local-date behavior, regional Japanese copy, Portuguese fallback, print readiness and offline cache semantics. |
 | [Winter 2027 research](ROTEIRO-INVERNO-2027.md) | Source material, travel decisions, transfers, overnight bases and estimates. |

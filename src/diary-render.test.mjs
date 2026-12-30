@@ -132,3 +132,55 @@ test('stop photo IDs render once per day', t => {
   assert.equal(diary.split('src="photos/fixture-stop.webp"').length - 1, 1);
   assert.equal(diary.split('src="' + photos[day.photo].url + '"').length - 1, 1);
 });
+const { default: bookings } = await vite.ssrLoadModule('/src/data/bookings.json');
+const { bookingEvents, bookingMap } = await vite.ssrLoadModule('/src/bookings.ts');
+
+function bookingRows(html) {
+  return html.split('class="plain day-bookings"')[1]?.split('</ul>')[0] ?? '';
+}
+
+test('the route shows the three Tokyo bookings only in their corresponding periods', () => {
+  const index = render({ lang: 'en', kind: 'roteiro' });
+  const summaries = index.match(/<summary>.*?<\/summary>/g) ?? [];
+  const tokyo = bookings.filter(booking => booking.city === 'tokyo');
+  assert.equal(tokyo.length, 3);
+  for (const booking of tokyo) {
+    const matches = summaries.filter(summary => summary.includes(booking.name.en));
+    assert.equal(matches.length, 1, booking.id);
+    assert.ok(matches[0].includes('<small>Accommodation base</small>'), booking.id);
+    assert.ok(matches[0].includes('dateTime="' + booking.checkIn + '"'), booking.id);
+    assert.ok(matches[0].includes('dateTime="' + booking.checkOut + '"'), booking.id);
+  }
+  const osakaStop = summaries.find(summary => summary.includes('Osaka</span>') &&
+    summary.includes('Stop without an overnight stay · Jan 11'));
+  assert.ok(osakaStop);
+  assert.doesNotMatch(osakaStop, /rail-booking/);
+  const lodging = render({ lang: 'en', kind: 'hoteis', id: 'tokyo' });
+  const [confirmed, suggestions] = lodging.split('Lodging suggestions');
+  assert.ok(suggestions);
+  for (const booking of tokyo) assert.ok(confirmed.includes(booking.name.en), booking.id);
+});
+
+test('checkout precedes check-in on the Nagoya stop and both hotel maps appear in the PDF', () => {
+  const hotels = bookings.filter(booking => booking.checkOut === '2027-01-18' || booking.checkIn === '2027-01-18');
+  assert.deepEqual(hotels.map(booking => booking.city), ['hakone', 'kyoto']);
+  const rows = bookingRows(render({ lang: 'en', kind: 'dia', id: 'nagoya-castelo-livraria' }));
+  assert.match(rows, /Check-out .*Hidamari Ichinoyu.*Check-in .*Hearton Hotel Kyoto/);
+  for (const lang of ['pt', 'en', 'ja']) {
+    const pdf = render({ lang, kind: 'pdf' });
+    const changes = pdf.match(/class="print-booking-changes">.*?<\/p>/g);
+    assert.equal(changes.length, 11);
+    const transition = changes.find(row => hotels.every(booking => row.includes(booking.name[lang])));
+    assert.ok(transition);
+    for (const hotel of hotels) assert.ok(transition.includes(bookingMap(hotel).replace('&', '&amp;')));
+  }
+});
+
+test('a day trip shows the hotel in its base and the overnight bus has no booking', () => {
+  const rows = bookingRows(render({ lang: 'en', kind: 'dia', id: 'kamakura-enoshima' }));
+  assert.match(rows, /Overnight stay .*APA Hotel Nihombashi Bakurocho Ekikita/);
+  assert.match(rows, /JR Bakurochō Exit 2/);
+  assert.equal(bookingRows(render({ lang: 'en', kind: 'dia', id: 'osaka-amigos' })), '');
+  assert.deepEqual(bookingEvents('2027-01-10', 'tokyo').map(event => event.kind), ['checkOut']);
+  assert.deepEqual(bookingEvents('2027-01-11', null), []);
+});
