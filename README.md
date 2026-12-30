@@ -13,6 +13,7 @@
 
 - **Hoje.** Durante a viagem, abra o dia da data local do aparelho pela capa. A próxima parada reúne mapa, duração e trajeto. As descrições completas acompanham as visitas principais, opcionais e já realizadas.
 - **Roteiro.** Cada cidade tem um carimbo. Abra uma base para percorrer os dias e bate-voltas daquela estadia. Os deslocamentos ligam as bases na ordem da viagem.
+- **Hospedagem.** O roteiro identifica o hotel de cada base. Nos dias de mudança, abra os cartões de check-out e check-in para ver a estação mais próxima, o endereço e o mapa. As reservas também aparecem na página de hotéis da cidade e as mudanças de hotel aparecem no PDF.
 - **Visitas pessoais.** Ative os carimbos no aparelho para registrar ou desfazer uma visita. O diário considera as suas marcas e as visitas já concluídas no roteiro ao escolher a próxima parada.
 - **Cidades e comidas.** Toque em um dos 18 carimbos da capa ou escolha uma cidade pela foto. Em Comidas, escolha um prato para descobrir onde prová-lo. Troque entre 🇧🇷 Português, 🇯🇵 日本語 e 🇬🇧 English na página aberta.
 - **Fotos e ilustrações.** Toque em uma imagem para ampliá-la. Nos diretórios, toque no nome para abrir a cidade ou o prato. No roteiro diário, a foto principal vem primeiro e as miniaturas acompanham as paradas.

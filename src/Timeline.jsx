@@ -2,6 +2,8 @@ import { cityAccent } from './cityAccent';
 import { useEffect, useRef, useState } from 'react';
 import CitySeal from './CitySeal';
 import { Icon } from './Icons';
+import { bookingsForCity, coversNight } from './bookings';
+import { BookingDates } from './StayCards';
 
 export function localDateKey(date = new Date()) {
   const month = String(date.getMonth() + 1).padStart(2, '0');
@@ -135,12 +137,17 @@ export function RouteIndex({ rail, closeOnLink, onToggle, groups, cities, t, tra
               const city = cities[group.city];
               const days = group.visits.flatMap(visit => visit.days);
               const stay = group.hasStay ? t.lodgingBase : t.noOvernight;
+              const bookings = group.hasStay ? bookingsForCity(city.id).filter(booking =>
+                days.some(day => coversNight(booking, day.date))) : [];
               const dates = shortDate(days[0].date) + (days.length > 1 ? ' – ' + shortDate(days.at(-1).date) : '');
               return <li className="timeline-city" key={group.id} style={{ '--rail-accent': cityAccent(city) }}>
                 <details onToggle={onToggle} open={Boolean(rail) || days.includes(selected ?? today) || (!selected && cityId === city.id)}>
                   <summary><CitySeal id={city.id} className="rail-seal" />
                     <span><span className="rail-city-title">{translate(city.name)}</span>
-                      <small>{stay} · {dates}</small>
+                      <small>{stay}{bookings.length === 0 && ' · ' + dates}</small>
+                      {bookings.map(booking => <small className="rail-booking" key={booking.id}>
+                        <strong>{translate(booking.name)}</strong> · <BookingDates booking={booking} format={shortDate} />
+                      </small>)}
                     </span>
                   </summary>
                 {cityLinks(city, stay, { showHotels: group.hasStay })}

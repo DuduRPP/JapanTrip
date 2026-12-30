@@ -4,6 +4,7 @@ import { Icon } from './Icons';
 import { CityHeading, DayHeading } from './CityHeading';
 import { CityFood, DayContent, HotelList, Photo, ShoppingList, TransportList } from './TripContent';
 import { cityLabels } from './labels';
+import { PrintBookingChanges } from './StayCards';
 import { CompactDay, CompactTransfer, printEditions } from './CompactPrint';
 import './styles/trip-print.css';
 
@@ -54,6 +55,7 @@ export function TripPrint({ trip, coverPhoto, cities, display, title, dayText, d
           return <section className="print-entry print-city-entry" key={step.id} style={{ '--accent': cityAccent(city) }}>
             <DayHeading city={city} cityName={translate(city.name)} title={title(step)}
               day={dayText(step.number)} date={step.date} formattedDate={date(step.date)} level="h2" />
+            <PrintBookingChanges date={step.date} display={display} />
             {full ? <DayContent day={step} city={city} display={cityDisplay} eager />
               : <CompactDay day={step} city={city} display={cityDisplay} />}
           </section>;

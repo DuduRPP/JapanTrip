@@ -14,6 +14,7 @@ import { CityFood, HotelList, Photo, ShoppingList, TransportList } from './TripC
 import { LanguagePicker } from './LanguagePicker';
 import { CityHeading } from './CityHeading';
 import { TripPrint } from './TripPrint';
+import { CityBookings } from './StayCards';
 import { PwaControls } from './pwa';
 import { cityAccent } from './cityAccent';
 import './style.css';
@@ -181,7 +182,9 @@ export default function Journal({ route }) {
           </li>)}</ol> : <p>{t.empty}</p>}
         </section>
       </div>}
-      {kind === 'hoteis' && city && <HotelList city={city} display={display} />}
+      {kind === 'hoteis' && city && <CityBookings city={city} display={display} date={date}>
+        <HotelList city={city} display={display} />
+      </CityBookings>}
       {step?.type === 'day' && <DiaryDay key={step.id} cityHref={cityHref('cidade', city.id)}
         nextDayHref={nextDay ? stepHref(nextDay) : href(lang, 'roteiro')} day={step} city={city} display={display}
         foodHref={food => href(lang, 'sabores', city.id, food.id)}
